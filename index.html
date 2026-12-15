@@ -1517,14 +1517,18 @@ function showChapter(id,sub){
   jumpTo(sub);
 }
 try{history.scrollRestoration='manual';}catch(e){}
-var userMoved=false;
-['wheel','touchstart','keydown','mousedown'].forEach(function(ev){window.addEventListener(ev,function(){userMoved=true;},{passive:true});});
+var userMoved=false, lockUntil=0, lockSub=null;
+// 只有「真的拖曳／滾輪／按鍵」才算使用者自己在捲（單純點一下不算）
+['wheel','touchmove','keydown'].forEach(function(ev){window.addEventListener(ev,function(){userMoved=true;},{passive:true});});
+function targetY(){ var el=lockSub?document.getElementById(lockSub):null; if(!el) return 0; return Math.max(0,Math.round(el.getBoundingClientRect().top+window.pageYOffset-125)); }
+function settle(){ if(userMoved||Date.now()>lockUntil) return; var y=targetY(); if(Math.abs(window.pageYOffset-y)>2) window.scrollTo(0,y); }
+window.addEventListener('scroll',settle,{passive:true});
 function jumpTo(sub){
-  // 章節切換要「立刻」到定位，不能用 CSS 的平滑捲動（地圖與照片載入造成版面變動時，平滑捲動會停在半路）
-  var de=document.documentElement; de.style.scrollBehavior='auto'; userMoved=false;
-  function go(){ if(userMoved) return; var el=sub?document.getElementById(sub):null; if(el){ el.scrollIntoView(); } else { window.scrollTo(0,0); } }
-  go(); [60,250,700,1500].forEach(function(t){setTimeout(go,t);});
-  setTimeout(function(){de.style.scrollBehavior='';},1600);
+  // 章節切換要「立刻」到定位，不用平滑捲動；地圖、照片載入造成版面變動、瀏覽器自己的捲動還原，
+  // 都會在 2 秒內被校正回來（使用者自己拖曳就停止校正）。
+  var de=document.documentElement; de.style.scrollBehavior='auto'; userMoved=false; lockSub=sub||null; lockUntil=Date.now()+2000;
+  settle(); [0,60,250,700,1500].forEach(function(t){setTimeout(settle,t);});
+  setTimeout(function(){de.style.scrollBehavior='';},2100);
 }
 function route(){
   var h=location.hash.replace('#','');
