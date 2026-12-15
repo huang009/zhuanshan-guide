@@ -1,0 +1,1530 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>《轉山》章節導讀</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>:root{--paper:#faf6ee;--ink:#26302e;--muted:#6a746f;--line:#e1d9c8;--river:#8c5a3c;--river-d:#6b3f27;--mud:#3f6c8a;--card:#fffdf8;--tagb:#e7efe9;--tagn:#f4e9d6}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;line-height:1.85;font-size:17px}
+a{color:var(--river-d)}
+.wrap{max-width:780px;margin:0 auto;padding:0 18px}
+header.top{background:linear-gradient(135deg,#6b3f27,#8c5a3c 55%,#3f6c8a);color:#fff;padding:30px 0 24px}
+header.top .crumb{font-size:14px;opacity:.9}
+header.top .crumb a{color:#fff}
+header.top h1{margin:6px 0 2px;font-size:clamp(24px,5vw,34px);font-family:"Songti TC","Noto Serif TC",serif;letter-spacing:.04em}
+header.top p{margin:4px 0;opacity:.95;font-size:15.5px}
+nav.pn{display:flex;justify-content:space-between;gap:10px;padding:10px 0;font-size:15px}
+nav.pn .off{color:#a9aaa6}
+nav.sticky{position:sticky;top:0;z-index:900;background:rgba(250,246,238,.96);border-bottom:1px solid var(--line)}
+nav.sticky .wrap{display:flex;flex-wrap:wrap;gap:2px 10px;padding:6px 18px;font-size:14px}
+nav.sticky a{text-decoration:none;color:var(--ink);padding:1px 7px;border-radius:10px}
+nav.sticky a:hover{background:#e9e1cf}
+section{padding:26px 0 6px;border-bottom:1px dashed var(--line)}
+h2{font-family:"Songti TC","Noto Serif TC",serif;font-size:23px;margin:0 0 6px;color:var(--river-d)}
+h2 .k{display:inline-block;background:var(--river);color:#fff;font-size:13px;border-radius:6px;padding:0 7px;margin-right:8px;vertical-align:3px;font-family:system-ui,sans-serif}
+h3{font-size:18px;margin:20px 0 2px;font-family:"Songti TC","Noto Serif TC",serif}
+p{margin:7px 0}
+ul.clean{margin:6px 0;padding-left:20px}ul.clean li{margin:4px 0}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:0 8px;border-radius:10px;margin-right:6px;vertical-align:2px;line-height:20px}
+.tag.b{background:var(--tagb);color:#2d5b3f;border:1px solid #c9dccd}
+.tag.n{background:var(--tagn);color:#7a4f14;border:1px solid #ead3a8}
+.tag.i{background:#efe6f2;color:#5b3a6b;border:1px solid #dac7e2}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0}
+.card.quick{background:#f5ece3;border-color:#e3d0bd}
+.photos{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin:12px 0}
+figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+figure img{display:block;width:100%;height:220px;object-fit:cover;background:#ddd}
+figcaption{padding:8px 12px 10px;font-size:14px;line-height:1.55}
+figcaption .cr{display:block;font-size:12px;color:var(--muted);margin-top:3px}
+.map{height:340px;border-radius:12px;border:1px solid var(--line);margin:10px 0;z-index:1}
+.small{font-size:14px;color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:15px;background:var(--card);border:1px solid var(--line);margin:10px 0}
+th,td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:#efe8d8;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+.wrapx{overflow-x:auto}
+.same{font-size:14.5px;background:#f1ecdf;border-radius:8px;padding:6px 12px;margin:8px 0}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 14px;margin:10px 0}
+summary{cursor:pointer;font-weight:600}
+.warn{background:#fff6e5;border-left:4px solid var(--mud);padding:8px 12px;border-radius:6px;font-size:15px;margin:10px 0}
+footer{padding:26px 0 60px;font-size:14px;color:var(--muted)}
+footer a{word-break:break-all}
+.leaflet-tooltip.lbl{background:rgba(255,255,255,.93);border:1px solid #bbb;font-size:13px;padding:1px 6px;box-shadow:none}
+ol.chs{padding-left:0;list-style:none}
+ol.chs li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:8px 0}
+ol.chs li.off{opacity:.5}
+ol.chs a{text-decoration:none;font-weight:600}
+@media(max-width:640px){body{font-size:16px}.map{height:300px}figure img{height:200px}}
+
+html{scroll-padding-top:125px}
+#gbar{position:sticky;top:0;z-index:1000;background:#3b2616;color:#fff}
+#gbar .wrap{display:flex;align-items:center;gap:10px;padding:6px 18px;min-height:46px}
+#gbar a{color:#fff;text-decoration:none}
+#gbar .title{font-weight:700;margin-right:auto;font-family:"Songti TC","Noto Serif TC",serif}
+details.menu{position:relative}
+details.menu>summary{list-style:none;cursor:pointer;background:#f3e6d3;color:#3b2616;border-radius:8px;padding:4px 12px;font-weight:700;font-size:15px;white-space:nowrap}
+details.menu>summary::-webkit-details-marker{display:none}
+details.menu ul{position:absolute;right:0;top:38px;margin:0;padding:6px;list-style:none;background:#fffdf8;color:var(--ink);border:1px solid var(--line);border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.2);min-width:250px;max-height:70vh;overflow:auto}
+details.menu li a,details.menu li span{display:block;padding:7px 12px;border-radius:6px;color:var(--ink);text-decoration:none;font-size:15px}
+#gbar details.menu li a{color:var(--ink)}
+#gbar details.menu li a:hover{background:#efe6d6}
+details.menu li span{opacity:.45}
+#gbar details.menu li a.cur{background:#e8d9c0;font-weight:700}
+#gbar .title{font-size:16px}
+@media(max-width:520px){#gbar .title{display:none}#gbar .wrap{justify-content:space-between}}
+.gnav{white-space:nowrap}
+.gnav a{display:inline-block;padding:4px 10px;border-radius:8px;background:rgba(255,255,255,.15);font-size:14px}
+.gnav a.off{opacity:.35;pointer-events:none}
+nav.sticky{top:46px}
+.chap{display:none}
+.chap.show,.chap:target{display:block}
+body.has-chap #home{display:none}
+#home ol.chs a{display:block}
+</style></head>
+<body>
+<div id="gbar"><div class="wrap">
+  <a class="title" href="#home">《轉山》章節導讀</a>
+  <span class="gnav"><a id="gprev" class="off">← 上一章</a> <a id="gnext" class="off">下一章 →</a></span>
+  <details class="menu"><summary>選章節 ▾</summary><ul><li><a href="#ch00" data-c="ch00">出發</a></li><li><a href="#ch01" data-c="ch01">之一　柔軟的時光</a></li><li><a href="#ch02" data-c="ch02">之二　瀘沽湖的女兒</a></li><li><a href="#ch03" data-c="ch03">之三　梅里雪山前的失足</a></li><li><a href="#ch04" data-c="ch04">之四　邊境未竟</a></li><li><a href="#ch05" data-c="ch05">之五　話說鹽井</a></li><li><a href="#ch06" data-c="ch06">之六　紅塵</a></li><li><span>之七　東達求援記（尚未製作）</span></li><li><span>之八　幫達奚大哥（尚未製作）</span></li><li><span>之九　與藏獒對峙（尚未製作）</span></li><li><span>之十　八宿記事（尚未製作）</span></li><li><span>之十一　波密中毒記（尚未製作）</span></li><li><span>之十二　朝聖者（尚未製作）</span></li><li><span>之十三　行路難（尚未製作）</span></li><li><span>之十四　在那借來的空間（尚未製作）</span></li><li><span>之十五　越過最後的山口（尚未製作）</span></li><li><span>之十六　直貢梯寺的天葬（尚未製作）</span></li><li><span>之十七　雪域告別（尚未製作）</span></li><li><span>尾聲（尚未製作）</span></li><li><span>後記（尚未製作）</span></li></ul></details>
+</div></div>
+
+<div id="home">
+<header class="top"><div class="wrap"><h1>《轉山》章節導讀</h1>
+<p>謝旺霖｜讀到哪一章，就打開哪一章。</p></div></header>
+<main class="wrap"><section>
+<p>點右上角「選章節」，或直接點下面的章名。每章只講「到這一章為止」書裡出現過的地點與場景；這個首頁刻意不列地名，避免劇透。</p>
+<p class="small">照片都是 Wikimedia Commons 的真實照片，沒有 AI 生成；照片與地圖需要連網。目前做到「出發」到「之六」，其餘陸續製作。章名依校對版 EPUB 的目錄。</p>
+<ol class="chs"><li><a href="#ch00">出發</a></li><li><a href="#ch01">之一　柔軟的時光</a></li><li><a href="#ch02">之二　瀘沽湖的女兒</a></li><li><a href="#ch03">之三　梅里雪山前的失足</a></li><li><a href="#ch04">之四　邊境未竟</a></li><li><a href="#ch05">之五　話說鹽井</a></li><li><a href="#ch06">之六　紅塵</a></li><li class="off">之七　東達求援記　<span class="small">（尚未製作）</span></li><li class="off">之八　幫達奚大哥　<span class="small">（尚未製作）</span></li><li class="off">之九　與藏獒對峙　<span class="small">（尚未製作）</span></li><li class="off">之十　八宿記事　<span class="small">（尚未製作）</span></li><li class="off">之十一　波密中毒記　<span class="small">（尚未製作）</span></li><li class="off">之十二　朝聖者　<span class="small">（尚未製作）</span></li><li class="off">之十三　行路難　<span class="small">（尚未製作）</span></li><li class="off">之十四　在那借來的空間　<span class="small">（尚未製作）</span></li><li class="off">之十五　越過最後的山口　<span class="small">（尚未製作）</span></li><li class="off">之十六　直貢梯寺的天葬　<span class="small">（尚未製作）</span></li><li class="off">之十七　雪域告別　<span class="small">（尚未製作）</span></li><li class="off">尾聲　<span class="small">（尚未製作）</span></li><li class="off">後記　<span class="small">（尚未製作）</span></li></ol>
+</section></main>
+<footer><div class="wrap">《轉山》章節導讀（製作中）· 2026 年 12 月</div></footer>
+</div>
+
+<article class="chap" id="ch00" data-label="出發"><header class="top"><div class="wrap">
+  <div class="crumb"><a href="#home">《轉山》章節導讀</a> › 出發</div>
+  <h1>出發</h1>
+  <p>書中時間：2004 年夏季（倒敘）與九月（準備期）｜場景：麗江的雨夜與台灣</p>
+</div></header><nav class="sticky"><div class="wrap">
+  <a href="#ch00-a">30 秒</a><a href="#ch00-b">場景</a><a href="#ch00-c">地點</a><a href="#ch00-d">地圖</a><a href="#ch00-e">移動</a><a href="#ch00-f">事件</a><a href="#ch00-h">名稱</a><a href="#ch00-g">現況</a><a href="#ch00-src">來源</a>
+</div></nav><div class="wrap">
+<nav class="pn"><span class="off">← 上一章（無）</span><a href="#ch01">之一　柔軟的時光 →</a></nav>
+
+<section id="ch00-a">
+  <h2><span class="k">A</span>讀前 30 秒</h2>
+  <div class="card quick">
+    <ul class="clean">
+      <li>這章還沒開始騎。作者先「倒敘」一個<b>夏天的夜晚</b>：他在<b>雲南麗江</b>接到家裡轉來的消息，雲門舞集「流浪者計畫」初審通過，要立刻趕回台灣面試。</li>
+      <li>他搭<b>夜間臥鋪客車</b>趕往<b>昆明</b>，再經香港飛回台灣（書中寫到車在雨夜裡行駛就停住）。</li>
+      <li>接著回到<b>台灣的九月</b>：向專家請教、被潑冷水、在桃園山區與西部濱海公路練騎。目標是十月到十二月騎進<b>西藏</b>。</li>
+      <li>沒有特別的名勝；這章的畫面是「麗江夜雨」「臥鋪車」「烈日下負重練騎」。</li>
+    </ul>
+  </div>
+</section>
+
+<section id="ch00-b">
+  <h2><span class="k">B</span>本章場景</h2>
+  <h3>麗江：夏季的雨夜</h3>
+  <p><span class="tag b">書中</span>子夜時分，麗江的夏雨初歇，古城裡的喧鬧告一段落，只有作者還醒著，坐在青年旅館<b>四樓庭前</b>憑欄，看月夜裡屋瓦飛簷上的柔光，一根接一根抽菸。天亮前他決定：西藏一直在那裡，不會因為這次中止而失去意義。</p>
+  <h3>臥鋪車：載著人和牲畜的夜行</h3>
+  <p><span class="tag b">書中</span>民航機位一位難求（旅遊旺季），最後的辦法是搭<b>當晚的臥鋪車</b>去昆明，再轉機。晚間八點，三輛<b>載滿人和牲畜</b>的臥鋪客車緩緩駛出車站；司機說路況好十個小時，否則十四、五個小時「也算稀鬆平常」。夜裡雷電交加、大雨擊地，車在顛簸中前進，作者躺在鋪位上對著車窗裡自己的倒影說：「該是你的就是你的。」</p>
+  <h3>台灣：九月的暑氣與練騎</h3>
+  <p><span class="tag b">書中</span>九月台灣暑氣逼人，而拉薩十一、十二月的均溫都在零度左右（書中：拉薩海拔 3658 公尺，並引用「每升高一千公尺降六度」）。作者重新學習單車組裝、補胎、換剎車、打鏈條；每天加重負重，從<b>中壢</b>騎往<b>龍潭</b>山區，再轉<b>楊梅</b>沿省道回家。</p>
+  <p><span class="tag b">書中</span>登山用品店老闆說「你此行像去送死」，十萬元不夠、至少要二十萬；一位環遊世界的騎行者建議他別貿然入藏，或改走青藏公路（只有一座較難的唐古拉山口）。有一天在馬路上，一位陌生騎士遞給他一瓶運動飲料、對他喊「加油」。</p>
+  <h3>出發前兩天的最後練騎</h3>
+  <p><span class="tag b">書中</span>從中壢騎到<b>新竹</b>，拐上<b>濱海公路</b>到<b>台中</b>，近九個小時；胸前衣服結滿白色鹽粒、兩臂與頸後曬傷、胯下磨破皮。他把「出發了就是準備好了」當作結論。</p>
+  <p class="small"><span class="tag i">我的整理</span>這章沒放照片：場景是夜車與台灣日常，我沒有找到合適、又能確認地點的 Commons 照片。麗江古城的照片放在〈之一〉。</p>
+</section>
+
+<section id="ch00-c">
+  <h2><span class="k">C</span>本章新地點與位置關係</h2>
+  <p class="small">這是全書第一頁，以下地點都是「首見」；後面章節再出現時會寫「同出發」並只補差異。</p>
+  <div class="wrapx"><table>
+    <thead><tr><th>地點</th><th>本章角色</th><th>位置關係</th></tr></thead>
+    <tbody>
+    <tr><td><b>麗江</b></td><td>倒敘的場景：接到消息、搭臥鋪車離開</td><td>雲南西北部。書中從<b>劍川</b>來到麗江；四天前曾在<b>大理</b>停留一個禮拜等消息（〈自序〉的路線也是大理→劍川→麗江）</td></tr>
+    <tr><td><b>昆明</b></td><td>臥鋪車的目的地</td><td>雲南省會，在麗江東南方。<span class="tag b">書中</span>說五百多公里。<span class="tag i">我的整理</span>兩地直線距離約 320 公里（我用座標粗估），書中的數字應是公路里程</td></tr>
+    <tr><td><b>香港</b></td><td>轉機點</td><td>昆明飛香港，再飛台灣</td></tr>
+    <tr><td><b>中壢、龍潭、楊梅</b></td><td>日常練騎</td><td>都在桃園市；龍潭在中壢正南方的山區、楊梅在中壢西南</td></tr>
+    <tr><td><b>新竹、台中</b></td><td>最後一次練騎</td><td>由中壢南下；新竹→濱海公路→台中</td></tr>
+    <tr><td><b>西藏、拉薩</b></td><td>目標（還沒出發）</td><td>在麗江西北很遠的地方；書中拉薩海拔 3658 公尺</td></tr>
+    <tr><td><b>白馬雪山</b></td><td>背景（別人的建議）</td><td>書中說是入藏前遇到的第一座大山；那位環遊世界的騎行者說，他這次包車入藏，車在白馬雪山前遇大雪，等了幾天只好折返</td></tr>
+    <tr><td><b>青藏公路、唐古拉山口</b></td><td>背景（被建議的替代路線）</td><td>由青海入藏；書中說只有一座較難的山口</td></tr>
+    <tr><td><b>新藏公路界山大阪</b></td><td>背景（作者去過的最高處）</td><td>書中寫海拔六千七百公尺</td></tr>
+    </tbody></table></div>
+</section>
+
+<section id="ch00-d">
+  <h2><span class="k">D</span>本章地圖<small class="small">（只標到本章為止出現的地點；紅色是本章主要場景）</small></h2>
+  <p><b>① 雲南：夜車與目標</b></p>
+  <div id="ch00-map1" class="map"></div>
+  <p class="small">箭頭虛線只是「方向示意」：麗江→昆明（夜車）；麗江→拉薩（尚未出發的目標，不是路線）。</p>
+  <p><b>② 台灣：練騎</b></p>
+  <div id="ch00-map2" class="map"></div>
+  <p class="small">虛線只是示意：中壢→新竹→濱海公路→台中。書中沒有寫詳細路線。</p>
+</section>
+
+<section id="ch00-e">
+  <h2><span class="k">E</span>移動</h2>
+  <ul class="clean">
+    <li><span class="tag b">書中</span><b>劍川 → 麗江</b>：進麗江後接到消息；<b>大理</b>是四天前停留的地方。</li>
+    <li><span class="tag b">書中</span><b>麗江 → 昆明</b>：晚間八點臥鋪車，預估十到十五小時，五百多公里；必須在十三小時內到，才能趕上當天昆明直飛香港的班機。</li>
+    <li><span class="tag b">書中</span><b>昆明 → 香港 → 台灣</b>：機位原因的替代路線。</li>
+    <li><span class="tag b">書中</span><b>中壢 ⇄ 龍潭 ⇄ 楊梅</b>：日常練騎；<b>中壢 → 新竹 → 台中</b>：最後練騎約九小時。</li>
+    <li><span class="tag b">書中</span>出國當天：父親開車載去機場（單車裝箱）。</li>
+  </ul>
+  <p class="small"><span class="tag i">我的整理</span>書中沒有寫臥鋪車最後有沒有趕上航班。</p>
+</section>
+
+<section id="ch00-f">
+  <h2><span class="k">F</span>時代事件</h2>
+  <div class="wrapx"><table>
+    <thead><tr><th>時間</th><th>事件</th><th>和這章場景的關係</th></tr></thead>
+    <tbody>
+    <tr><td>2004 夏季</td><td>在麗江得知「流浪者計畫」初審通過，兩天後要面試</td><td>夜車趕往昆明的原因</td></tr>
+    <tr><td>面試後約兩週</td><td>被告知成為首屆流浪者計畫的得主之一（面試官：林懷民、蔣勳、張照堂）</td><td>開始一個多月的準備</td></tr>
+    <tr><td>2004 九月</td><td>因兵役問題，必須在收到兵單前出境；準備期僅一個多月</td><td>書中冬季入藏的壓力</td></tr>
+    <tr><td>2004 十月六日</td><td>出發（出自〈自序〉，不在本章）</td><td>〈自序〉另說十二月六日歸來</td></tr>
+    </tbody></table></div>
+  <p class="small"><span class="tag n">現況</span>流浪者計畫是林懷民 2004 年把行政院文化獎獎金捐出後設立（<a href="https://aaa.org.hk/tc/collections/search/library/lin-huaimin-donates-the-cultural-prize-for-young-artists">AAA 館藏條目</a>）；《報導者》專訪稱謝旺霖是首屆獲獎者、同年底在雪季單騎滇藏公路兩個月（<a href="https://www.twreporter.org/a/walk-along-the-river-hsieh-wan-ling">報導者</a>）。</p>
+</section>
+
+<section id="ch00-h">
+  <h2><span class="k">H</span>名稱對照</h2>
+  <ul class="clean">
+    <li><b>流浪者計畫</b> ＝ 雲門舞集「流浪者計畫」（書中寫「雲門流浪者計畫」見〈自序〉）。</li>
+    <li><b>滇藏、青藏、新藏、中尼</b>：都是進出西藏的公路路線名。<b>滇藏</b>＝雲南進西藏；<b>青藏</b>＝青海進西藏；<b>新藏</b>＝新疆進西藏；<b>中尼</b>＝西藏到尼泊爾。</li>
+    <li><b>青年旅館</b>：書中麗江落腳處（背包客旅館）。</li>
+  </ul>
+</section>
+
+<section id="ch00-g">
+  <h2><span class="k">G</span>書中 vs 現況<small class="small">（可能劇透，先讀完本章再開）</small></h2>
+  <details>
+    <summary>打開看今日的差別</summary>
+    <ul class="clean">
+      <li><b>昆明到麗江的交通</b>：<span class="tag b">書中</span>臥鋪車十到十五小時。<span class="tag n">現況</span>旅遊網站整理說，昆明到麗江的動車 2019 年 1 月 5 日開通，約 3.5 到 4 小時（<a href="https://www.wanderinchina.com/zh/transport/intercity/kunming-lijiang/">Wander in China</a>，旅遊網站，班次與時間請以官方為準）。</li>
+      <li><b>流浪者計畫</b>：我只確認到 2004 年成立與首屆受獎人；之後的規模與人數，我查到的幾個說法彼此對不上，這裡不寫。</li>
+      <li>台灣練騎路線沿線的現況：我沒有查。</li>
+    </ul>
+  </details>
+</section>
+
+<section id="ch00-src">
+  <h2>照片與來源</h2>
+  <p class="small">本章沒有照片。地圖底圖 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> 貢獻者，程式 <a href="https://leafletjs.com">Leaflet</a>；需要連網才顯示。</p>
+  <p class="small">原文依校對版 EPUB（你提供的 OCR md 僅用來對照），本章擷取稿見 <code>chapters/ch00.md</code>。座標：麗江、昆明、大理、劍川、拉薩、桃園三區取自 OpenStreetMap 的地名搜尋與維基百科，皆為約略點。</p>
+</section>
+
+<nav class="pn"><span class="off">← 上一章（無）</span><a href="#ch01">之一　柔軟的時光 →</a></nav>
+</div></article>
+<article class="chap" id="ch01" data-label="之一　柔軟的時光"><header class="top"><div class="wrap">
+  <div class="crumb"><a href="#home">《轉山》章節導讀</a> › 之一</div>
+  <h1>之一　柔軟的時光</h1>
+  <p>書中時間：2004 年入秋、雨季（章內沒寫日期；〈自序〉說十月六日出發）｜場景：麗江古城與虎跳峽</p>
+</div></header><nav class="sticky"><div class="wrap">
+  <a href="#ch01-a">30 秒</a><a href="#ch01-b">場景</a><a href="#ch01-c">地點</a><a href="#ch01-d">地圖</a><a href="#ch01-e">移動</a><a href="#ch01-f">事件</a><a href="#ch01-h">名稱</a><a href="#ch01-i">特色</a><a href="#ch01-g">現況</a><a href="#ch01-src">來源</a>
+</div></nav><div class="wrap">
+<nav class="pn"><a href="#ch00">← 出發</a><a href="#ch02">之二 →</a></nav>
+
+<section id="ch01-a">
+  <h2><span class="k">A</span>讀前 30 秒</h2>
+  <div class="card quick">
+    <ul class="clean">
+      <li>作者與朋友 K 在<b>子夜的雨裡</b>飛抵<b>麗江</b>，在古城的東北人客棧住三天。</li>
+      <li>他帶 K 去<b>虎跳峽</b>：沿金沙江的「低路」走，遇到<b>爆破落石</b>的封路段，等三小時衝過去；看了名為<b>「滿天星」</b>的江邊急流；K 在第二天決定退出，搭車回麗江。</li>
+      <li>作者一人走完<b>中虎跳</b>，從老渡口搭膠筏過江到<b>大具</b>，幾天後回到麗江，<b>開箱組裝單車</b>。</li>
+      <li>最後一晚在古城，聽到<b>白馬雪山降雪</b>的消息——這是下一站的預告。</li>
+    </ul>
+  </div>
+</section>
+
+<section id="ch01-b">
+  <h2><span class="k">B</span>本章場景</h2>
+  <h3>抵達：子夜的雨與客棧</h3>
+  <p><span class="tag b">書中</span>飛機降落後，兩人合力扛一輛裝箱的單車，在冷清的航廈前等發往古城的<b>最末一班公車</b>；入秋的微雨「使麗江一雨成冬」。一位婦人在暗處攬客，最後住進一家<b>「龍X」客棧</b>：<b>三坊一照壁</b>、納西式仿古木造二層、一共六個房間；老闆夫婦是東北人，說這條街的客棧幾乎都是東北老鄉開的、店名都取「龍X」。標準間（含衛浴）一人 25 元，一來就端上熱的東北大肉包。店裡唯一的服務員是十六歲的小妹，月薪 350 元，睡在櫃檯後的櫥櫃裡。</p>
+  <p><span class="tag b">書中</span>夜裡的聲音：細雨滴在石階、簷角和風鈴上，雨水從屋簷匯聚成水聲。</p>
+  <h3>古城：重建出來的「老城」</h3>
+  <p><span class="tag b">書中</span>古城與<b>新城</b>隔著一條外環柏油馬路，新城全是現代水泥建物。作者說古城其實「也並不算古」：一九九六年大地震後古城建築泰半傾頹，隔年被聯合國列為世界文化遺產，兩三年內快速重建，為了觀光。他仍喜歡它，但只限於<b>清晨與深夜</b>：人潮散去後在濕漉漉的青石板路上，能聽見細密的渠水聲；古城的水泉源自玉龍雪山。</p>
+  <div class="photos">
+    <figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/East_Street_canal%2C_Old_Town_of_Lijiang.JPG/960px-East_Street_canal%2C_Old_Town_of_Lijiang.JPG" alt="麗江古城東大街一帶的渠水與石板路" loading="lazy"><figcaption>古城的渠水與石板廣場（東大街一帶，2008 年 5 月；不是書中的 2004 年）<span class="cr">攝影：BrokenSphere ／ CC BY-SA 3.0 ／ <a href="https://commons.wikimedia.org/wiki/File:East_Street_canal,_Old_Town_of_Lijiang.JPG" target="_blank" rel="noopener">Commons</a></span></figcaption></figure>
+    <figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Lijiang_roof_tops.jpg/960px-Lijiang_roof_tops.jpg" alt="麗江屋頂與遠方雪山" loading="lazy"><figcaption>古城屋瓦與遠處的玉龍雪山（Commons 說明只寫「麗江上方的一座高峰」，我依山形與位置判斷是玉龍雪山，拍攝年份沒標）<span class="cr">攝影：Gilad Rom ／ CC BY 2.5 ／ <a href="https://commons.wikimedia.org/wiki/File:Lijiang_roof_tops.jpg" target="_blank" rel="noopener">Commons</a></span></figcaption></figure>
+  </div>
+  <p><span class="tag b">書中</span>作者這三天不愛熱鬧的商店、酒吧和收門票的景點，偏愛偏僻的巷弄或荒廢處，或回旅棧庭院看書、抽菸。兩人為了省錢，常走大半個小時出古城吃半價飲食。</p>
+
+  <h3>虎跳峽：從橋頭開始</h3>
+  <p><span class="tag b">書中</span>作者說，金沙江「居中自西而東忍痛下切」，把南面麗江縣區五五九六公尺的<b>玉龍雪山</b>與北面中甸縣區的<b>哈巴雪山</b>（書中寫五三八六公尺）切開。在<b>橋頭</b>下車，馬上被嚮導圍住、威脅「沒我們帶你們會迷路」；看似管理員的人擋路說裡面封閉，因為不久前落石才砸死一整車遊客，峽谷正在整治，要入內安危自負。</p>
+  <p><span class="tag b">書中</span>路口有兩條路：<b>低路</b>三十多公里、沿江岸、可能有落石；<b>高路</b>要翻山死命爬。K 選了低路。兩岸山勢愈走愈往中線靠攏、「舉頭仰看幾可覆額」；南面十幾座雪峰綿延，鏡頭窄得裝不下一座山。</p>
+  <div class="photos">
+    <figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Jinsha_River_at_Tiger_Leaping_Gorge.JPG/960px-Jinsha_River_at_Tiger_Leaping_Gorge.JPG" alt="虎跳峽的金沙江" loading="lazy" style="object-position:center 60%"><figcaption>虎跳峽裡的金沙江（2011 年 9 月，雨季江水混濁；Commons 沒標是哪一段）<span class="cr">攝影：Wingchi Poon ／ CC BY-SA 3.0 ／ <a href="https://commons.wikimedia.org/wiki/File:Jinsha_River_at_Tiger_Leaping_Gorge.JPG" target="_blank" rel="noopener">Commons</a></span></figcaption></figure>
+    <figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Jade_Dragon_Snow_Mountain_-_panoramio.jpg/960px-Jade_Dragon_Snow_Mountain_-_panoramio.jpg" alt="玉龍雪山的岩壁與冰雪" loading="lazy"><figcaption>玉龍雪山（2004 年 8 月，與書中同一年；拍攝點在山上，不是書中從峽谷底看到的角度）<span class="cr">攝影：ogwen ／ CC BY-SA 3.0 ／ <a href="https://commons.wikimedia.org/wiki/File:Jade_Dragon_Snow_Mountain_-_panoramio.jpg" target="_blank" rel="noopener">Commons</a></span></figcaption></figure>
+  </div>
+
+  <h3>落石段：等三小時，混在居民裡衝過去</h3>
+  <p><span class="tag b">書中</span>到<b>上虎跳</b>後又走了幾里，路上是腰身高的沙礫碎石堆、拒馬和施工人員；鋼鑽鑿岩壁的「達達達」聲從左上方傳來，之後沙塵石頭滾落。當地居民（提菜籃、扛米袋）可以越過警戒線，遊客不行，施工人員說「他們是當地人，砸死自個兒負責，不用賠」。作者與一位蓄日本鬍的青年蹲著聊天，等了三個小時，等工人喊「行了」，二十多位居民「像逃命般拔腿狂奔」，作者落在最後、邊跑邊喊，到碎石堆外腿軟跪地。</p>
+  <h3>「滿天星」：要加上想像才成立的風景</h3>
+  <p><span class="tag b">書中</span>青年帶他們到<b>崖邊的瓦屋</b>，說屋主在挖一條下到江邊「滿天星」的路，學中虎跳的民宿收買路錢。他們沿灌木叢下切、沒有路徑、要撥開有刺的枝葉，十歲的小主人帶路，下到數層樓高的巨岩背上：黃褐江水怒流，所謂「滿天星」只是急流撞上亂石河床激出的漩渦和白沫，必須加上浪漫想像才像一閃一閃的星星——作者說「有點被騙了的感覺」。給嚮導小孩的錢：K 說給二十，最後給十元。天黑之後附近幾里內只剩這戶有燈，兩人牽手摸著崖壁往下游找住宿。</p>
+  <h3>中虎跳與老渡口</h3>
+  <p><span class="tag b">書中</span>隔天 K 搭車回麗江；作者下行到<b>中虎跳</b>：岸石緊鄰湍急的金沙江，不到一米；江心的<b>虎跳石</b>像一隻猛虎躍起，西邊來的百米寬江水被東面的虎跳石左右排開，又被兩側山臂阻擋，九成的水迴旋，一小部分像瀑布闖關。他蹲在最靠近水勢的一塊斜傾岸石上，被水珠打濕、氣喘暈眩。事後他想到：失足落水的話，沒人會知道他的下落；旅店留言板貼著一張澳洲母親的尋子啟事。</p>
+  <div class="photos">
+    <figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Middle_Tiger_Leaping_Gorge_-_panoramio.jpg/960px-Middle_Tiger_Leaping_Gorge_-_panoramio.jpg" alt="中虎跳，江水黃褐，江心岩石" loading="lazy"><figcaption>中虎跳（2006 年 6 月，雨季，江水黃褐；Commons 只標「中虎跳峽」，圖中的岩石我不確定是不是書中的虎跳石）<span class="cr">攝影：ogwen ／ CC BY-SA 3.0 ／ <a href="https://commons.wikimedia.org/wiki/File:Middle_Tiger_Leaping_Gorge_-_panoramio.jpg" target="_blank" rel="noopener">Commons</a></span></figcaption></figure>
+    <figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Ladder_down_to_Middle_Tiger_Leaping_Gorge_-_panoramio.jpg/960px-Ladder_down_to_Middle_Tiger_Leaping_Gorge_-_panoramio.jpg" alt="通往中虎跳江邊的鐵梯" loading="lazy"><figcaption>通往中虎跳的鐵梯（2004 年 8 月）。書中他們下到「滿天星」走的是沒有路的灌木叢，不是這座梯子，只用來想像陡下江邊的路<span class="cr">攝影：ogwen ／ CC BY-SA 3.0 ／ <a href="https://commons.wikimedia.org/wiki/File:Ladder_down_to_Middle_Tiger_Leaping_Gorge_-_panoramio.jpg" target="_blank" rel="noopener">Commons</a></span></figcaption></figure>
+  </div>
+  <p><span class="tag b">書中</span>這一天他步行八個小時、近三十公里，找到<b>老渡口</b>，擺渡人駕著裝馬達的膠筏從對岸過來接他渡江，晚間住在<b>大具</b>村落的招待所。</p>
+
+  <h3>回到麗江：開箱與最後一晚</h3>
+  <p><span class="tag b">書中</span>幾天後回到麗江，雨停了、古城更熱鬧。他拆開單車封箱：SHIMANO LX 的 27 段變速器、登山胎、XTR 吊點剎車系統、標名 CAT 的鋁合金車身（藍白黑三色漆線）、前後輪馬鞍行李袋、安全帽、兩副備胎、鵝絨睡袋與高山帳棚（依校對版 EPUB）。他沒有一絲興奮。</p>
+  <p><span class="tag b">書中</span>最後一日他走遍大街小巷；木府大院和黑龍潭仍不願買票，只去聽了一場<b>宣科的納西古樂</b>，並奢侈地在水畔餐廳吃晚餐，看遊客放水燈。隔桌從德欽縣歸來的遊客說白馬雪山路上降雪——他希望那一切都不是真的。</p>
+</section>
+
+<section id="ch01-c">
+  <h2><span class="k">C</span>本章新地點與位置關係</h2>
+  <div class="wrapx"><table>
+    <thead><tr><th>地點</th><th>本章角色</th><th>位置關係</th></tr></thead>
+    <tbody>
+    <tr><td><b>麗江（大研古城）</b></td><td>主場。<span class="same" style="display:inline-block;padding:0 8px;margin:0">同〈出發〉</span></td><td>本章差異：這裡是<b>入秋的雨夜</b>與重建後的古城；書中說古城海拔約二千四百公尺、與新城隔外環柏油馬路。<span class="tag n">現況</span>學術論文寫大研古城海拔 2416 公尺（<a href="https://aichiu.repo.nii.ac.jp/record/11016/files/01.%E5%AE%97%E6%9A%81%E8%93%AE.pdf">愛知大學論文 PDF</a>）</td></tr>
+    <tr><td><b>機場（書中沒寫名稱）</b></td><td>抵達</td><td><span class="tag i">我的整理</span>麗江的民用機場是三義機場，距城區約 25 公里（<a href="https://zh.wikipedia.org/wiki/%E9%BA%97%E6%B1%9F%E4%B8%89%E7%BE%A9%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4">維基百科</a>）；書中沒寫名稱，我據此推定，地圖標「約略」</td></tr>
+    <tr><td><b>龍X客棧</b></td><td>住處</td><td>在古城的一條街上，同街多是東北人開的客棧；書中沒寫街名，地圖不標</td></tr>
+    <tr><td><b>新城</b></td><td>背景</td><td>古城外隔著外環柏油馬路的現代水泥區</td></tr>
+    <tr><td><b>玉龍雪山</b></td><td>古城水泉源頭；虎跳峽南面屏障</td><td>在麗江古城北方。<span class="tag n">現況</span>主峰 5596 公尺（<a href="https://en.wikipedia.org/wiki/Jade_Dragon_Snow_Mountain">Wikipedia</a>），與書中數字相同</td></tr>
+    <tr><td><b>哈巴雪山</b></td><td>虎跳峽北面屏障</td><td>隔著金沙江與玉龍雪山相望。書中寫 5386 公尺；<span class="tag n">現況</span>維基百科寫主峰 5396 公尺（<a href="https://zh.wikipedia.org/wiki/%E5%93%88%E5%B7%B4%E9%9B%AA%E5%B1%B1">維基百科</a>），差 10 公尺。校對版 EPUB 確認原書印的就是「五三八六」，所以是書與現況資料不同，不是 OCR 錯字</td></tr>
+    <tr><td><b>金沙江／虎跳峽</b></td><td>本章後半主場</td><td><span class="tag n">現況</span>虎跳峽位於麗江與香格里拉之間的金沙江上，全長約 16 公里，分上、中、下三段，始於橋頭一帶、止於大具（<a href="https://zh.wikipedia.org/wiki/%E8%99%8E%E8%B7%B3%E5%B3%A1">維基百科</a>）；英文版寫在麗江市北方約 60 公里（<a href="https://en.wikipedia.org/wiki/Tiger_Leaping_Gorge">Wikipedia</a>）。書中說低路三十多公里，與 16 公里不同，我沒有查到原因，不硬對</td></tr>
+    <tr><td><b>橋頭（虎跳峽鎮）</b></td><td>下車處、徒步起點</td><td>在虎跳峽西端、香格里拉（舊稱中甸）一側</td></tr>
+    <tr><td><b>低路／高路</b></td><td>K 選低路</td><td>低路沿江岸，高路翻山；書中說低路三十多公里</td></tr>
+    <tr><td><b>上虎跳</b></td><td>途中經過、拍照</td><td>在橋頭與中虎跳之間（書中順序）；我沒有找到可靠的單點座標，地圖不標</td></tr>
+    <tr><td><b>落石施工段</b></td><td>爆破、等三小時</td><td>書中：上虎跳之後再走「幾里」</td></tr>
+    <tr><td><b>瓦屋／滿天星</b></td><td>下到江邊看急流；之後摸黑找住處</td><td>書中：在落石段之後的崖邊；沒有地名座標，不標</td></tr>
+    <tr><td><b>中虎跳</b></td><td>虎跳石、蹲在岸石上</td><td>橋頭下游、大具上游（書中順序）</td></tr>
+    <tr><td><b>老渡口／大具</b></td><td>膠筏渡江、住招待所</td><td>虎跳峽的東端出口一帶；渡江後到金沙江對岸（<span class="tag i">我的整理</span>一般徒步路線在峽谷北側（哈巴雪山一側），所以這是我的推測：渡江是渡到南側的麗江一側；書中只寫「從對岸駛來接你渡江」）</td></tr>
+    <tr><td><b>木府大院、黑龍潭</b></td><td>古城的收費景點，作者沒進去</td><td>我沒有查位置，地圖不標</td></tr>
+    <tr><td><b>深圳、香港</b></td><td>飛來麗江的轉機</td><td>台灣→香港→深圳→麗江</td></tr>
+    <tr><td><b>德欽縣、白馬雪山</b></td><td>預告：遊客說降雪</td><td>白馬雪山<span class="same" style="display:inline-block;padding:0 8px;margin:0">同〈出發〉</span>；德欽在麗江北方更遠、接近西藏邊界（書中還沒到）</td></tr>
+    <tr><td><b>昆明、長江三峽</b></td><td>K 的建議返家路線（背景）</td><td>昆明同〈出發〉；三峽在四川東部到湖北，離此很遠</td></tr>
+    </tbody></table></div>
+</section>
+
+<section id="ch01-d">
+  <h2><span class="k">D</span>本章地圖<small class="small">（只標到本章為止出現的地點；紅色是本章新地點，灰色是前面出現過或背景）</small></h2>
+  <p><b>① 麗江與虎跳峽在雲南的位置</b></p>
+  <div id="ch01-map1" class="map"></div>
+  <p class="small">德欽、白馬雪山只是背景，這章沒去。</p>
+  <p><b>② 虎跳峽：橋頭→中虎跳→大具</b></p>
+  <div id="ch01-map2" class="map"></div>
+  <p class="small"><span class="tag i">我的整理</span>三個紅點取自 OpenStreetMap 的地名位置，是約略點；虛線只是「由西向東、順著峽谷」的示意，不是實際路線。玉龍（南）與哈巴（北）標在山的大致位置，用來看出峽谷夾在兩山之間。</p>
+</section>
+
+<section id="ch01-e">
+  <h2><span class="k">E</span>移動</h2>
+  <ul class="clean">
+    <li><span class="tag b">書中</span><b>台灣 → 香港 → 深圳 → 麗江</b>：飛機（轉機）。</li>
+    <li><span class="tag b">書中</span><b>機場 → 古城</b>：最末一班公車，子夜。</li>
+    <li><span class="tag b">書中</span><b>古城 → 橋頭</b>：書中只寫「在橋頭下車」。</li>
+    <li><span class="tag b">書中</span><b>橋頭 → 上虎跳 → 落石段 → 瓦屋（滿天星）→ 住宿處</b>：第一天，徒步低路；走了兩小時時還沒到上虎跳。</li>
+    <li><span class="tag b">書中</span><b>住宿處 → 中虎跳 → 老渡口</b>：第二天，步行八小時近三十公里；<b>老渡口 → 大具</b>：膠筏渡江。</li>
+    <li><span class="tag b">書中</span><b>K：住宿處 → 麗江</b>：請當地人開車送回。</li>
+    <li><span class="tag b">書中</span><b>大具 → 麗江</b>：書中沒寫交通方式，只寫「幾天後你重回到麗江」。</li>
+  </ul>
+</section>
+
+<section id="ch01-f">
+  <h2><span class="k">F</span>時代事件</h2>
+  <div class="wrapx"><table>
+    <thead><tr><th>時間</th><th>事件（書中提到）</th><th>和這章場景的關係</th></tr></thead>
+    <tbody>
+    <tr><td>1996 年 2 月 3 日</td><td>麗江大地震（書中寫「芮氏七級」）</td><td>古城建築泰半傾頹，後來快速重建，今天看到的古城大多是新蓋的仿古</td></tr>
+    <tr><td>1997 年（12 月 4 日）</td><td>聯合國列為世界文化遺產</td><td>促成重建與觀光化</td></tr>
+    <tr><td>虎跳峽落石與整治（書中：作者來訪前不久）</td><td>落石砸死一整車遊客；峽谷內正在整治施工</td><td>封路段、爆破、居民與遊客待遇不同</td></tr>
+    <tr><td>2004 年秋</td><td>書中說今年滇藏沿線雨季特別漫長</td><td>夜雨、江水黃褐</td></tr>
+    </tbody></table></div>
+  <p class="small"><span class="tag n">現況</span>這次地震的規模各來源不同：中文新聞多寫 7.0 級（<a href="https://news.sina.cn/sa/2008-06-18/detail-ikknscsk3861905.d.html">新浪</a>），英文維基百科寫矩震級 6.6（<a href="https://en.wikipedia.org/wiki/1996_Lijiang_earthquake">Wikipedia</a>）；書中「芮氏七級」與中文常見說法一致。古城列入世界遺產的日期為 1997 年 12 月 4 日（<a href="https://zh.wikipedia.org/wiki/%E9%BA%97%E6%B1%9F%E5%8F%A4%E5%9F%8E">維基百科</a>）。</p>
+</section>
+
+<section id="ch01-h">
+  <h2><span class="k">H</span>名稱對照</h2>
+  <ul class="clean">
+    <li><b>麗江古城 ＝ 大研古城 ＝ 大研鎮古城</b>：書中寫「麗江大研鎮古城」，維基百科寫「麗江古城位於古城區」。</li>
+    <li><b>龍X客棧</b>：書中寫作「龍X」，校對版 EPUB 確認 X 是原書的寫法（刻意遮名）；書中說這條街上東北人開的客棧都取類似的「龍X甚麼」店名。</li>
+    <li><b>三坊一照壁</b>：納西民居最常見的合院格局，三面是房、一面是照壁；正房較高、朝南面向照壁，天井常鋪磚石並種花（<a href="https://www.travelchinaguide.com/attraction/yunnan/lijiang/residential.htm">China Travel Guide</a>，旅遊網站，僅供理解）。</li>
+    <li><b>上、中、下虎跳</b>：虎跳峽由西向東分三段，書中走過上虎跳與中虎跳，終點是老渡口／大具。</li>
+    <li><b>低路／高路</b>：書中對兩條徒步路線的稱呼；低路沿江，高路翻山。</li>
+    <li><b>滿天星</b>：書中指中虎跳一帶急流撞亂石激出的漩渦與浪花；不是正式景點名。</li>
+    <li><b>中甸</b>：書中稱北岸哈巴雪山所在為「中甸縣區」。<span class="tag n">現況</span>中甸縣後來改稱香格里拉；維基百科寫哈巴雪山屬香格里拉市（<a href="https://zh.wikipedia.org/wiki/%E5%93%88%E5%B7%B4%E9%9B%AA%E5%B1%B1">維基百科</a>）。</li>
+    <li><b>老渡口／大具</b>：書中寫法；大具現為玉龍縣的一個鄉。</li>
+    <li><b>K</b>：作者的朋友，書中只用字母。</li>
+  </ul>
+</section>
+
+<section id="ch01-i">
+  <h2><span class="k">I</span>特色</h2>
+  <ul class="clean">
+    <li><span class="tag b">書中</span><b>納西古樂（宣科）</b>：作者最後一日花錢聽的一場演出。<span class="tag n">現況</span>有報導說宣科 2023 年去世、享年 93 歲（<a href="https://c.m.163.com/news/a/L2RJLFER0552M20P.html">網易</a>）；他之後古樂會的營運，我沒有查到可靠資料。</li>
+    <li><span class="tag b">書中</span><b>放水燈</b>：古城水畔餐廳旁，遊客把水燈放在水面上。</li>
+    <li><span class="tag b">書中</span><b>木府大院</b>：作者不願買票進去。<span class="tag n">現況</span>木府原是世襲土司木氏的衙署（搜尋摘要；我沒有逐頁查證細節）。黑龍潭我沒有查。</li>
+    <li><span class="tag b">書中</span><b>東北人的客棧街</b>：書中現象；我沒有查到現況。</li>
+  </ul>
+</section>
+
+<section id="ch01-g">
+  <h2><span class="k">G</span>書中 vs 現況<small class="small">（可能劇透，先讀完本章再開）</small></h2>
+  <details>
+    <summary>打開看今日的差別</summary>
+    <ul class="clean">
+      <li><b>古城</b>：<span class="tag b">書中</span>地震後快速重建、已觀光化。<span class="tag n">現況</span>2021 年《人民日報》報導，古城自 2019 年起對核心區業態做動態清單管理，想減少「千店一面」（<a href="https://paper.people.com.cn/rmrbwap/html/2021-01/14/nw.D110000renmrb_20210114_1-12.htm">人民日報</a>）；2018 年有報導說古城客棧供過於求（<a href="https://news.pedaily.cn/201811/438322.shtml">投資界</a>）。我沒有查到書中那條東北人客棧街的現況。</li>
+      <li><b>機場到古城</b>：<span class="tag b">書中</span>子夜最後一班公車。<span class="tag n">現況</span>機場以高速公路連接城區（<a href="https://zh.wikipedia.org/wiki/%E9%BA%97%E6%B1%9F%E4%B8%89%E7%BE%A9%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4">維基百科</a>）；我沒有查到現在的公車班次。</li>
+      <li><b>中虎跳</b>：<span class="tag b">書中</span>作者能下到江邊、蹲在岸石上。<span class="tag n">現況</span>有報導說中虎跳（發呆石）入口被封閉，景區稱整個中虎跳屬未開發區域；香格里拉文旅局也發出禁止進入未開發區域的安全提示（<a href="https://m.jiemian.com/article/12662389.html">界面新聞</a>）。這些報導的年份我沒有查清楚，開放狀態請以景區公告為準。2026 年 7 月 31 日，虎跳峽景區因降雨導致邊坡不穩，曾臨時閉園（<a href="https://m.gmw.cn/2026-08/01/content_1304541427.htm">光明網</a>），這與中虎跳封閉是兩件事。</li>
+      <li><b>大具老渡口</b>：我沒有查到現在是否仍有膠筏擺渡。</li>
+      <li><b>低路</b>：我沒有查到當年（2004）施工的細節，也沒有查到低路現況。</li>
+    </ul>
+  </details>
+</section>
+
+<section id="ch01-src">
+  <h2>照片與來源</h2>
+  <p class="small">所有照片都是 Wikimedia Commons 的真實照片（沒有 AI 生成），作者、授權、原頁連結在各圖下方。照片是直接連到 Commons 的縮圖（約 960 px），沒有存在這個資料夾裡，需要連網才顯示；地圖底圖 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> 貢獻者，程式 <a href="https://leafletjs.com">Leaflet</a>，也需連網。</p>
+  <p class="small">原文依校對版 EPUB（你提供的 OCR md 僅用來對照）；本章擷取稿見 <code>chapters/ch01.md</code>。</p>
+</section>
+
+<nav class="pn"><a href="#ch00">← 出發</a><a href="#ch02">之二 →</a></nav>
+</div></article>
+<article class="chap" id="ch02" data-label="之二　瀘沽湖的女兒"><header class="top"><div class="wrap">
+  <div class="crumb"><a href="#home">《轉山》章節導讀</a> › 之二</div>
+  <h1>之二　瀘沽湖的女兒</h1>
+  <p>書中時間：秋天（章內沒寫日期；〈自序〉說十月六日出發，約為 2004 年秋）｜場景：瀘沽湖（里格）、四川境內的摩梭村、神女山</p>
+</div></header><nav class="sticky"><div class="wrap">
+  <a href="#ch02-a">30 秒</a><a href="#ch02-b">場景</a><a href="#ch02-c">地點</a><a href="#ch02-d">地圖</a><a href="#ch02-e">移動</a><a href="#ch02-f">事件</a><a href="#ch02-h">名稱</a><a href="#ch02-i">特色</a><a href="#ch02-g">現況</a><a href="#ch02-src">來源</a>
+</div></nav><div class="wrap">
+<nav class="pn"><a href="#ch01">← 之一</a><a href="#ch03">之三 →</a></nav>
+
+<section id="ch02-a">
+  <h2><span class="k">A</span>讀前 30 秒</h2>
+  <div class="card quick">
+    <ul class="clean">
+      <li>作者<b>一個人</b>來到雲南與四川交界的<b>瀘沽湖</b>，落腳在北岸的<b>里格村</b>，住進湖邊的小旅社（朋友 K 這章沒有出現）。</li>
+      <li>他在篝火晚會上認識摩梭女子<b>松娜</b>；隔天她說想回到<b>四川邊境的神女山</b>——母親年輕時求子的洞穴，她說那裡「算我真正出生的地方」。作者把原先的計畫延後，陪她走。</li>
+      <li>他們先<b>徒步到四川境內的摩梭村</b>找她的親戚，再雇一位<b>彝族老嚮導</b>牽馬，走兩天山路；路上作者猜這是<b>茶馬古道的分支</b>。</li>
+      <li>章末有一小節<b>【後記】</b>，寫的是「旅程之後」的事；這頁把它收在摺疊區，讀完本章再開。</li>
+    </ul>
+  </div>
+  <div class="card">
+    <p><b>章節順序 ≠ 時間順序</b></p>
+    <p><span class="tag b">書中</span>〈之一〉最後寫的是作者回到麗江、開箱組裝單車、在古城度過最後一日。可是〈之二〉裡，松娜問他何時離開，他說「準備明天出發到中甸，然後一路騎著單車去拉薩」；章末他說自己要「沿著寧蒗的路線回麗江，準備自己另一次出發的行李」；松娜邀他同行時，書中寫他「把原先的計畫延後」。另外，〈之一〉在大具的那一晚，他盤算「上玉龍雪山繞繞或者到更遠的瀘沽湖」。〈自序〉列的路線是：麗江、虎跳峽、瀘沽湖，折回麗江後再北上中甸。</p>
+    <p><span class="tag i">我的整理</span>依據上面這幾句，瀘沽湖這一趟是<b>出發前的側線</b>，要放在「去中甸、騎單車」之前。但書中沒有說它夾在〈之一〉的哪兩段之間：〈之一〉結尾的「幾天後重回到麗江」與〈之二〉的「折回麗江」是同一次還是兩次，我無法確定。我傾向把瀘沽湖看成是「大具之後、回麗江之前」那幾天，但這是推測。另外，這章作者步行、沒有提到單車，單車的下落書中沒寫（我推測仍留在麗江）。</p>
+  </div>
+</section>
+
+<section id="ch02-b">
+  <h2><span class="k">B</span>本章場景</h2>
+  <p class="small"><span class="tag i">我的整理</span>這章裡的摩梭文化，多數是作者與松娜（以及幾位當地人）交談得來的說法，不是我查證的事實；我在後面用「現況」標籤補上可靠來源的背景。一位旅人聽到的，不代表整個瀘沽湖地區的摩梭人。書中人物的私人處境，這裡只寫到理解本章所需的程度。</p>
+
+  <h3>進湖前：閘門與門票</h3>
+  <p><span class="tag b">書中</span>進入瀘沽湖前的「十幾公里路」，有一道橫路的閘門，兩個翹腳抽菸的男人要他先買票才讓通行。作者心裡咒罵：憑甚麼把少數民族與大地資源圈成「如動物園般的領地」賤賣給遊客；但為了進湖，他還是掏錢買了票。他也自嘲：想找「人煙罕至的世外桃源」，可是一般吃點苦的旅人同樣到得了——能去的地方「這麼多，也那麼少」。</p>
+
+  <h3>環湖公路：落水與里格</h3>
+  <p><span class="tag b">書中</span>他沿環湖公路走，沒有在<b>落水村</b>停歇：那裡聲名很大，但「一切配置都是為了觀光的旅行團」。他照地圖指示繼續往北，<b>繞過一座山樑</b>，來到較冷清的<b>里格村</b>。里格的十幾戶民居全傍湖而建，家家門前多半蓋了規模不一的旅社、酒吧；經營者大多是外地投資的漢人，村民自己還沒有那種條件，就把傳統的宿屋搬到旅社後方——作者稱這是「現代與傳統之間的結盟關係」。</p>
+  <div class="photos">
+    <figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/1_luguhu_ligedao_2018.jpg/960px-1_luguhu_ligedao_2018.jpg" alt="從高處俯瞰里格半島的木造建築與寬闊的湖面" loading="lazy"><figcaption>里格半島的木造建築與湖面（2018 年 6 月，從高處拍；Commons 說明只寫「瀘沽湖里格村」，不一定是書中的「月兒彎彎小島」，也不是 2004 年的樣子）<span class="cr">攝影：Chensiyuan ／ CC BY-SA 4.0 ／ <a href="https://commons.wikimedia.org/wiki/File:1_luguhu_ligedao_2018.jpg" target="_blank" rel="noopener">Commons</a></span></figcaption></figure>
+  </div>
+
+  <h3>月兒彎彎的小島與湖畔旅社</h3>
+  <p><span class="tag b">書中</span>他避開遊客多的地方，順著湖邊小徑走到底，涉過幾處淺水灘，踩上「月兒彎彎的小島」，那裡的旅社相對清幽。他是湖畔旅社<b>唯一的客人</b>；老闆出外旅遊，招呼他的是新嫁到旅社後方民居的摩梭婦人，她坐在高高的石梯上啃地瓜、腳踝泡在淺水裡，說這裡下了好久的雨、湖水滿到腳下，這兩天放晴、湖水要變清了，「你的運氣真好」。</p>
+  <p><span class="tag b">書中</span>房間的木窗掛著淺藍色布簾，掀開就看到垂下來的柳葉；近處的水岸像一片抖動的金子，<b>兩艘豬槽船</b>橫豎浮在水面，遠處綠山上點著金黃的油菜花，倒影在湖面搖晃；作者說自己像是溢進畫裡，成了莫內筆下的一個點。黃昏時，湖面是一片紅光。</p>
+  <p><span class="tag b">書中</span>屋外板凳上，有一位十歲的小幫傭在寫功課，作者聽說旅社老闆包她吃住和上學，每月給她五十元。</p>
+  <div class="photos">
+    <figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Beautiful_boat_-_panoramio.jpg/960px-Beautiful_boat_-_panoramio.jpg" alt="藍色湖面上一艘載著數人的細長小船" loading="lazy"><figcaption>湖上的小船（Commons 標題 beautiful boat；拍攝座標落在里格半島一帶，2012 年 1 月，冬季）。船是不是豬槽船，我只能依細長的形狀猜，Commons 沒寫<span class="cr">攝影：jason_she ／ CC BY-SA 3.0 ／ <a href="https://commons.wikimedia.org/wiki/File:Beautiful_boat_-_panoramio.jpg" target="_blank" rel="noopener">Commons</a></span></figcaption></figure>
+    <figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Boat_on_Lugu_Lake.jpg/960px-Boat_on_Lugu_Lake.jpg" alt="逆光的湖面與一艘小船，後方是暗綠的山" loading="lazy"><figcaption>瀘沽湖上的小船（Commons 說明為「當地摩梭人的船」，2015 年 9 月）；是否就是書中說的豬槽船，我不確定<span class="cr">攝影：Evilbish ／ CC BY-SA 4.0 ／ <a href="https://commons.wikimedia.org/wiki/File:Boat_on_Lugu_Lake.jpg" target="_blank" rel="noopener">Commons</a></span></figcaption></figure>
+  </div>
+
+  <h3>祖母屋的晚飯與篝火晚會</h3>
+  <p><span class="tag b">書中</span>晚飯在一間祖母屋裡（書中沒明說是誰家，從上下文看應是旅社主人一家）：老祖母在火塘前的地上擺滿熱菜；摩梭壯丁把作者拖到中央的板凳上，還說客人要吃滿<b>三大碗米飯</b>才准出門。老祖母本人卻窩在暗處，連碗筷都沒拿；作者問了一圈得到一句「祖母吃別的」，這與他熟讀的摩梭知識大不相同，他自問：是摩梭文化改寫了，還是自己理解錯了？</p>
+  <p><span class="tag b">書中</span>管家邀人去篝火晚會，作者推辭不成被架出門，後來又在路上遇到那位他答應拿藥給她生病孩子的女子（松娜），把藥交給了她；入場遊客一人十元，是他一晚住宿費的一半，摩梭人不用錢。松娜告訴他村裡的做法：<b>每戶至少派一人</b>參加，賺的錢多半用來建設村裡的公共設備，有剩才各戶均分；白天帶遊客划船的工作，也是各家輪流派人，不能依遊客喜好指定或殺價。作者對這種「共產制度」的有條不紊感到意外。</p>
+  <p><span class="tag b">書中</span>晚會上，摩梭男人高壯、戴牛仔帽、穿斜釦上衫；女人盛裝，長髮盤頭鑲粉花、戴珠鏈、穿豔紅外衣配白紗百褶裙。眾人圍圈牽手跳舞，接著遊客與摩梭人分兩隊對歌，唱的是華語流行歌——作者又好笑又感嘆，這些歌竟傳到這個「女兒國度」。書中也提到網路上流傳的說法，說有些女遊客就是為了見某位摩梭男子而來；作者只是借此想像遊客以「自然和風俗之名」懷抱的期待，沒有查證。</p>
+
+  <h3>隔天早晨：松娜的祖母屋</h3>
+  <p><span class="tag b">書中</span>清晨作者在湖邊，想起夢裡一句話「有一天，我將出發追尋」。他依約去松娜家道別：門柵虛掩，庭埕裡一位老婦在剝玉米，用單音的漢語把他請進祖母屋。書中說：祖母屋由厚實的木柱搭成，是每位摩梭人家庭的中心，只有當家的媽媽或祖母夠資格住；火塘的火從不熄，煙把屋梁、櫥櫃上的豬膘肉（煙燻兩三年愈久愈香）和神龕上的藏傳神祇都燻黑，酥油燈點著，神明才不會餓到氣得溜出門去雲遊。一位年輕姑娘對他說，「摩梭」就是「晚上偷偷摸進來，早上偷偷溜出去」的意思。</p>
+
+  <h3>決定同行：神女山</h3>
+  <p><span class="tag b">書中</span>松娜（書中寫她二十一歲）問他為何不搭車、偏要騎單車去拉薩，兩人聊了很久。她說：要是他多待幾天，她想帶他去「一般人不知道的地方」——<b>湖的另一側、四川邊境的神女山</b>。她轉述母親的話：母親在生下她之前一直流產，有人介紹她去神女山裡的一處洞穴，摸洞裡的「女陰」，神女就保佑不再流產；松娜說「那裡算我真正出生的地方」，很想去。路程是先回母親以前住的四川小村，再轉村後的山路上去，還要兩天。她很久沒出過家門，去過最遠的地方是麗江；家人贊成並願意幫她照顧孩子、分擔工作。她說，這次沒人陪的話，自己以後可能再也沒有勇氣去了。作者「把原先的計畫延後」，答應了。</p>
+
+  <h3>路上：走婚、結婚與「傳給女兒」</h3>
+  <p><span class="tag b">書中</span>沿路遇到的摩梭人都和松娜打招呼；她說「這湖就那麼大，摩梭人就一丁點」，不是親戚就是父親的朋友（她的父親曾當過村長）。作者追問：摩梭人不是不知道自己的爸爸是誰嗎？她說有些人的確不知道，她很幸運知道。她接著講了一段家族史：走婚本來是傳統，<b>文革時期政府禁止走婚</b>、說結婚才是文明人的行為，於是她的父母辦了結婚；後來政府又突然說可以恢復走婚，但父母沒有改變，父親一直和家人同住。</p>
+  <p><span class="tag b">書中</span>作者問她喜歡走婚還是結婚，她說結婚比較有保障；她也談到自己的關係（這是她個人的處境，這裡不展開）。她說母親認為她是家裡最聰明的女兒，打算把家裡的一切傳給她，所以她必須「更小心更有責任」，扛起這個家。她亮出手腕上的<b>銀手環</b>：愈戴愈細，因為會滲進每位戴過的人的血液，以後她要把它傳給下一位掌管祖母屋的女兒。她的兩位姊姊在遠方的城市打工，她確信她們有一天會回來。作者在這裡寫下自己的感觸：他希望面對外來強勢衝擊的摩梭文化「尚有自己的一縷餘燼」，但每個人都有選擇自己未來的權利。</p>
+
+  <h3>松娜講的「母親湖」傳說</h3>
+  <p><span class="tag b">書中</span>松娜指著湖邊的陡岩，說了一個傳說：很早以前這裡是乾涸貧瘠的土地，一個孩子在岩壁下的洞裡發現一條大魚，約定只要替牠保密，每天可以割一塊魚肉，隔天肉又會長好；孩子一家因此不再挨餓。後來秘密在村裡走漏，貪心的人把魚拖出洞口，地底的水洶湧而出，淹沒整個村莊；一位機警的母親把孩子抱進正在餵豬的木槽，自己卻淹死了。那個倖存的孩子成為摩梭人最早的祖先，這片淹沒的土地為紀念母親，被叫作「<b>母親湖</b>」。作者說，這就是豬槽船與「母親湖」之名的由來。</p>
+  <p><span class="tag n">現況</span>旅遊網站上流傳的版本大同小異但細節不同（例如有的說是孤兒、有的說兩個孩子），我沒有找到可靠的學術或民俗文獻出處，只能視為民間流傳的故事（例如<a href="https://gs.ctrip.com/html5/you/sight/yanyuan3142/148758441.html">攜程攻略</a>，旅遊網站，僅供參考）。</p>
+
+  <h3>四川境內的摩梭村</h3>
+  <p><span class="tag b">書中</span>從雲南的湖畔徒步到四川邊境的摩梭村，走了一天，路程「僅僅十幾公里」。松娜帶他離開環湖公路，爬、下切各種意想不到的捷徑，穿過密林和比人高的玉米田。她在村頭小店買了米酒、香菸、餅食，去拜訪阿姨和舅舅；這裡是她童年成長的地方，她已八年沒回來。她遇到認得她的表哥，塞給他一百元（說他有肺病、無法工作，這裡又比較落後）。</p>
+  <p><span class="tag b">書中</span>表哥轉述：上山的路很難走，要租<b>兩匹馬</b>，帶棉被、糧食、飲水和蠟燭，還要雇一位熟悉山路、能和彝族溝通的導遊；否則兩天內不是走不到神女山，就是遭那地盤上的彝族「流氓」搶或殺。<span class="tag i">我的整理</span>這是書中人物轉述的警告，我沒有查到相關資料，不判斷；書中後面幫忙的老嚮導是彝族，路上也有彝族婦人拿蘋果給他們吃。</p>
+  <p><span class="tag b">書中</span>進阿姨家前，松娜只交代他一句：不要談起「走婚」。作者的觀察是：四川這側的摩梭村單調簡樸，中年以上的女人幾乎聽不懂漢語，男人踏實工作、早出晚歸；他覺得雲南那幾個旅遊村裡的男人好像整天打牌、唱歌、跳舞，做些輕鬆的閒活。他說這個母系的國度「雖然重女，卻不輕男」。（這是他的印象，我沒有查證。）松娜的阿姨們這八年間都有了自己的祖母屋，火塘仍沒熄。夜裡，松娜請表哥、舅舅們在路邊吃燒烤，大家唱摩梭歌迎接作者，他回唱〈望春風〉和〈阿里山的姑娘〉。</p>
+
+  <h3>山路與川滇茶馬古道</h3>
+  <p><span class="tag b">書中</span>第二次公雞啼時出發，走進茂密山林：日照強、泥土鬆軟滑溜、山徑陡斜、荒草高過膝；作者落在彝族老嚮導與松娜後面。土丘裸岩上依稀看得出馬蹄踩過的印子，他說「這山徑或許是一條川滇茶馬古道的分支」。他用指南針和地圖對照，判斷順著小徑往北走，應該會到<b>四川木里</b>一帶——書中說洛克的手記描寫過那裡有牛奶般的河水、貢嘎雪山、央邁勇雪山，希爾頓小說裡的「香巴拉」（香格里拉）似乎也隱隱指向那一帶。（書中註腳的介紹見 I。）</p>
+  <p><span class="tag b">書中</span>老嚮導牽著馬走在前面，不愛說話，只有遞菸才咧嘴笑；偏僻山鄉的民居多築人高的木刺圍籬，家犬突然竄出狂吠，門口的主人多是「鷹眼」般警戒的表情；也有戴傘帽的彝族婦人大方拿出竹筐裡的蘋果給他們解渴。晚上他們在空曠平野升火、煮水、吃泡麵；嚮導要每人在離火堆十米處灑些尿水，說這樣可以向附近的野獸宣示領地，也能防止孤魂野鬼來打擾。第二天早晨先往北切、再往西南走，松娜扭傷腳踝仍堅持不讓人攙扶。</p>
+
+  <h3>神女山的洞穴</h3>
+  <p><span class="tag b">書中</span>又走了一天，他們看見神女山頭飄搖的五彩旌旗。洞壁外立著兩根髹紅的木柱，洞隙只容一人側身進去；嚮導說還得往裡走百尺。兩人拿著微弱的燭火走進甬道，盡頭是一處約兩米長寬的空間，四面貼滿各種面額的紙幣；最底部的岩壁上有兩葉層狀的皺褶，表面油亮光滑，中央有小孔不斷滲出水滴，下方有一個碗狀的石盆接著。松娜跪在前面閉掌祈禱，兩頰淌著淚。作者說，這種崇拜流傳了多久，松娜與老嚮導都不知道；他們虔誠朝拜，不多質疑信仰的緣由。</p>
+  <p class="small"><span class="tag i">我的整理</span>這個洞我沒有找到可靠的位置或照片，所以頁面不放它的照片、地圖也不標。Commons 有「格姆女神洞」的照片，但那是瀘沽湖北岸另一座山上的洞穴（見 C），書中說的神女山在四川邊境、要走兩天，我不能把兩者當成同一處。</p>
+
+  <h3>回到湖畔：預定的去向</h3>
+  <p><span class="tag b">書中</span>「第四天的夕陽下」他們回到湖畔。松娜問他是否同她回里格村；他說自己要取道湖畔<b>東側的草海</b>，再沿著<b>寧蒗</b>的路線回麗江，準備另一次出發的行李。松娜問他以後還會不會到瀘沽湖；作者沒有在這章裡回答。</p>
+  <div class="photos">
+    <figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Grass_Sea_at_Lugu_Lake.jpg/960px-Grass_Sea_at_Lugu_Lake.jpg" alt="草海的水面、水草與遠處的山" loading="lazy"><figcaption>草海一帶（Commons 標 Grass Sea，2009 年 10 月 25 日，也是秋天，但不是書中的 2004 年）。作者在本章只說「要取道草海」，沒有寫到那裡<span class="cr">攝影：raboveu ／ CC BY-SA 2.0 ／ <a href="https://commons.wikimedia.org/wiki/File:Grass_Sea_at_Lugu_Lake.jpg" target="_blank" rel="noopener">Commons</a></span></figcaption></figure>
+  </div>
+
+  <details>
+    <summary>章末【後記】（會透露旅程後來的結果，讀完本章再開）</summary>
+    <p><span class="tag b">書中</span>【後記】寫的是旅程結束之後：經過一個完整的秋季，作者「果真踽踽獨行到了拉薩」。松娜曾要他完成旅途後打電話告訴她最後到達的地方。他從拉薩撥電話到雲南，接電話的是松娜的母親；他沒說自己是誰，老人家說松娜去工作了，還問「你」去哪裡了那麼久、怎麼還不回來。他回答她，自己在很遠的地方，要很久才能回去。掛斷電話後，他意識到所有的路途都只是「行過」，無所謂完成。</p>
+  </details>
+</section>
+
+<section id="ch02-c">
+  <h2><span class="k">C</span>本章新地點與位置關係</h2>
+  <div class="wrapx"><table>
+    <thead><tr><th>地點</th><th>本章角色</th><th>位置關係</th></tr></thead>
+    <tbody>
+    <tr><td><b>瀘沽湖</b></td><td>主場。首見於〈之一〉（只是作者在大具想到「更遠的瀘沽湖」），本章完整介紹</td><td><span class="tag n">現況</span>湖在雲南北部與四川西南部之間：西半屬雲南麗江市寧蒗縣、東半屬四川涼山州鹽源縣，大致以東經 100°46′50″ 為界；海拔 2690 公尺、面積 48.45 平方公里（維基百科內文另有 50、50.3 平方公里的說法）、最大深度 93.5 公尺、東西最寬 7.3 公里、南北最長 9.3 公里；兩省各說自己管的水域較大，條目沒有給權威劃分（<a href="https://zh.wikipedia.org/wiki/%E7%80%98%E6%B2%BD%E6%B9%96">維基百科</a>）。座標約 27.706, 100.790（OpenStreetMap 湖體點）</td></tr>
+    <tr><td><b>閘門（進湖前十幾公里）</b></td><td>買票才放行</td><td>書中沒寫位置，地圖不標。現況見 G</td></tr>
+    <tr><td><b>環湖公路</b></td><td>作者沿路北行；後來離開公路走捷徑</td><td>書中只說沿湖的公路；不標</td></tr>
+    <tr><td><b>落水村</b></td><td>經過、沒停：「一切配置都是為了觀光的旅行團」（書中）</td><td>在湖的西南岸一帶、里格之南。OpenStreetMap 的「大洛水」村約 27.683, 100.769（<span class="tag i">我的整理</span>「落水」「洛水」寫法並存，我把「大洛水」當成書中的落水村，約略）。<span class="tag n">現況</span>維基百科的寧蒗縣條目寫「摩梭人聚居地，主要在落水村」（<a href="https://zh.wikipedia.org/wiki/%E5%AF%A7%E8%92%97%E5%BD%9D%E6%97%8F%E8%87%AA%E6%B2%BB%E7%B8%A3">維基百科</a>）</td></tr>
+    <tr><td><b>里格村（里格半島）</b></td><td>落腳處、篝火晚會、松娜的家</td><td>在湖的北側。OpenStreetMap：里格（村落）約 27.732, 100.746，里格半島（岬）約 27.730, 100.750，皆約略。<span class="tag n">現況</span>維基百科寫里格半島狹長、最窄處約 15 公尺（<a href="https://zh.wikipedia.org/wiki/%E7%80%98%E6%B2%BD%E6%B9%96">維基百科</a>）；旅遊網站（攜程）寫與陸地相連的北面小路只有 2 公尺寬（<a href="https://gs.ctrip.com/html5/you/sight/105/63750.html">攜程攻略</a>）。兩個數字量的是不是同一處，我沒有對上，不判斷</td></tr>
+    <tr><td><b>月兒彎彎的小島</b></td><td>湖畔旅社所在（書中：順湖邊路走到底、涉過淺水灘）</td><td>我沒有查到「月兒彎彎」的位置或資料；不確定它就是里格半島的哪一處，地圖不標</td></tr>
+    <tr><td><b>草海</b></td><td>預定去向（作者說要取道草海）</td><td><span class="tag n">現況</span>維基百科寫草海在湖的東南面，是長滿水草的大片濕地，也是湖水的出口（<a href="https://zh.wikipedia.org/wiki/%E7%80%98%E6%B2%BD%E6%B9%96">維基百科</a>）。OpenStreetMap 的「小草海」約 27.727, 100.827（屬四川鹽源一側），約略</td></tr>
+    <tr><td><b>四川境內的摩梭村</b></td><td>松娜母親舊居；阿姨、舅舅、表哥</td><td>書中：從雲南湖畔徒步一天，「僅僅十幾公里」；沒寫村名。四川這一側的湖岸屬鹽源縣（見上），但我不能因此推定是哪個村；不標</td></tr>
+    <tr><td><b>神女山</b></td><td>洞穴；松娜說的「真正出生的地方」</td><td>書中：在四川邊境，從四川小村轉山路上去還要兩天；沒有更精確的位置。<span class="tag i">我的整理</span>我查到湖北岸尼賽村旁有<b>格姆女神山</b>（OpenStreetMap 約 27.755, 100.747），山上有「女神洞」，旅遊資料說可從尼賽村搭索道上去、每年農曆七月二十五日的轉山節摩梭人上山朝拜（<a href="https://www.yunnanexploration.com/?p=16882">旅遊網站</a>，僅供參考）。書中的神女山離湖要走兩天、在四川邊境，與它看起來不是同一處，但我沒有查到可以確定的資料，不標地圖</td></tr>
+    <tr><td><b>寧蒗</b></td><td>松娜的伴侶來自寧蒗（背景）；作者預定回程取道寧蒗</td><td><span class="tag n">現況</span>寧蒗彝族自治縣屬雲南省麗江市，1956 年 9 月 20 日成立（<a href="https://zh.wikipedia.org/wiki/%E5%AF%A7%E8%92%97%E5%BD%9D%E6%97%8F%E8%87%AA%E6%B2%BB%E7%B8%A3">維基百科</a>）。座標約 27.282, 100.847（OpenStreetMap 縣域點，約略）。書中沒走到，所以灰點</td></tr>
+    <tr><td><b>川滇茶馬古道（分支）</b></td><td>作者推測山徑「或許是」其分支</td><td>書中是推測。<span class="tag n">現況</span>維基百科把茶馬古道寫成橫斷山區與青藏高原之間的古代商業路網，條目沒有提到瀘沽湖、木里或寧蒗，也沒有「川滇支線」的說法（<a href="https://zh.wikipedia.org/wiki/%E8%8C%B6%E9%A6%AC%E5%8F%A4%E9%81%93">維基百科</a>；我只讀到條目前段）。所以我查不到這條山徑是不是古道，不標</td></tr>
+    <tr><td><b>四川木里</b></td><td>背景：作者用指南針判斷北行可到</td><td>木里藏族自治縣在四川涼山州西部，前身是原鹽源縣的木里土司轄區，1953 年 4 月 1 日改為自治縣（<a href="https://zh.wikipedia.org/wiki/%E6%9C%A8%E9%87%8C%E8%97%8F%E6%97%8F%E8%87%AA%E6%B2%BB%E7%B8%A3">維基百科</a>）。座標約 27.929, 101.279（縣域點，約略）；書中沒到，所以灰點</td></tr>
+    <tr><td><b>中甸（香格里拉）</b></td><td>預定的下一站：「明天出發到中甸」</td><td>首見於〈之一〉（背景，哈巴雪山所屬的「中甸縣區」）；本章只是作者說的計畫。<span class="tag n">現況</span>中甸縣 2001 年 12 月 17 日經民政部批准更名香格里拉縣（<a href="https://zh.wikipedia.org/wiki/%E9%A6%99%E6%A0%BC%E9%87%8C%E6%8B%89%E5%B8%82">維基百科</a>）。座標用縣城建塘鎮一帶約 27.82, 99.70（OpenStreetMap／維基百科，約略）</td></tr>
+    <tr><td><b>麗江、拉薩</b></td><td>松娜去過最遠的地方、作者的回程點；拉薩是作者說的目的地</td><td>麗江同〈出發〉、〈之一〉；拉薩同〈出發〉</td></tr>
+    </tbody></table></div>
+</section>
+
+<section id="ch02-d">
+  <h2><span class="k">D</span>本章地圖<small class="small">（只標到本章為止出現的地點；紅色是本章新地點，灰色是前面出現過或背景）</small></h2>
+  <p><b>① 瀘沽湖在雲南、四川交界的位置</b></p>
+  <div id="ch02-map1" class="map"></div>
+  <p class="small"><span class="tag i">我的整理</span>虛線只是示意「書中說的預定回程：湖畔→寧蒗→麗江」，不是實際路線。木里、中甸、寧蒗在本章只是背景或計畫。</p>
+  <p><b>② 瀘沽湖：落水、里格與草海</b></p>
+  <div id="ch02-map2" class="map"></div>
+  <p class="small"><span class="tag i">我的整理</span>座標都取自 OpenStreetMap 的地名位置，是約略點。神女山、四川境內的摩梭村、月兒彎彎小島的位置沒有查到，所以不標。虛線只是書中「環湖公路往北」和「預定往草海」的示意。</p>
+</section>
+
+<section id="ch02-e">
+  <h2><span class="k">E</span>移動</h2>
+  <ul class="clean">
+    <li><span class="tag b">書中</span><b>麗江 → 瀘沽湖</b>：書中沒寫搭什麼、走哪條路，只寫進湖前十幾公里有閘門。</li>
+    <li><span class="tag b">書中</span><b>閘門 → 落水（不停）→ 里格</b>：沿環湖公路往北，繞過一座山樑；之後順湖邊小徑、涉淺水灘到月兒彎彎小島。</li>
+    <li><span class="tag b">書中</span><b>里格 → 四川邊境的摩梭村</b>：步行一天（書中說僅十幾公里），離開公路走捷徑。</li>
+    <li><span class="tag b">書中</span><b>四川摩梭村 → 神女山</b>：步行，彝族老嚮導牽馬；中間夜宿空曠平野一晚；先往北、再往西南。書中事先說「還要兩天」。</li>
+    <li><span class="tag b">書中</span><b>神女山 → 瀘沽湖畔</b>：「第四天的夕陽下」回到湖畔（書中沒寫回程細節，天數從哪天算起也沒說清楚）。</li>
+    <li><span class="tag b">書中</span><b>預定</b>：湖畔 → 草海（湖東側）→ 沿寧蒗路線 → 麗江 → 中甸 → 單車去拉薩。（只是作者說的計畫。）</li>
+  </ul>
+</section>
+
+<section id="ch02-f">
+  <h2><span class="k">F</span>時代事件</h2>
+  <div class="wrapx"><table>
+    <thead><tr><th>時間</th><th>事件（書中提到）</th><th>和這章場景的關係</th></tr></thead>
+    <tbody>
+    <tr><td>文革時期（書中沒寫年份）</td><td>松娜轉述：政府禁止走婚、說結婚才是文明人的行為；她的父母因此辦理結婚。後來政府又突然說可以恢復走婚，但她的父母沒有改變，父親一直與家人同住</td><td>說明她家為什麼是「結婚」的父母，卻又在湖邊的母系家庭裡</td></tr>
+    <tr><td>2004 年秋（章內沒寫）</td><td>湖畔下了「好久好久的雨」，這兩天才放晴</td><td>湖水混濁、將轉清；書中說「運氣真好」</td></tr>
+    </tbody></table></div>
+  <p class="small"><span class="tag n">現況</span>關於文革期間的走婚政策，我只找到概括性的說法，年份和細節不一致：維基百科寫「文化大革命時期中國政府曾廢除過摩梭族的走婚制，強迫一夫一妻制，少數人領有結婚證，但暗地裡仍行走婚」（<a href="https://zh.wikipedia.org/wiki/%E8%B5%B0%E5%A9%9A">維基百科</a>）；NPR 的報導寫 1966–1976 的文革期間曾禁止母系家庭（<a href="https://www.npr.org/sections/parallels/2016/11/26/501012446/the-place-in-china-where-the-women-lead">NPR</a>，我只讀到搜尋摘要）；另一篇報導引述一位摩梭人說，1975 年開始過一場「一夫一妻」運動（<a href="https://medium.com/the-lily/inside-a-fading-chinese-culture-ruled-by-women-e914d821079f">The Lily</a>，個人口述，同樣只讀到搜尋摘要）；中國發展簡報寫 1970 年代部分村落推行一夫一妻並登記結婚，80 年代後一些村落又恢復走婚（<a href="https://www.chinadevelopmentbrief.org.cn/news/detail/66404.html">中國發展簡報</a>，我只讀到搜尋摘要）。我沒有找到官方文件或針對里格村的紀錄，所以書中松娜的家族情況，只能當作她個人的轉述。</p>
+</section>
+
+<section id="ch02-h">
+  <h2><span class="k">H</span>名稱對照</h2>
+  <ul class="clean">
+    <li><b>瀘沽湖 ＝ 母親湖</b>：「母親湖」是松娜講的稱呼（書中）。<span class="tag n">現況</span>維基百科另列「落水海子」為別稱之一（<a href="https://zh.wikipedia.org/wiki/%E7%80%98%E6%B2%BD%E6%B9%96">維基百科</a>）。</li>
+    <li><b>摩梭人</b>：<span class="tag n">現況</span>維基百科寫雲南的摩梭人被劃為納西族、四川的摩梭人被劃為蒙古族（<a href="https://zh.wikipedia.org/wiki/%E6%91%A9%E6%A2%AD%E4%BA%BA">維基百科</a>）；英文維基百科寫摩梭人也自稱 Na，有些摩梭人不喜歡被稱為納西（<a href="https://en.wikipedia.org/wiki/Mosuo">Wikipedia</a>）。</li>
+    <li><b>走婚</b>：<span class="tag n">現況</span>維基百科的摩梭人條目寫：男方夜間進入女方的花樓稱「摩入」，天亮前離開稱「梭出」；男性稱女情人為「阿夏」，女性稱男情人為「阿注」（<a href="https://zh.wikipedia.org/wiki/%E6%91%A9%E6%A2%AD%E4%BA%BA">維基百科</a>）。書中那位姑娘說的「晚上偷偷摸進來，早上偷偷溜出去」，意思與此相近；是不是詞源，我沒有查。</li>
+    <li><b>祖母屋</b>：<span class="tag n">現況</span>維基百科寫祖母屋又稱堂屋，是家庭活動的中心，火塘的火代表家族命脈、不能熄滅；成年女性住二樓的「花樓」（同上）。</li>
+    <li><b>豬槽船</b>：書中寫法；旅遊資料說是由一根圓木鏤空、兩頭削尖的摩梭人船，摩梭語叫「日故」（<a href="https://gs.ctrip.com/html5/you/sight/yanyuan3142/148758441.html">攜程攻略</a>，旅遊網站，僅供參考；我沒有查到學術出處）。</li>
+    <li><b>里格</b>：書中寫「里格村」；OpenStreetMap 有「里格」村落與「里格半島」。</li>
+    <li><b>神女山</b>：書中寫法；我沒有查到對應的正式地名（見 C）。</li>
+    <li><b>香格里拉／香巴拉</b>：書中寫「香巴拉」（香格里拉），註腳說「香格里拉」一詞出自希爾頓的小說《消失的地平線》。</li>
+  </ul>
+</section>
+
+<section id="ch02-i">
+  <h2><span class="k">I</span>特色</h2>
+  <ul class="clean">
+    <li><span class="tag b">書中</span><b>母系家庭與祖母屋</b>：書中說祖母屋只有當家的媽媽或祖母夠資格住，火塘不熄，煙燻的屋梁與豬膘肉；松娜的母親打算把家傳給她，銀手環一代傳一代。<span class="tag n">現況</span>維基百科寫走婚的摩梭家庭成員以母系親屬為主，通常由年長或最有能力的老祖母當家，另有「舅掌禮儀，母掌財」的分工；男性親屬住一樓，只有花樓的房間開外窗，供走婚的男子出入（<a href="https://zh.wikipedia.org/wiki/%E6%91%A9%E6%A2%AD%E4%BA%BA">維基百科</a>）。</li>
+    <li><span class="tag b">書中</span><b>「摩梭人不知道自己的爸爸是誰？」</b>：作者這樣問，松娜說有些人的確不知道，她知道。<span class="tag n">現況</span>維基百科寫在走婚關係中，孩子由女方家撫養、男方不需負擔，但「父親與子女都知道彼此的親子關係」（同上）。</li>
+    <li><span class="tag n">現況</span><b>「母系」與「女兒國」的說法</b>：英文維基百科寫摩梭人常被稱為中國「最後的母系社會」，但「母系」「母權」這兩個詞都不足以描述他們社會組織的全貌：女性常是一家之長、財產沿女系傳承，政治權力卻常在男性手中；它也寫摩梭人認為「母權」這個標籤會帶來遊客的興趣，而遊客多半是漢人，常以「異國情調」看待，有人帶著對情愛的幻想而來，這些想像與摩梭人的社會規範並不相符（<a href="https://en.wikipedia.org/wiki/Mosuo">Wikipedia</a>，條目頁面有標示需要補充來源的段落）。書中對這種把摩梭人「標本化」的寫法表示不平。</li>
+    <li><span class="tag b">書中</span><b>篝火晚會與輪值制度</b>：每戶派人、收入先用於公共設備、划船輪流派人。<span class="tag n">現況</span>NPR 2016 年的報導說，湖邊的摩梭家庭有不少收入來自觀光：每戶分得舞會門票的一部分，也把房產出租給外來商人開客棧、餐廳；導遊估計約四分之一的摩梭人已放棄傳統的家庭結構（<a href="https://www.npr.org/sections/parallels/2016/11/26/501012446/the-place-in-china-where-the-women-lead">NPR</a>；我讀不到全文，只有搜尋摘要，那個「四分之一」是導遊的個人估計，不是統計）。我沒有查到針對里格村的分紅制度或現況資料。</li>
+    <li><span class="tag b">書中</span><b>豬槽船、母親湖</b>：見 B。</li>
+    <li><span class="tag b">書中</span><b>人類學者的造訪</b>：作者提到人類學者一次次來研究走婚。<span class="tag n">現況</span>我只讀到一篇日本九州大學的文獻摘要：1960 年代起有組織的實地調查累積大量資料，之後研究視角逐漸轉向性別與社會變遷，2000 年代中期起摩梭出身的知識分子開始對既有研究做反思與批評（<a href="https://catalog.lib.kyushu-u.ac.jp/opac_download_md/2344800/p075.pdf">九州大學 PDF</a>，僅讀搜尋摘要）。</li>
+    <li><span class="tag b">書中</span><b>約瑟夫‧洛克與詹姆斯‧希爾頓（書中註腳）</b>：註腳介紹洛克是美籍奧地利人，曾為《國家地理雜誌》探險家，在雲南、四川做了二十多年的科學考察；希爾頓是英國小說家，《消失的地平線》是「香格里拉」一詞的出處。<span class="tag n">現況</span>英文維基百科寫洛克 1884 年生於維也納，1913 年歸化美國，1922 年到麗江，之後在玉龍雪山腳下的村落住了 27 年；1924 年首次去木里王國，1925 年在《國家地理》發表〈黃教喇嘛之地〉（Land of the Yellow Lama）；1930 年的 Minya Konka（貢嘎山）文章也是他的（<a href="https://en.wikipedia.org/wiki/Joseph_Rock">Wikipedia</a>；該條目對他去世年份的內文與資訊框不一致，書中註腳寫 1962）。《消失的地平線》出版於 1933 年；中甸 2001 年更名香格里拉；至於小說的靈感究竟來自哪裡，並無定論：有人主張木里的寺院（理由是希爾頓可能讀過洛克的文章），也有人主張雲南南部、西藏等其他地方，英文維基百科列了好幾種彼此競爭的說法（<a href="https://en.wikipedia.org/wiki/Shangri-La">Wikipedia</a>）。書中寫「似乎隱隱約約」指向木里，是作者的推測。</li>
+    <li><span class="tag n">現況</span><b>貢嘎與央邁勇不在木里縣境內</b>：書中把洛克手記裡的貢嘎雪山、央邁勇雪山與木里並寫；我查到貢嘎山在四川甘孜州康定、瀘定與雅安石棉之間（<a href="https://zh.wikipedia.org/wiki/%E8%B2%A2%E5%98%8E%E5%B1%B1">維基百科</a>），央邁勇在甘孜州稻城縣（<a href="https://zh.wikipedia.org/wiki/%E5%A4%AE%E9%82%81%E5%8B%87">維基百科</a>），木里縣的條目沒提到它們。我沒有讀洛克的原文，不知道他在哪些文字裡把它們連在一起。</li>
+  </ul>
+</section>
+
+<section id="ch02-g">
+  <h2><span class="k">G</span>書中 vs 現況<small class="small">（可能劇透，先讀完本章再開）</small></h2>
+  <details>
+    <summary>打開看今日的差別</summary>
+    <ul class="clean">
+      <li><b>門票</b>：<span class="tag b">書中</span>2004 年的閘門要先買票才放行（沒寫價格）。<span class="tag n">現況</span>澎湃新聞的標題與摘要寫，2021 年 1 月 1 日起四川涼山州瀘沽湖等景區恢復門票價格（<a href="https://m.thepaper.cn/newsDetail_forward_10550208">澎湃</a>）；多數資料寫全票 70 元、半票 35 元，且川滇兩地通用（我只讀到搜尋摘要；2018 年由 100 元調為 70 元的說法同樣來自摘要）。2023 年 6 月有報導說自駕遊客只是路過省道，也被要求買 70 元的票，景區回應說若只是路過，之後會退還門票（<a href="https://www.thepaper.cn/newsDetail_forward_23490294">澎湃</a>）——和書中「在閘門被攔下買票」是同一類情況。2026 年的票價，我只找到旅遊類文章說仍是 70 元，找不到官方公告；也有文章說四川入口曾標 80 元，彼此矛盾，請以景區官方公告為準。</li>
+      <li><b>里格與環湖的開發與整治</b>：<span class="tag b">書中</span>里格村家家門前蓋旅社、酒吧，經營者多為外地漢人。<span class="tag n">現況</span>搜尋結果顯示，2018 年 11 月起，麗江瀘沽湖管理局與寧蒗縣啟動護湖專項整治，拆除沿湖的民居客棧、親水平台和碼頭，其中包括里格村的親水平台與碼頭；有報導說臨湖 80 米範圍內約 180 戶退出，並說拆除 17 處親水平台、6 個碼頭（<a href="https://m.yunnan.cn/system/2019/12/16/030545046.shtml">雲南網 2019</a>、<a href="https://www.cnr.cn/yn/yaowen/20240621/t20240621_526756781.shtml">央廣網 2024</a>；這些我只讀到搜尋摘要，央廣網頁面文字亂碼，數字需對照原文）。2023 年人民網報導有人質疑部分臨湖客棧「擦邊建」（<a href="http://society.people.com.cn/n1/2023/1030/c428181-40106261.html">人民網</a>，只讀到標題與摘要）。我沒有查到里格村現在的旅社與酒吧由誰經營、摩梭居民的收入結構，也沒有查到書中那條「湖畔旅社」還在不在。</li>
+      <li><b>交通</b>：<span class="tag b">書中</span>沒寫怎麼到瀘沽湖。<span class="tag n">現況</span>維基百科寫，寧蒗到瀘沽湖的 65 公里二級公路 2012 年 6 月通車；也列有瀘沽湖機場（位於寧蒗縣紅橋鄉，距景區約 25 公里）；同一條目又寫最近的民航機場是麗江機場，兩句我沒有對上，可能是條目新舊內容並存（<a href="https://zh.wikipedia.org/wiki/%E7%80%98%E6%B2%BD%E6%B9%96">維基百科</a>）。2004 年當時的道路與班車，我沒有查到。</li>
+      <li><b>走婚的現況</b>：<span class="tag b">書中</span>作者寫「過去傳統的走婚，早已不復存在今日的瀘沽」，同一章裡松娜自己卻是走婚。<span class="tag n">現況</span>各來源的說法不同：有來源說 1970 年代起部分村落推行登記結婚、走婚比例一度下降，80 年代後又有恢復；NPR 的報導（搜尋摘要）說遊客帶來收入，也改變了家庭結構（見 I）。我沒有找到可靠的當前比例，不下判斷。</li>
+      <li><b>神女山的洞穴</b>：我沒有查到。</li>
+      <li><b>書中的人物</b>：松娜與她的家人之後怎麼了，我沒有查，也不打算查；那是私人的事。</li>
+    </ul>
+  </details>
+</section>
+
+<section id="ch02-src">
+  <h2>照片與來源</h2>
+  <p class="small">所有照片都是 Wikimedia Commons 的真實照片（沒有 AI 生成），作者、授權、原頁連結在各圖下方；這章只放 4 張湖景與船，都不是書中的 2004 年，圖說已逐張標明。神女山洞穴沒有找到合適照片，所以不放。照片是直接連到 Commons 的縮圖（約 960 px），沒有存在這個資料夾裡，需要連網才顯示；地圖底圖 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> 貢獻者，程式 <a href="https://leafletjs.com">Leaflet</a>，也需連網。</p>
+  <p class="small">原文依校對版 EPUB；本章擷取稿見 <code>chapters/ch02.md</code>。標「我只讀到搜尋摘要」的來源，表示我沒能讀到全文，引用時請自行對照原文。旅遊網站（攜程、旅遊部落格）只用來理解背景，不當作事實依據。</p>
+</section>
+
+<nav class="pn"><a href="#ch01">← 之一</a><a href="#ch03">之三 →</a></nav>
+</div></article>
+<article class="chap" id="ch03" data-label="之三　梅里雪山前的失足"><header class="top"><div class="wrap">
+  <div class="crumb"><a href="#home">《轉山》章節導讀</a> › 之三</div>
+  <h1>之三　梅里雪山前的失足</h1>
+  <p>書中時間：秋天、黃昏到夜晚（章內沒寫日期；〈自序〉說十月六日出發，約為 2004 年秋）｜場景：白馬雪山下坡、梅里雪山、夜裡的山道、德欽縣城</p>
+</div></header><nav class="sticky"><div class="wrap">
+  <a href="#ch03-a">30 秒</a><a href="#ch03-b">場景</a><a href="#ch03-c">地點</a><a href="#ch03-d">地圖</a><a href="#ch03-e">移動</a><a href="#ch03-h">名稱</a><a href="#ch03-i">特色</a><a href="#ch03-g">現況</a><a href="#ch03-src">來源</a>
+</div></nav><div class="wrap">
+<nav class="pn"><a href="#ch02">← 之二</a><a href="#ch04">之四 →</a></nav>
+
+<section id="ch03-a">
+  <h2><span class="k">A</span>讀前 30 秒</h2>
+  <div class="card quick">
+    <ul class="clean">
+      <li>作者單車翻越<b>白馬雪山</b>（書中：苦騎三天，山口以上是四千米的白雪世界），過了山口便一路<b>下坡</b>，穿過原始森林。</li>
+      <li><b>黃昏</b>時從山彎突然看見<b>梅里雪山十三峰</b>，主峰<b>卡瓦格博</b>在夕照裡；他停車在路上來回走動，想把山「量」進眼裡。</li>
+      <li>天黑後打著頭燈夜騎，在<b>山道塌陷處</b>摔車，人車差點掉下斷崖；最後牽著壞掉的單車走到<b>德欽縣城</b>，在路口前大哭。</li>
+      <li>本章是白馬雪山、梅里雪山、德欽縣城的<b>完整介紹章</b>。</li>
+    </ul>
+  </div>
+  <div class="card">
+    <p><b>章節順序</b></p>
+    <p><span class="tag i">我的整理</span>〈之一〉的結尾，作者在麗江聽鄰桌遊客說白馬雪山降雪；本章接著寫他真的越過白馬雪山，是那條預告的兌現。〈之二〉的瀘沽湖則是他在麗江出發之前的一趟側線。本章章內沒寫「從哪天、從哪裡出發」，也沒出現「中甸」二字；〈自序〉列的路線是「折回麗江後，北上中甸，德欽」。我只能說這一段在麗江之後、德欽之前，細節書中沒交代。</p>
+  </div>
+</section>
+
+<section id="ch03-b">
+  <h2><span class="k">B</span>本章場景</h2>
+
+  <h3>下坡：白雪、原始森林與秋天</h3>
+  <p><span class="tag b">書中</span>作者苦騎白馬雪山三天，衣服乾了又濕、濕了又乾，感冒咳嗽，胯下的傷口結瘡又發膿。越過山口的那一刻，他知道接下來只要往下衝，時速保持四十，迎風享受。退到海拔四千米以下，白雪世界換成<b>茫茫的原始森林</b>；空氣裡有花與葉殘骸的氣息，秋天的蕭條感裡，他反而開始相信凋零之後藏著生機。</p>
+  <p><span class="tag i">我的整理</span>從雪地一路下到森林，是高山上常見的「垂直植被帶」變化。白馬雪山自然保護區的主要保護對象正是「高山針葉林、山地植被垂直帶自然景觀」與滇金絲猴（<a href="https://www.news.cn/local/20250617/a569b6c0736a49eb9c023ba3f7ba0bdd/c.html" target="_blank" rel="noopener">新華網</a>）。書中沒有寫樹種，這裡只是幫你對上畫面。</p>
+  <div class="photos">
+    <figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/%E7%99%BD%E9%A9%AC%E9%9B%AA%E5%B1%B1%E7%A7%8B%E6%99%AF-%E7%88%B5%E5%A3%AB%E9%BC%93%E6%89%8B_-_panoramio.jpg/960px-%E7%99%BD%E9%A9%AC%E9%9B%AA%E5%B1%B1%E7%A7%8B%E6%99%AF-%E7%88%B5%E5%A3%AB%E9%BC%93%E6%89%8B_-_panoramio.jpg" alt="白馬雪山山區秋天的柏油山路與森林" loading="lazy"><figcaption>白馬雪山一帶的秋景山路（Commons 標題寫「白馬雪山秋景」，附 GPS 在白馬雪山東側一帶；拍攝年份我沒查到，Commons 只標上傳日 2010 年 6 月；不一定是書中那一段，也不一定是 2004 年）<span class="cr">攝影：爵士鼓手 ／ CC BY 3.0 ／ <a href="https://commons.wikimedia.org/wiki/File:白马雪山秋景-爵士鼓手_-_panoramio.jpg" target="_blank" rel="noopener">Commons</a></span></figcaption></figure>
+    <figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Baima_Snow_Mountain_%E7%99%BD%E9%A9%AC%E9%9B%AA%E5%B1%B1%2C_Yunnan%2C_2009_%2851989795792%29.jpg/960px-Baima_Snow_Mountain_%E7%99%BD%E9%A9%AC%E9%9B%AA%E5%B1%B1%2C_Yunnan%2C_2009_%2851989795792%29.jpg" alt="白馬雪山的積雪坡面與針葉樹" loading="lazy"><figcaption>白馬雪山的積雪坡面與針葉樹（2009 年 2 月，冬季，積雪比書中的十月多；Commons 只標「白馬雪山」，不確定在哪個位置）<span class="cr">攝影：Cogburn CC ／ CC BY-SA 2.0 ／ <a href="https://commons.wikimedia.org/wiki/File:Baima_Snow_Mountain_白马雪山,_Yunnan,_2009_(51989795792).jpg" target="_blank" rel="noopener">Commons</a></span></figcaption></figure>
+  </div>
+  <p><span class="tag n">現況</span>氣候資料：英文維基百科引用的德欽縣氣象站（海拔 3,319 公尺）1991–2020 年平均，10 月日均溫 7.3°C、平均最高 14.3°C、平均最低 3.4°C，紀錄最低 −5.6°C；11 月平均最低 −1.8°C（<a href="https://en.wikipedia.org/wiki/Deqin_County" target="_blank" rel="noopener">Wikipedia</a>）。這是縣城的數字，書中夜騎的位置海拔我不知道，不直接對比。書中夜裡的氣溫是「幾乎迫於冰點以下」。</p>
+  <div class="photos">
+    <figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Baima_Xueshan%2C_Yunnan.jpg/960px-Baima_Xueshan%2C_Yunnan.jpg" alt="白馬雪山的雪峰與針葉林山谷" loading="lazy"><figcaption>白馬雪山遠眺：前景針葉林山谷、遠處雪峰（2017 年 2 月；Commons 只標「Yunnan」，我依檔名判斷是白馬雪山一帶，位置不確定）<span class="cr">攝影：Michael Woodhead ／ CC BY-SA 2.0 ／ <a href="https://commons.wikimedia.org/wiki/File:Baima_Xueshan,_Yunnan.jpg" target="_blank" rel="noopener">Commons</a></span></figcaption></figure>
+  </div>
+
+  <h3>黃昏的梅里十三峰</h3>
+  <p><span class="tag b">書中</span>滑過一道半圓弧的山彎，眼前突然出現連綿的十三座梅里群巒，<b>萬里無雲</b>，山面映著夕照燃燒後的餘燼。他急煞車，車胎在地上拖出痕跡。他一度懷疑眼前不是真的；接著反覆往前走、往後退，想找個合適的距離，張開雙臂想量出雪山的寬度，卻怎麼也收攏不住——他把這種感受比作信仰。</p>
+  <p><span class="tag b">書中</span>書中引述一個當地說法：進德欽縣城前的第一眼，如果能望見梅里完整的身影，這個人會幸運一整年。作者說自己彷彿是被選中的那一個。他也交代：梅里藏語意為「神聖」，南接碧羅雪山，北連西藏阿冬格尼山，最高的主峰<b>卡瓦格博海拔六千七百四十米</b>，是雲南境內最高的雪峰、藏區八大神山之首，終年雲霧繚繞。</p>
+  <p><span class="tag n">現況</span>卡瓦格博 6740 公尺，與書中數字相同；維基百科寫它是雲南海拔最高的山峰，並說「八大神山之首」是「被一些人」所尊（<a href="https://zh.wikipedia.org/wiki/梅里雪山" target="_blank" rel="noopener">維基百科</a>）。名稱、十三峰與座標的差異見 H、C。</p>
+  <div class="photos">
+    <figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Kawagebo_%E5%8D%A1%E7%93%A6%E6%A0%BC%E5%8D%9A%2C_Meili_Snow_Mountains_%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1%2C_Yunnan%2C_2009.jpg/960px-Kawagebo_%E5%8D%A1%E7%93%A6%E6%A0%BC%E5%8D%9A%2C_Meili_Snow_Mountains_%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1%2C_Yunnan%2C_2009.jpg" alt="清晨的梅里雪山群峰" loading="lazy"><figcaption>梅里雪山群峰（2009 年 2 月清晨，冬季；書中是十月黃昏。Commons 只標「梅里雪山」，拍攝位置沒寫）<span class="cr">攝影：Cogburn CC ／ CC BY-SA 2.0 ／ <a href="https://commons.wikimedia.org/wiki/File:Kawagebo_卡瓦格博,_Meili_Snow_Mountains_梅里雪山,_Yunnan,_2009.jpg" target="_blank" rel="noopener">Commons</a></span></figcaption></figure>
+    <figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Kawagebo_peak.jpg/960px-Kawagebo_peak.jpg" alt="夕照中的卡瓦格博峰" loading="lazy"><figcaption>卡瓦格博峰頂（2013 年 9 月傍晚，夕照；與書中同為傍晚的光線，但不是 2004 年，也不是書中的位置）<span class="cr">攝影：Jacek Karczmarczyk ／ CC BY 3.0 ／ <a href="https://commons.wikimedia.org/wiki/File:Kawagebo_peak.jpg" target="_blank" rel="noopener">Commons</a></span></figcaption></figure>
+  </div>
+
+  <h3>夜騎的山道</h3>
+  <p><span class="tag b">書中</span>山道隨白馬雪山蜿蜒的山腰盤曲而下：<b>左側是約兩百公尺高的斷崖</b>，崖下是密布的樹海；<b>右側緊貼嶙峋的絕壁</b>。路還沒走完一半，天色就暗成一口「環山的口袋」，他摸出頭燈，但燈光只照得到前方約三尺（他後悔沒配黃燈）；也說不清離縣城還有十公里或二十公里。</p>
+  <p><span class="tag b">書中</span>他改成牽車步行，讓感官習慣黑暗：四周有各種細小聲響，右邊陡坡的灌木叢傳出竄動聲，頭燈照過去是兩對發亮的小眼睛（書中沒說是什麼動物）。後來他怕得又上車加速，氣溫降到接近冰點，鏡片起霧。</p>
+  <p><span class="tag i">我的整理</span>書中只說這條山道在白馬雪山的山腰，沒有路名、里程或地標，所以我無法對應到今天地圖上的哪一段，地圖不標事發處。</p>
+
+  <h3>塌陷的斷崖與摔車（簡述）</h3>
+  <p><span class="tag b">書中</span>轉出一個彎口，路面在陡降的滑坡上從平坦的柏油變成滿布土石。頭燈一照，前面「路竟都不見了」，只剩一截像窟窿的斷崖。他把煞車扣死，單車仍加速、失控、甩尾；被路中央的石塊絆倒，人壓在車下一同滑出去，最後連人帶車撞上臨崖邊緣半個人高的岩塊停住：前輪卡在岩縫下，後輪和雙腿懸在斷崖外。一只掛在車上的鋁水壺滾落谷底。</p>
+  <p><span class="tag b">書中</span>他從車下爬出來，腿發抖、擋風褲磨破、砂石嵌進傷口，卻一時沒有痛覺。他回頭查看才看清：這一段路呈半圓狀塌陷，原本的兩線道縮成一線，周圍沒有任何警示標記，只有幾顆不大不小的石頭擺在崖邊當路障；崖下至少兩百公尺深。他確認地面扎實後，才敢伸手把單車拖回來；變速器已摔壞，只能牽著走。</p>
+
+  <h3>德欽縣城：夜裡的燈火</h3>
+  <p><span class="tag b">書中</span>他在黑暗裡幾乎是夢遊般走了很久，終於在樹叢縫隙盼見德欽縣城隱隱的燈火。在縣城路口前幾百米，他停下來，放聲大哭。本章<b>沒有描寫縣城的街景</b>。</p>
+  <p><span class="tag n">現況</span>德欽縣政府所在地為升平鎮（<a href="https://zh.wikipedia.org/wiki/德欽縣" target="_blank" rel="noopener">維基百科</a>）。新華社 2026 年報導形容原縣城海拔 3400 公尺、三面環山、城區上方山體陡峭（<a href="https://www.news.cn/local/20260513/f41f2f2a2ffa44c791c09c95b2512ce6/c.html" target="_blank" rel="noopener">新華網</a>）；英文維基百科的氣象站資料寫 3,319 公尺。書中沒寫縣城海拔。下面兩張是縣城的真實照片，一張是 2012 年，一張是 2025 年空拍。</p>
+  <div class="photos">
+    <figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/De_Qin.jpg/960px-De_Qin.jpg" alt="群山環抱的德欽縣城全景" loading="lazy"><figcaption>群山間的德欽縣城（2012 年 4 月；Commons 說明只寫「Deqing, Diqing, Yunnan」；不是書中的 2004 年夜晚）<span class="cr">攝影：AddisWang ／ CC BY-SA 3.0 ／ <a href="https://commons.wikimedia.org/wiki/File:De_Qin.jpg" target="_blank" rel="noopener">Commons</a></span></figcaption></figure>
+    <figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/%E5%BE%B7%E9%92%A6%E5%8E%BF%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-10_01.jpg/960px-%E5%BE%B7%E9%92%A6%E5%8E%BF%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-10_01.jpg" alt="德欽縣城空拍" loading="lazy"><figcaption>德欽縣城空拍（2025 年 5 月 10 日，白天；Commons 附 GPS 約 28.489°N, 98.910°E，在縣城一帶）<span class="cr">攝影：瑞丽江的河水 ／ CC BY-SA 4.0 ／ <a href="https://commons.wikimedia.org/wiki/File:德钦县天际线_-_航拍_-_2025-05-10_01.jpg" target="_blank" rel="noopener">Commons</a></span></figcaption></figure>
+  </div>
+</section>
+
+<section id="ch03-c">
+  <h2><span class="k">C</span>本章新地點與位置關係</h2>
+  <div class="wrapx"><table>
+    <thead><tr><th>地點</th><th>本章角色</th><th>位置關係</th></tr></thead>
+    <tbody>
+    <tr><td><b>白馬雪山（山口與西坡下坡）</b></td><td>實際翻越；苦騎三天；山口以上四千米白雪世界</td><td><span class="same" style="display:inline-block;padding:0 8px;margin:0">首見於〈<a href="#ch00">出發</a>〉／〈<a href="#ch01">之一</a>〉（背景）</span> 〈出發〉是別人的建議（入藏前第一座大山），〈之一〉是遊客說降雪；本章才真的翻過。<br><span class="tag n">現況</span>維基百科：位於德欽縣東南部，是金沙江與瀾滄江的分水嶺；主峰拉扎雀尼 5429 公尺（也有 5430 的寫法）；214 國道穿過山體中部的白馬雪山垭口，海拔 4292 公尺（<a href="https://zh.wikipedia.org/wiki/白馬雪山" target="_blank" rel="noopener">維基百科</a>）。垭口的海拔各來源不同，見 G。<br><span class="tag i">我的整理</span>白馬雪山山口在德欽縣城東南方，直線約 14 公里（OpenStreetMap 的「白馬雪山垭口」約 28.383°N, 99.005°E；座標與距離都是約略，山路實際里程比直線長）。</td></tr>
+    <tr><td><b>德欽縣城</b></td><td>目的地；夜裡抵達</td><td><span class="same" style="display:inline-block;padding:0 8px;margin:0">首見於〈<a href="#ch01">之一</a>〉（背景）</span> 〈之一〉只是遊客從德欽縣回來；本章才是實際場景。縣政府所在地升平鎮，OpenStreetMap 約 28.483°N, 98.916°E（約略；與登記表的縣域中心 28.475, 98.918 略有差異）。<br><span class="tag i">我的整理</span>縣城在山口的西北方，梅里雪山再往西，直線約 23 公里（約略）。</td></tr>
+    <tr><td><b>梅里雪山（十三峰）</b></td><td>下坡時突然現身；書中的視覺高潮</td><td><span class="tag n">現況</span>位於雲南德欽縣與西藏察隅縣交界，屬橫斷山脈怒山山脈，北鄰阿冬格尼山、南接碧羅雪山，與書中說法一致；「太子十三峰」一說，維基百科只列出 11 座並注明相傳共 13 座（<a href="https://zh.wikipedia.org/wiki/梅里雪山" target="_blank" rel="noopener">維基百科</a>）。</td></tr>
+    <tr><td><b>卡瓦格博（主峰）</b></td><td>梅里最高峰</td><td>書中 6740 米；<span class="tag n">現況</span>維基百科 6740 公尺，兩者一致。座標：OpenStreetMap 約 28.439°N, 98.684°E；維基百科正文寫 28°26′N 98°41′E（約 28.43, 98.68），資訊框卻寫 28°24′57″N, 98°36′12″E（約 28.416, 98.603），維基自己兩處不同。我採 OSM 與正文接近的位置，標「約略」。</td></tr>
+    <tr><td><b>碧羅雪山、阿冬格尼山</b></td><td>書中順帶提到：梅里南接、北連</td><td>只是山脈名稱，我沒有查到單點座標，不標地圖。</td></tr>
+    <tr><td><b>塌陷斷崖處</b></td><td>摔車地點</td><td>書中沒有路名或距離，只知在白馬雪山下坡、縣城之前；不標地圖。</td></tr>
+    <tr><td><b>麗江、中甸（地圖上的灰點）</b></td><td>前面章節出現過；本章沒提</td><td>麗江同〈<a href="#ch00">出發</a>〉、〈<a href="#ch01">之一</a>〉；中甸（香格里拉建塘鎮，約略）見〈<a href="#ch02">之二</a>〉的計畫。</td></tr>
+    </tbody></table></div>
+</section>
+
+<section id="ch03-d">
+  <h2><span class="k">D</span>本章地圖<small class="small">（只標到本章為止出現的地點；紅色是本章新地點，灰色是前面出現過或背景）</small></h2>
+  <p><b>① 麗江、中甸與德欽一帶</b></p>
+  <div id="ch03-map1" class="map"></div>
+  <p class="small"><span class="tag i">我的整理</span>虛線只是示意「由南向北」的大方向，不是書中路線；書中沒寫從麗江到山口怎麼走。三個紅點座標都是約略。</p>
+  <p><b>② 白馬雪山山口、德欽縣城與梅里雪山</b></p>
+  <div id="ch03-map2" class="map"></div>
+  <p class="small"><span class="tag i">我的整理</span>從山口往西北下坡到縣城，梅里的主峰卡瓦格博在縣城西邊。虛線是下坡方向示意，不是實際路線；塌陷處位置不明，沒有標。</p>
+</section>
+
+<section id="ch03-e">
+  <h2><span class="k">E</span>移動</h2>
+  <ul class="clean">
+    <li><span class="tag b">書中</span><b>苦騎白馬雪山三天</b>：書中只寫三天，沒有寫起點、每天的路程。</li>
+    <li><span class="tag b">書中</span><b>山口 → 下坡 → 看見梅里 → 天黑夜騎 → 摔車處 → 步行牽車 → 德欽縣城</b>：下坡時速約四十；夜裡先騎幾公里，摔車後完全步行，直到縣城路口前停下；步行了多久書中說「不知道」。</li>
+    <li><span class="tag b">書中</span>作者自己的距離感：天黑時猜離縣城「還有十公里或二十公里」，後來又騎了幾公里仍沒看到燈火。</li>
+    <li><span class="tag i">我的整理</span>距離（直線，座標約略）：中甸到德欽縣城約 106 公里；山口到縣城約 14 公里；縣城到卡瓦格博約 23 公里。公路比直線長；有搜尋結果提到一篇遊記說德欽距香格里拉 182 公里，我沒能確定是哪一篇、也沒有查到官方數字，當作參考值。</li>
+  </ul>
+</section>
+
+<section id="ch03-h">
+  <h2><span class="k">H</span>名稱對照</h2>
+  <ul class="clean">
+    <li><b>梅里雪山 ＝ 太子雪山 ＝（主峰）卡瓦格博</b>：<span class="tag n">現況</span>維基百科：當地藏族稱太子雪山或卡瓦格博；並說 1908 年法國人用「梅里雪山」一名時指的是卡瓦格博北邊的一座小山脈（主峰 5229 公尺），後來一支解放軍測繪隊因語言溝通不暢，把太子雪山誤標為梅里雪山，沿用至今（<a href="https://zh.wikipedia.org/wiki/梅里雪山" target="_blank" rel="noopener">維基百科</a>）。這是維基單一來源的說法，我沒有另找來源核對。</li>
+    <li><b>「梅里」藏語意為「神聖」</b>：書中說法。我沒有查到支持或反對的權威詞源；英文維基列的藏文別名 Mainri（སྨན་རི།）字面可拆成「藥」「山」，這是我據拼寫的推測，不是來源的明確說明。</li>
+    <li><b>十三峰</b>：書中「十三座梅里連綿的群巒」，維基稱「太子十三峰」。見 C。</li>
+    <li><b>白馬雪山垭口</b>：「垭口」就是山口。<span class="tag n">現況</span>英文報導（GoKunming、Dangerous Roads）有寫 Baimang Snow Mountain，中文維基的滇藏公路條目寫「百芒雪山」；它們是否與白馬雪山同指，我沒查證。</li>
+    <li><b>德欽</b>：維基百科的縣名寫「德欽縣」（簡體「德钦」），英文拼作 Deqin 或 Deqen；縣政府所在地是升平鎮。</li>
+  </ul>
+</section>
+
+<section id="ch03-i">
+  <h2><span class="k">I</span>特色</h2>
+  <ul class="clean">
+    <li><span class="tag b">書中</span><b>梅里是神山</b>：作者說它是藏區八大神山之首、終年雲霧繚繞。<span class="tag n">現況</span>維基百科：「梅里神山祭祀」2014 年列入國家級非物質文化遺產代表性項目（<a href="https://zh.wikipedia.org/wiki/梅里雪山" target="_blank" rel="noopener">維基百科</a>）。</li>
+    <li><span class="tag b">書中</span><b>「第一眼望見完整梅里，幸運一整年」</b>：作者引述的「當地人流傳的說法」。<span class="tag n">現況</span>我沒找到「進德欽縣城前第一眼」這個版本；找到的是人民網一篇文章說，在當地「日照金山」被視為吉祥的象徵，看到的人會被好運眷顧一整年（<a href="https://www.peopleapp.com/column/30035461305-500000653815" target="_blank" rel="noopener">人民日報客戶端</a>）。兩者相近但不完全相同；細節不同、也只有單一來源。同一篇也說，每年 10 月底到次年 3 月是看雪山的較佳時段。旅遊網站對最佳季節的說法不一，且多為經驗之談，沒有查到氣象統計，僅供參考。</li>
+    <li><span class="tag n">現況</span><b>白馬雪山自然保護區</b>：1983 年設省級，1988 年升為國家級，面積 282,120 公頃（維基百科）；主要為保護滇金絲猴，維基寫 2020 年估計約 3000 隻，新華網 2025 年寫約 2800 隻，年份與口徑不同，我沒有再核對（<a href="https://zh.wikipedia.org/wiki/白馬雪山" target="_blank" rel="noopener">維基百科</a>、<a href="https://www.news.cn/local/20250617/a569b6c0736a49eb9c023ba3f7ba0bdd/c.html" target="_blank" rel="noopener">新華網</a>）。書中沒有提到保護區或滇金絲猴。</li>
+  </ul>
+</section>
+
+<section id="ch03-g">
+  <h2><span class="k">G</span>書中 vs 現況<small class="small">（可能劇透，先讀完本章再開）</small></h2>
+  <details>
+    <summary>打開看今日的差別</summary>
+    <ul class="clean">
+      <li><b>德欽縣城正在搬遷</b>：<span class="tag n">現況</span>新華社報導，原縣城（升平鎮）因地質災害隱患（文中說 165 處滑坡、崩塌、泥石流等隱患）而整體搬遷到叶枝鎮（海拔約 1800 公尺、瀾滄江畔）；新縣城 2025 年 4 月 26 日全面啟動建設，2026 年 5 月 13 日首批 414 戶領鑰匙，第二批約 718 戶預計 2026 年底隨學校、醫院與黨政機關搬遷（<a href="https://www.news.cn/local/20260513/f41f2f2a2ffa44c791c09c95b2512ce6/c.html" target="_blank" rel="noopener">新華網</a>）。有評論文章把起點寫成 2020 年，新華社用 2025 年 4 月；我判斷是規劃與正式動工的差別，但沒能確認。書中那個「夜裡燈火的縣城」，今日正在變成老縣城。</li>
+      <li><b>G214 與白馬雪山隧道</b>：<span class="tag n">現況</span>白馬雪山隧道 2016 年 10 月 31 日舉行通車儀式，往來車輛不必再翻山口，香格里拉到德欽的車程由 7–8 小時縮短（搜尋摘要與搜狐報導寫香德公路全線通車後約 5 小時，設計時速估計約 2.5 小時）（<a href="https://www.sohu.com/a/117991833_115092" target="_blank" rel="noopener">搜狐</a>）。隧道長度各來源不一：GoKunming 2016 年的報導寫三座共 5.2 公里（<a href="https://www.gokunming.com/en/blog/item/3697/highway-promises-easier-access-to-meili-snow-mountain" target="_blank" rel="noopener">GoKunming</a>），搜狐寫累計 19,488.4 公尺；我沒查出差異原因，可能口徑不同。所以 2004 年那種「一定要騎過山口」的路線，今天只剩舊路。</li>
+      <li><b>舊路（老 G214）現況</b>：<span class="tag n">現況</span>旅遊網站 Dangerous Roads 說，隧道通車後，山口一段主要供當地人使用，路面嚴重損壞、晚秋到春末常被冰雪封堵，環線約 29.2 公里（<a href="https://www.dangerousroads.org/asia/china/14179-baima-snow-mountain-pass.html" target="_blank" rel="noopener">Dangerous Roads</a>，旅遊性質、文章日期不明，可能過時）；攜程攻略把這段舊路稱為省道 236（旅遊網站）。通行情形請以官方公告為準。</li>
+      <li><b>垭口海拔數字並列</b>：書中只說「海拔四千米」。維基百科與攜程攻略 4292 公尺，搜狐 2016 年報導寫 4280 公尺，Dangerous Roads 寫 4363 公尺，另有遊記稱實測 4360 公尺。我不裁決，也沒有查到官方測量值。</li>
+      <li><b>2004 年的路況</b>：書中寫摔車前路面由平坦柏油轉成土石，塌陷處沒有警示；我沒有查到 2004 年該路段的路況紀錄，因此無法說今天的路與當年差多少。</li>
+      <li><b>卡瓦格博登山</b>：<span class="tag n">現況</span>維基百科：2001 年德欽縣人大立法，不再允許在卡瓦格博登山（<a href="https://zh.wikipedia.org/wiki/梅里雪山" target="_blank" rel="noopener">維基百科</a>）。維基還記有 1990 年代初的登山隊事故，我判斷那段偏離本章場景、屬書中沒寫的內容，這頁不寫細節，需要的話請看維基條目。</li>
+      <li><b>觀景與夕照</b>：這頁不介紹觀景點；書中這一段是作者在下坡山路上看到，不是在觀景設施。</li>
+    </ul>
+  </details>
+</section>
+
+<section id="ch03-src">
+  <h2>照片與來源</h2>
+  <p class="small">所有照片都是 Wikimedia Commons 的真實照片（沒有 AI 生成），作者、授權、原頁連結在各圖下方。沒有找到 2004 年的白馬雪山、梅里與德欽照片；下坡山路只能用其他年份的秋季照與冬季照代替，圖說已標明。照片是直接連到 Commons 的縮圖（約 960 px），沒有存在這個資料夾裡，需要連網才顯示；地圖底圖 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> 貢獻者，程式 <a href="https://leafletjs.com">Leaflet</a>，也需連網。</p>
+  <p class="small">原文依校對版 EPUB；本章擷取稿見 <code>chapters/ch03.md</code>。</p>
+</section>
+
+<nav class="pn"><a href="#ch02">← 之二</a><a href="#ch04">之四 →</a></nav>
+</div></article>
+<article class="chap" id="ch04" data-label="之四　邊境未竟"><header class="top"><div class="wrap">
+  <div class="crumb"><a href="#home">《轉山》章節導讀</a> › 之四</div>
+  <h1>之四　邊境未竟</h1>
+  <p>書中時間：2004 年秋（章內沒寫日期）；承接〈之三〉夜騎摔車抵達德欽的那一夜，章內經過三天｜場景：德欽縣城、飛來寺、佛山、雲南／西藏界碑</p>
+</div></header><nav class="sticky"><div class="wrap">
+  <a href="#ch04-a">30 秒</a><a href="#ch04-b">場景</a><a href="#ch04-c">地點</a><a href="#ch04-d">地圖</a><a href="#ch04-e">移動</a><a href="#ch04-f">事件</a><a href="#ch04-h">名稱</a><a href="#ch04-i">特色</a><a href="#ch04-g">現況</a><a href="#ch04-src">來源</a>
+</div></nav><div class="wrap">
+<nav class="pn"><a href="#ch03">← 之三</a><a href="#ch05">之五 →</a></nav>
+
+<section id="ch04-a">
+  <h2><span class="k">A</span>讀前 30 秒</h2>
+  <div class="card quick">
+    <ul class="clean">
+      <li>作者摔車後在<b>德欽縣城</b>被路上認識的一家公司接去，住了<b>兩天多</b>，風寒加重；吃住都由對方負擔，他一方面感激，一方面愈來愈不自在，因為看出這家公司打算在白馬雪山觀景台和飛來寺一帶蓋旅館。</li>
+      <li>第三天早晨，公司的人全員開車尾隨他的單車，送到十公里外的<b>飛來寺</b>，在<b>梅里雪山</b>前合影、掛哈達。他其實是為了告別才走的，硬請他們先離開，一個人踏上路。</li>
+      <li>他繼續往西藏方向騎，路面由柏油轉沙石，下行六十多公里到<b>佛山</b>：二十幾戶人家、街上空蕩蕩，傳說是藏族旋子舞的故鄉。夜宿小店，遇到一對藏漢夫婦，他因為沒有入藏通行證而躲著當警察的丈夫。</li>
+      <li>次日近午，過一個無人看管的哨口，在紅土公路上遇到一塊不到一公尺高的<b>雲南／西藏界碑</b>，他跨了過去。</li>
+      <li><span class="tag i">我的整理</span>這章的路線是一條線，沒有倒敘；回憶是插入的（兩年多前的紅其拉甫、自己過去的想法）。章首的題詞和章中引的賴和〈前進〉、詩句，本頁只提大意，不抄原文。</li>
+    </ul>
+  </div>
+</section>
+
+<section id="ch04-b">
+  <h2><span class="k">B</span>本章場景</h2>
+
+  <h3>德欽縣城的兩天多：被款待的不自在</h3>
+  <p><span class="tag b">書中</span>作者夜裡站在德欽街頭，打電話給先前在白馬山口遇到的開車人家（當時他婉謝搭車下山，只答應下山後到他們「公司」作客）。對方看到他渾身泥濘、嘴唇咬破流血，既疼惜又自責，說大家都擔心他出事、正在討論要不要上山找人。</p>
+  <p><span class="tag b">書中</span>那是一間名叫「梅里雪山」的<b>工程開發公司</b>：兩層樓、家居式的房子，員工五位，經理、司機、會計、電腦、打雜，全是從四川與重慶來打拚的漢族人。經理像媽媽一樣照顧他，常轉述公司負責人再三交代要好好款待他。作者睡的床，聽說是德欽當地大活佛睡過的，但他仍然受了風寒。</p>
+  <p><span class="tag b">書中</span>後來他和公司的人出去走了幾次，一位藏族員工（負責與當地藏族居民溝通、協調土地買賣）出現，他才明白公司所謂的「良善」事業是什麼：他們打算開發<b>白馬雪山觀景台邊</b>和<b>德欽城北十公里處的飛來寺附近</b>的星級旅館。從此他話變少；食宿全由公司負擔，讓他覺得像是這個行列的共謀。離開前一晚，他們請他吃牛肉火鍋進補（門外蹲著兩位發抖的藏族乞丐，他吃得不安），陪他寄明信片、替他付感冒藥錢。作者說他知道他們善良，但還是無法認同在「別人土地上」聚資的商業行為，雖然他們也做著類似的善事。</p>
+  <div class="photos">
+    <figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/China_National_Highway_214_at_Deqin%2C_Yunnan.jpg/960px-China_National_Highway_214_at_Deqin%2C_Yunnan.jpg" alt="滇藏公路 214 國道里程碑與路面" loading="lazy"><figcaption>214 國道（滇藏公路）的里程碑與路面（2012 年 4 月；Commons 標題只寫「德欽」，沒標確切地點，路況是 2012 年而不是書中的 2004 年）<span class="cr">攝影：AddisWang ／ CC BY-SA 3.0 ／ <a href="https://commons.wikimedia.org/wiki/File:China_National_Highway_214_at_Deqin,_Yunnan.jpg" target="_blank" rel="noopener">Commons</a></span></figcaption></figure>
+  </div>
+
+  <h3>飛來寺：送行與合影</h3>
+  <p><span class="tag b">書中</span>第三天早晨，公司六人全擠在一輛車裡，尾隨他的單車，一路送他到十公里外的飛來寺。他們在「巍峨無雲」的梅里雪山前留影，經理依藏族習俗在他頸上掛白色哈達（他覺得有點造作滑稽），又買松柏香枝燃煙為他祈福。她說半個月後公司也要離開德欽：一入冬大雪一來，工程沒法施工，只好回鄉等明春再回來；她提醒他去拉薩的路上可能遇大雪、封山，要他別逞強。公司每人給他一張寫好地址的空白明信片，他微笑收下，只說「我會照顧自己」。</p>
+  <p><span class="tag b">書中</span>他請他們先走，自己在<b>觀景台周圍的小宿店</b>外徘徊，身體與心理都沒準備好再騎車；烈日蒸著地表，他流鼻涕、咳嗽，想返回、想停下，但還是握緊車把往前。</p>
+  <div class="photos">
+    <figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1%E9%A3%9E%E6%9D%A5%E5%AF%BA%E8%A7%82%E6%99%AF%E5%8F%B0_-_2025-05-10.jpg/960px-%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1%E9%A3%9E%E6%9D%A5%E5%AF%BA%E8%A7%82%E6%99%AF%E5%8F%B0_-_2025-05-10.jpg" alt="飛來寺觀景台與遠方雪峰" loading="lazy"><figcaption>飛來寺觀景台與對面的梅里雪山峰群（2025 年 5 月，晴天；平台上的設施是現在的樣子，我不知道 2004 年是什麼樣）<span class="cr">攝影：瑞丽江的河水 ／ CC BY-SA 4.0 ／ <a href="https://commons.wikimedia.org/wiki/File:%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1%E9%A3%9E%E6%9D%A5%E5%AF%BA%E8%A7%82%E6%99%AF%E5%8F%B0_-_2025-05-10.jpg" target="_blank" rel="noopener">Commons</a></span></figcaption></figure>
+    <figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/%E5%BE%B7%E9%92%A6%E5%8E%BF%E9%A3%9E%E6%9D%A5%E5%AF%BA1.jpg/960px-%E5%BE%B7%E9%92%A6%E5%8E%BF%E9%A3%9E%E6%9D%A5%E5%AF%BA1.jpg" alt="飛來寺大門" loading="lazy"><figcaption>飛來寺（寺廟本身，2025 年 10 月；牌子寫海拔 3439 公尺）。書中沒寫合影的確切地點，這張只是讓你看到「寺」的樣子<span class="cr">攝影：CaiDie ／ CC BY-SA 4.0 ／ <a href="https://commons.wikimedia.org/wiki/File:%E5%BE%B7%E9%92%A6%E5%8E%BF%E9%A3%9E%E6%9D%A5%E5%AF%BA1.jpg" target="_blank" rel="noopener">Commons</a></span></figcaption></figure>
+  </div>
+
+  <h3>遠離人群：沙石路與對山的冰瀑</h3>
+  <p><span class="tag b">書中</span>過飛來寺幾公里，已離開旅遊地帶，路面由柏油轉為沙石、顛簸危險；作者說這「歷歷可見當權者的現實」。他才剛翻過第一座四千米以上的雪山，就覺得騎車比想像辛苦得多，而最苦的是跨上車座前的那一刻。三天前摔車的陰影還在，下滑坡一快他就心顫；出事之後他開始每天早晚祈禱，並覺得自己過去數度想過自殺的念頭「只是輕狂」。</p>
+  <p><span class="tag b">書中</span>出發才三小時，他就有一種若有若無的寂寞，想起靜臥書房的日子。他在山腰停車，望著對山的<b>卡瓦格博峰</b>與冰瀑，覺得它並不看他，拍了幾張照就走。腦中冒出一段詩句，他想不起是誰寫的。</p>
+  <p><span class="tag i">我的整理</span>章中引了台灣作家賴和的〈前進〉：大意是兩個人不問目的、不求安慰，只是為前進而前進。這一章作者的心情和它互相呼應。</p>
+
+  <h3>佛山：空蕩的村、一個人的蠟燭</h3>
+  <p><span class="tag b">書中</span>「六十多公里下行」之後，到了一處平坦的近水谷地，就是<b>佛山</b>。他聽說這裡是藏族「旋子舞」的故鄉，但村頭望去只有二十幾戶低矮髒黑的平房，街上沒有一個人，看不出一點熱情舞動的氣氛，他疑惑：「難道又是一個失落傳統的村莊？」</p>
+  <p><span class="tag b">書中</span>他牽車進路旁掛牌的食宿店。藏族女侍生澀、沒有招呼；菜單是饅頭、肉包、饃饃、糌粑、酥油茶，他想吃白米飯，比手畫腳問有沒有炒飯。之後一位高大黝黑、漢語字正腔圓的男人出來倒酥油茶，原來是當地警局的漢人警察，娶了那位女侍，經營這間店、打算在這裡紮根。作者對這「藏漢融合」的例子好奇，但因為自己<b>沒有辦理入藏通行證</b>而心虛，對警察的印象「不比土匪好」，草草吃完便避開，雖然他可能是山村裡唯一能跟他說話的人。</p>
+  <div class="photos">
+    <figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Liutongjiang_village_%28%E6%BA%9C%E7%AD%92%E6%B1%9F%E6%9D%91%29.jpg/960px-Liutongjiang_village_%28%E6%BA%9C%E7%AD%92%E6%B1%9F%E6%9D%91%29.jpg" alt="溜筒江村一帶的江與橋" loading="lazy"><figcaption>溜筒江村一帶的江水與橋（2012 年 5 月）。溜筒江屬佛山鄉，在 G214 上（依 OSM 位置判斷）飛來寺與佛山之間；它不是書中的佛山村，只用來想像「近水的河谷」與江水的顏色<span class="cr">攝影：Eric Feng ／ CC BY-SA 2.0 ／ <a href="https://commons.wikimedia.org/wiki/File:Liutongjiang_village_(%E6%BA%9C%E7%AD%92%E6%B1%9F%E6%9D%91).jpg" target="_blank" rel="noopener">Commons</a></span></figcaption></figure>
+  </div>
+  <p><span class="tag b">書中</span>他在河谷邊坐到夜幕低垂，黑暗壓過水聲才回店；房內桌上點著蠟燭，距離上一次點蠟燭已彷彿很遙遠。他對著牆上自己的影子寫筆記。這一天連一輛行車都沒遇到，大片壯闊的風景他卻因為「過分安靜的恐懼」無心停留。夢中出現旋子舞：老舊三弦伴奏、腳步輕快踢踏、長袖翻飛，圍著篝火與鍋轉個不停。</p>
+
+  <h3>次日：無人的哨口與紅土公路</h3>
+  <p><span class="tag b">書中</span>他睡到快中午才醒（整個上午已過大半），早飯也沒吃就匆匆上路。經過兩排敞開的門前，到村盡頭遇到一處<b>無人看管的哨口</b>：鏽蝕的鐵杆橫擋，一端拖著沙包。他等了一會，沒看到人，就自己提起沙包、低頭通過。事後回想，從昨晚到今早，除了那對夫婦他沒見過村裡任何人，覺得詭異，「彷彿你離開了，它也將跟著消逝」。</p>
+  <p><span class="tag b">書中</span>紅土公路先緊鄰水面蜿蜒升降，然後一路往上，被逼向西北西。他胯部磨傷，坐姿一直調整；他說世上不能太在意的就是自己的傷口。峽谷裡沒有人蟲鳥獸的跡象，只有偶爾落石聲；天藍得純粹，灌木半枯，山岩呈鐵紅，像火焰在岩壁上吐舌。</p>
+
+  <h3>界碑：最輕易，也最重的一步</h3>
+  <p><span class="tag b">書中</span>前方路邊靜靜站著一塊不到一公尺高的小碑，像個小學童。碑面的紅字刻著「西藏」；他慢慢跨過去一步，什麼也沒發生，再一步，世界還是一樣。回頭看，碑背面（綠字）寫的是「雲南，國務院，一九九七年」。他以碑為中線，想像把身體切成兩半；他失落於這個辨識西藏的標記竟如此卑微、躲在路邊角落。</p>
+  <p><span class="tag b">書中</span>他回想二年多前的帕米爾之旅：頂著高山症的頭，堅持站上五千一百公尺的中巴邊境紅其拉甫陸路口岸，雪片紛飛，兩道兩米多高的界碑相距幾百米，中間是灰色非武裝地帶，兩側分別是解放軍與巴基斯坦士兵；他悄悄一跨，覺得自己「比飛機飛得還快」。這裡卻是沒有守兵、沒有哨口、沒有海天之隔或山脈之阻，只有一塊孤立的界碑。他提到中原標準時間在這裡也適用，雖然西藏夏至要到二十三時才見星、冬至二十時天光就收。他蹲下與碑同高，把掌心貼在被陽光曬暖的碑上；向前，他對自己說，是最輕易卻最重的一步。最後一句，他說自己從此「一分為二」。</p>
+</section>
+
+<section id="ch04-c">
+  <h2><span class="k">C</span>本章新地點與位置關係</h2>
+  <div class="wrapx"><table>
+    <thead><tr><th>地點</th><th>本章角色</th><th>位置關係</th></tr></thead>
+    <tbody>
+    <tr><td><b>德欽縣城</b></td><td>夜晚抵達後在公司住兩天多；第三天離開<br><span class="same" style="display:inline-block;padding:0 8px;margin:0">同<a href="#ch03">〈之三〉</a></span></td><td>本章差異：書中說在這裡睡了兩晚多、得了風寒、吃了牛肉火鍋、寄明信片。縣城現況（遷城計畫）放在 G。<span class="tag n">現況</span>縣城升平鎮座標 OSM 約 28.483, 98.916（Nominatim）</td></tr>
+    <tr><td><b>「梅里雪山」工程開發公司</b></td><td>住宿與招待</td><td>在縣城內，書中沒寫位置，地圖不標。我沒有查公司資料，所以頁面不寫公司的任何細節</td></tr>
+    <tr><td><b>白馬山口、白馬雪山觀景台</b></td><td>回憶（在山口遇到公司的人）；公司計畫在觀景台旁蓋旅館</td><td>白馬雪山<span class="same" style="display:inline-block;padding:0 8px;margin:0">同<a href="#ch03">〈之三〉</a></span>，在德欽縣城南方；本章只在回憶與開發計畫裡提到</td></tr>
+    <tr><td><b>飛來寺</b><br><small>（首見於〈之四〉）</small></td><td>送行與合影處；公司計畫的旅館建案地點；觀景台周圍有小宿店</td><td><span class="tag b">書中</span>在德欽城北十公里處、梅里雪山前。<span class="tag n">現況</span>在 G214 旁（<a href="https://zh.wikipedia.org/wiki/%E6%BB%87%E8%97%8F%E5%85%AC%E8%B7%AF">滇藏公路</a>沿線名勝之一）；到縣城的距離各來源不同：攜程寫約 10 公里（<a href="https://gs.ctrip.com/html5/you/sight/1143/75433.html">旅遊平台</a>），Yunnan Exploration 寫西北約 8 公里（<a href="https://www.yunnanexploration.com/?p=17541">旅遊網站</a>），我沿 OSM 路線量約 8.5 公里；OSM 座標約 28.446, 98.880。海拔約 3400 公尺（同旅遊網站）。<span class="tag i">我的整理</span>口語的「飛來寺」常指觀景台一帶，寺廟本身是另一處（攜程上一則旅客評論的說法；兩處距離各說法不同，我沒查證）。維基百科說飛來寺是雲南省文物保護單位（<a href="https://zh.wikipedia.org/wiki/%E5%BE%B7%E9%92%A6%E5%8E%BF">德欽縣條目</a>）</td></tr>
+    <tr><td><b>梅里雪山／卡瓦格博</b></td><td>飛來寺前合影；騎行時隔谷對望</td><td><span class="same" style="display:inline-block;padding:0 8px;margin:0">同<a href="#ch03">〈之三〉</a></span>本章差異：這次是晴朗無雲的近距離合影，之後在山腰看到對山的卡瓦格博與冰瀑。座標取維基百科約 28.438, 98.683（<a href="https://en.wikipedia.org/wiki/Kawagarbo">Wikipedia</a>）</td></tr>
+    <tr><td><b>佛山</b><br><small>（德欽縣佛山鄉一帶）</small></td><td>夜宿；二十幾戶、街上無人；旋子舞傳聞；無人哨口在村盡頭</td><td><span class="tag b">書中</span>飛來寺之後「六十多公里下行」的近水谷地。<span class="tag n">現況</span>OSM 的「佛山鄉」地名點約 28.723, 98.685，剛好落在 G214 旁；從飛來寺沿 OSM 的 G214 路線量約 55 公里，從縣城量約 64 公里。Yunnan Exploration 寫佛山鄉距德欽縣約 65 公里（<a href="https://www.yunnanexploration.com/?p=22390">旅遊網站</a>），與書中「六十多公里」吻合。<span class="tag i">我的整理</span>我判斷書中的「佛山」就在這一帶；但佛山鄉範圍很大（約 914 平方公里），書中那個二十幾戶的聚落是哪一個，我沒查到，地圖標「約略」</td></tr>
+    <tr><td><b>食宿店、警察夫婦、無人哨口</b></td><td>夜宿與離開</td><td>在佛山村內／村盡頭，沒有名稱，地圖不標</td></tr>
+    <tr><td><b>紅土公路</b></td><td>離開佛山後的路</td><td><span class="tag b">書中</span>先緊鄰水面、再向上，被逼向西北西。<span class="tag n">現況</span>滇藏公路德欽到鹽井這 113 公里大致沿瀾滄江（<a href="https://zh.wikipedia.org/wiki/%E6%BB%87%E8%97%8F%E5%85%AC%E8%B7%AF">維基百科</a>）；書中本章沒寫出江名，我據此推定河谷是瀾滄江</td></tr>
+    <tr><td><b>雲南／西藏界碑</b><br><small>（首見於〈之四〉）</small></td><td>跨過的小碑；章名「邊境」</td><td><span class="tag b">書中</span>在紅土公路上，離開佛山後的次日近午。<span class="tag i">我的整理</span>我沒找到任何資料給出這塊碑的位置。我用 OSM 的省界線與 G214 的交會點推算，約在 28.976, 98.631（從佛山鄉點沿路約 38 公里）；這只是約略位置，不是實測，碑也可能已換新或移動</td></tr>
+    <tr><td><b>紅其拉甫（中巴邊境）、帕米爾</b></td><td>回憶（約兩年多前）</td><td>背景，地圖不標。<span class="tag n">現況</span>見 G</td></tr>
+    <tr><td><b>拉薩</b></td><td>旅程的終點（沒到）</td><td>同〈出發〉，本章不標</td></tr>
+    </tbody></table></div>
+</section>
+
+<section id="ch04-d">
+  <h2><span class="k">D</span>本章地圖<small class="small">（只標到本章為止出現的地點；紅色是本章新地點，灰色是前面出現過或背景）</small></h2>
+  <p><b>① 德欽 → 飛來寺 → 佛山 → 界碑</b></p>
+  <div id="ch04-map1" class="map"></div>
+  <p class="small"><span class="tag i">我的整理</span>橘線是 OpenStreetMap 上今天的 G214，從德欽縣城畫到推算的界碑處（已簡化）；2004 年的路線與路況可能不同（有後來的橋、隧道與改線）。佛山、界碑都是約略點；界碑是我推算的位置，不是實測。</p>
+  <p><b>② 在雲南的位置</b></p>
+  <div id="ch04-map2" class="map"></div>
+  <p class="small">麗江與白馬雪山是前面章節的地點（灰色）。這張只標點，不畫路線。</p>
+</section>
+
+<section id="ch04-e">
+  <h2><span class="k">E</span>移動</h2>
+  <ul class="clean">
+    <li><span class="tag b">書中</span><b>德欽縣城（公司）→ 飛來寺</b>：作者騎單車，公司的車尾隨，十公里。</li>
+    <li><span class="tag b">書中</span><b>飛來寺 → 佛山</b>：單車，「六十多公里下行」；過飛來寺幾公里後柏油轉沙石；一天沒遇到任何一輛行車。書中沒寫出發時刻與騎了多久（只寫出發三小時後覺得寂寞）。</li>
+    <li><span class="tag b">書中</span><b>佛山 → 界碑</b>：次日近午才出發；紅土公路先沿水、再往上，被逼向西北西；書中沒寫距離與時間，只寫「快到午時」時仍在峽谷裡，之後遇到界碑。</li>
+    <li><span class="tag i">我的整理</span>用 OSM 的 G214 路線粗量：縣城→飛來寺約 8.5 公里，飛來寺→佛山鄉點約 55 公里，佛山鄉點→推算界碑約 38 公里。這是今天的公路長度，不一定等於 2004 年。</li>
+    <li><span class="tag b">書中</span>時間順序：摔車夜抵德欽 → 住兩天多 → 第三天上路（書中「三天前」摔車）→ 當晚宿佛山 → 次日跨界碑。</li>
+  </ul>
+</section>
+
+<section id="ch04-f">
+  <h2><span class="k">F</span>時代事件</h2>
+  <div class="wrapx"><table>
+    <thead><tr><th>時間</th><th>事件（書中提到）</th><th>和這章場景的關係</th></tr></thead>
+    <tbody>
+    <tr><td>1997 年</td><td>界碑背面刻「國務院」「一九九七年」</td><td>作者讀到的是碑上的年份；立碑經過書中沒寫</td></tr>
+    <tr><td>約 2002 年（書中：二年多前）</td><td>作者的帕米爾之旅與紅其拉甫口岸</td><td>回憶中的另一條邊界，對照這塊沒有守兵的界碑</td></tr>
+    <tr><td>書中：本章離開前後</td><td>公司計畫在飛來寺與白馬雪山觀景台邊蓋星級旅館；半個月後因入冬大雪停工回鄉</td><td>作者不認同在「別人土地上」聚資的商業行為</td></tr>
+    </tbody></table></div>
+  <p class="small"><span class="tag n">現況</span>碑上的「國務院、一九九七年」背景：我沒有查到這塊碑的設立紀錄。能確認的只是國務院在 1996 年有一份《關於開展勘定省、縣兩級行政區域界線工作有關問題的通知》（國發〔1996〕32 號），被民政部 2006 年的通知列為勘界工作的依據之一（<a href="https://www.shantou.gov.cn/attachment/cmsfile/mzj/zcfg/201806/daofile/4741815282564529243422.doc">民函〔2006〕258 號全文</a>，我只看到引用，沒讀到通知本文）；2002 年的《行政區域界線管理條例》規定界線以界樁等標定、不得擅自移動（<a href="https://zh.wikisource.org/wiki/%E8%A1%8C%E6%94%BF%E5%8C%BA%E5%9F%9F%E7%95%8C%E7%BA%BF%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B">維基文庫</a>）。這塊碑是否屬於這輪勘界，我沒查到，不硬連。</p>
+</section>
+
+<section id="ch04-h">
+  <h2><span class="k">H</span>名稱對照</h2>
+  <ul class="clean">
+    <li><b>佛山</b>：書中寫作「佛山」。<span class="tag n">現況</span>行政區是德欽縣<b>佛山鄉</b>；維基百科說這個名稱來自原鄉政府駐地江坡村的神山「尼格山」與村中供奉的「尼格神」（<a href="https://zh.wikipedia.org/wiki/%E4%BD%9B%E5%B1%B1%E4%B9%A1">維基百科</a>）。和廣東的佛山沒有關係。</li>
+    <li><b>旋子舞</b>：書中寫法。<span class="tag i">我的整理</span>藏區常見的相近名稱是「<b>弦子舞</b>」（以弦子這種藏族胡琴伴奏）；書中的「旋子」是否就是弦子舞，我沒找到明確對照，只是描述（琴伴奏、長袖、轉圈）很接近，見 I。</li>
+    <li><b>入藏通行證</b>：書中對「進西藏許可」的說法。<span class="tag n">現況</span>今天常見的說法是「入藏函」（旅行社稱呼，Tibet Travel Permit），見 G。</li>
+    <li><b>哈達</b>：書中：藏族習俗中掛在頸上的白色絲巾（書中只寫「白色哈達」）。</li>
+    <li><b>中原標準時間</b>：書中對北京時間的說法。<span class="tag n">現況</span>中國全國使用同一個官方標準時間（UTC+8）；新疆另有非官方的當地時間（<a href="https://en.wikipedia.org/wiki/Time_in_China">Wikipedia</a>）。</li>
+    <li><b>飛來寺</b>：書中只寫地名；實際上常指「觀景台」一帶或寺廟本身，見 C。</li>
+    <li><b>的士、桑塔納</b>：書中回憶中一位女子包租的計程車與車型，與地點無關。</li>
+  </ul>
+</section>
+
+<section id="ch04-i">
+  <h2><span class="k">I</span>特色</h2>
+  <ul class="clean">
+    <li><span class="tag b">書中</span><b>旋子舞</b>：作者「聽說」佛山是藏族旋子舞的故鄉，但村裡空無一人，只在夢中看到：三弦伴奏、輕快踢踏、長袖翻飛、圍著篝火與鍋轉圈。<span class="tag n">現況</span>我查到的資料是「弦子舞」：以弦子（藏族胡琴）伴奏，男子拉琴、女子甩長袖，分布於西藏東部與雲南、四川、青海等藏區；西藏芒康與四川巴塘的弦子舞都在 2006 年列入第一批國家級非物質文化遺產（<a href="https://www.ihchina.cn/project_details/12930.html">中國非遺網：芒康弦子舞</a>；巴塘部分見搜尋摘要，我沒逐頁核對）。德欽縣有「弦子節」，通常在夏季舉辦（<a href="https://yunnanexploration.com/?p=29918">旅遊網站，內容簡略</a>）。<span class="tag i">我的整理</span>我沒有查到任何資料把<b>佛山</b>這個村和弦子舞連在一起，所以「佛山是故鄉」這句只能當作書中的傳聞。書中說是「三弦」，資料說弦子是胡琴，我沒有深究兩者差異。</li>
+    <li><span class="tag b">書中</span><b>佛山食宿店的菜單</b>：饅頭、肉包、饃饃、糌粑、酥油茶；作者想吃白米飯，問炒飯，女侍愣了一下才點頭。</li>
+    <li><span class="tag b">書中</span><b>哈達與松柏香枝</b>：經理依藏族習俗替他掛哈達、燃香祈福；作者覺得有點造作。</li>
+    <li><span class="tag b">書中</span><b>紅土公路與鐵紅山色</b>：路面與山岩的顏色，是這一天的主色。</li>
+    <li><span class="tag n">現況</span><b>飛來寺觀景台</b>：攜程的景點頁寫開放時間 08:00–17:00（<a href="https://gs.ctrip.com/html5/you/sight/1143/75433.html">攜程，商業平台</a>，我不確定是最新資訊）；旅客評論常把它形容為離梅里雪山最近的觀景點之一。</li>
+  </ul>
+</section>
+
+<section id="ch04-g">
+  <h2><span class="k">G</span>書中 vs 現況<small class="small">（可能劇透，先讀完本章再開）</small></h2>
+  <details>
+    <summary>打開看今日的差別</summary>
+    <ul class="clean">
+      <li><b>飛來寺一帶的旅館與開發</b>：<span class="tag b">書中</span>公司打算在飛來寺附近蓋星級旅館。<span class="tag n">現況</span>飛來寺今天是看梅里雪山的觀景區；旅遊網站列出多家酒店與民宿（<a href="https://www.yunnanexploration.com/?p=17541">Yunnan Exploration</a>），攜程上有 2025、2026 年新開業的住宿（旅遊平台）。2023 年新浪報導說三處觀景台（金沙江大灣、霧濃頂、飛來寺）由政府建成、2009 年移交一家景區公司經營，國道旁的圍牆使遊客需買票才能看雪山；德欽縣文旅局工作人員表示圍擋可能逐步取消、將來也許免費（<a href="https://news.sina.cn/2023-06-15/detail-imyxkhsm6531722.d.html">新浪，2023 年 6 月</a>；這是工作人員說法，不是正式公告，我沒查到後續）。一篇網易號文章（頁面標 2026 年 11 月，性質是自媒體）說，飛來寺一帶沿國道原有的客棧與餐館後來被拆除，改朝統一規劃的雪山攝影小鎮發展（<a href="https://c.m.163.com/news/a/LC2EUFPL0514OGNG.html">網易</a>）。書中那間公司的旅館計畫有沒有實現，我<b>沒有查到</b>，頁面也不寫公司資料。</li>
+      <li><b>德欽縣城</b>：<span class="tag n">現況</span>維基百科寫，2024 年 9 月葉枝鎮、巴迪鄉劃歸德欽縣；因地質災害隱患，縣城未來將由升平鎮搬到葉枝鎮，新縣城於 2025 年 4 月 26 日全面啟動建設（<a href="https://zh.wikipedia.org/wiki/%E5%BE%B7%E9%92%A6%E5%8E%BF">維基百科</a>，我沒查到後續進度）。</li>
+      <li><b>佛山鄉</b>：<span class="tag n">現況</span>維基百科列佛山鄉轄納古、巴美、江坡、魯瓦、溜洞江五村（<a href="https://zh.wikipedia.org/wiki/%E4%BD%9B%E5%B1%B1%E4%B9%A1">維基百科</a>）；Yunnan Exploration 寫該鄉平均海拔約 3,889 公尺、瀾滄江是主要河流（<a href="https://www.yunnanexploration.com/?p=22390">旅遊網站</a>）。書中那個二十幾戶的聚落現在怎樣，我沒查到。滇藏公路修築史中提到，佛山鄉以南的一段為避地震崩塌區，曾修兩座橋改走瀾滄江西岸（<a href="https://zh.wikipedia.org/wiki/%E6%BB%87%E8%97%8F%E5%85%AC%E8%B7%AF">維基百科</a>）；所以今天的路線不一定和 2004 年相同。</li>
+      <li><b>界碑</b>：我沒查到現在的樣子或位置，也沒在 Commons 找到合適的界碑照片，所以本章不放碑的照片。書中的描述（沒有守兵、哨口）是 2004 年作者的觀察，我沒有查到現況。</li>
+      <li><b>入藏許可</b>：<span class="tag b">書中</span>作者因為沒有辦理入藏通行證而心虛。<span class="tag n">現況</span>2004 年當時的規定我<b>沒有查到可靠資料</b>，不能判斷書中這種情況當時的實際規定。現行規定（依維基百科）：外國人必須事先取得西藏旅行許可（Tibet Travel Permit），持「台灣居民來往大陸通行證」的台灣公民同樣需要；持中國居民身分證者在大陸各地與西藏之間不需要這份許可（<a href="https://en.wikipedia.org/wiki/Visa_policy_of_mainland_China">Wikipedia</a>）。旅行社資料也稱台灣旅客需辦「入藏函」，但這是商業資料，細節以官方公告為準（<a href="https://www.taketours.com/download/tibet-travel-permit-required-documents-for-taiwan-travelers.pdf">旅行社文件</a>）。書中本章沒寫作者的國籍與所持證件，這裡不推測。</li>
+      <li><b>紅其拉甫口岸</b>：<span class="tag b">書中</span>五千一百公尺、中巴邊境、兩道界碑相距幾百米。<span class="tag n">現況</span>各來源的海拔數字不同：英文維基百科寫紅其拉甫山口海拔 4,693 公尺，中國口岸在距山口約 3.5 公里處（<a href="https://en.wikipedia.org/wiki/Khunjerab_Pass">Wikipedia</a>）；有新聞稱國門海拔 5,100 公尺（搜尋摘要，我沒核對原報導）。口岸過去每年 4 月到 11 月開放、冬季關閉，2024 年 12 月 1 日起改為常年開放（<a href="https://cn.chinadaily.com.cn/a/202411/30/WS674ad232a310b59111da6619.html">中國日報</a>）。</li>
+      <li><b>時間</b>：<span class="tag b">書中</span>說西藏夏至二十三時才見星、冬至二十時天光收。<span class="tag n">現況</span>全國只用一個標準時間，西部夏季因此日落很晚（維基百科表格列西藏 Zanda 7 月 1 日日落約 21:50，<a href="https://en.wikipedia.org/wiki/Time_in_China">Wikipedia</a>）；書中的「二十三時」與「二十時」兩個數字我沒逐一核對。</li>
+    </ul>
+  </details>
+</section>
+
+<section id="ch04-src">
+  <h2>照片與來源</h2>
+  <p class="small">所有照片都是 Wikimedia Commons 的真實照片（沒有 AI 生成），作者、授權、原頁連結在各圖下方。照片是直接連到 Commons 的縮圖（約 960 px），沒有存在這個資料夾裡，需要連網才顯示；地圖底圖 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> 貢獻者，程式 <a href="https://leafletjs.com">Leaflet</a>，也需連網。</p>
+  <p class="small">這章只放 4 張照片：我找不到書中同年（2004）的飛來寺、佛山與界碑照片，也沒找到合適的界碑與佛山村照片，所以都是後來年份或鄰近地點的替代，圖說已標明。路線與座標用 OSM（Nominatim 與 G214 路線資料）推算，標「約略」處都不是實測。</p>
+  <p class="small">原文依校對版 EPUB；本章擷取稿見 <code>chapters/ch04.md</code>。</p>
+</section>
+
+<nav class="pn"><a href="#ch03">← 之三</a><a href="#ch05">之五 →</a></nav>
+</div></article>
+<article class="chap" id="ch05" data-label="之五　話說鹽井"><header class="top"><div class="wrap">
+  <div class="crumb"><a href="#home">《轉山》章節導讀</a> › 之五</div>
+  <h1>之五　話說鹽井</h1>
+  <p>書中時間：2004 年秋（章內沒寫日期；〈自序〉說十月六日出發）｜場景：鹽井（上鹽井天主教堂、藏族人家）→ 橫斷山脈 → 紅拉山保護站</p>
+</div></header><nav class="sticky"><div class="wrap">
+  <a href="#ch05-a">30 秒</a><a href="#ch05-b">場景</a><a href="#ch05-c">地點</a><a href="#ch05-d">地圖</a><a href="#ch05-e">移動</a><a href="#ch05-f">事件</a><a href="#ch05-h">名稱</a><a href="#ch05-i">特色</a><a href="#ch05-g">現況</a><a href="#ch05-src">來源</a>
+</div></nav><div class="wrap">
+<nav class="pn"><a href="#ch04">← 之四</a><a href="#ch06">之六 →</a></nav>
+
+<section id="ch05-a">
+  <h2><span class="k">A</span>讀前 30 秒</h2>
+  <div class="card quick">
+    <ul class="clean">
+      <li>作者推著單車爬一段大斜坡，遇到一位反方向騎下來的<b>荷蘭騎士</b>，說他在芒康被警察攔下、只好退出西藏。</li>
+      <li>作者抵達<b>鹽井</b>——書中說這是滇藏公路入藏後的第一座鄉鎮，以井鹽和傳統製鹽聞名。他沒進下鹽井看鹽田，直接趕往三公里外<b>上鹽井村的天主教堂</b>，想借宿，被拒。</li>
+      <li>日落前，一戶<b>藏族人家</b>收留他一晚；隔天早上告別，沿單線道<b>往北</b>進入橫斷山脈深處，一路是陡坡、斷崖與孤寂。</li>
+      <li>傍晚抵達<b>紅拉山自然森林保護站</b>，累到睡著——本章以一場夢和醒來時的小插曲收尾（頁面不細寫）。</li>
+    </ul>
+    <p class="small"><span class="tag i">我的整理</span>章節順序看起來接在〈之四〉越過滇藏界碑之後，但本章沒有明寫兩者隔了多久，也沒有寫日期，只能由〈自序〉推得是 2004 年秋天。</p>
+  </div>
+</section>
+
+<section id="ch05-b">
+  <h2><span class="k">B</span>本章場景</h2>
+
+  <h3>坡頂的荷蘭騎士</h3>
+  <p><span class="tag b">書中</span>作者緩緩推車上一段「遙遙連天的大斜坡」，一個金髮白種男人騎著藍漆「GIANT」字樣的單車從坡上滑下。他說自己從成都騎，要去拉薩，結果到芒康就被當地警察攔住：警察給他兩個選擇，進警局，或儘快離開西藏，他選了後者。作者擔心自己沒有入藏許可證，會不會也一樣；荷蘭人聳肩說兩人膚色不同，作者應該比較幸運。接著他嘲笑作者怎麼不用騎的，把作者的裝束和單車評論了一番；兩人互相交換路況就道別，沒有太多交集。</p>
+  <p class="small"><span class="tag n">現況</span>這段怎麼查證，見下方「G　書中 vs 現況」的第一條（我沒有找到能證實這件事的資料）。</p>
+
+  <h3>鹽井：入藏後的第一站</h3>
+  <p><span class="tag b">書中</span>爬完山系的陡坡，眼前豁然是一片緩升的<b>坪壩</b>。作者站在高處，隔著<b>瀾滄江</b>遙望對岸山上零落、寂靜的平房，心想「應該到鹽井了」；他說鹽井是滇藏公路入藏後的第一座鄉鎮，以特產<b>井鹽</b>和傳統製鹽之術聞名。</p>
+  <p><span class="tag b">書中</span>他沿二一四國道前進，<b>下鹽井</b>的村落叢聚在視線左側，距離只有二百多公尺，但他沒力氣繞進去看「古老的鹽田景觀」：身上的傷口和體力的流失，已經帶走了他的好奇心，只想一鼓作氣趕到三公里外上鹽井村的天主教堂。</p>
+  <div class="photos">
+    <figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Markam_County_Tibet.jpg/960px-Markam_County_Tibet.jpg" alt="鹽井一帶陡坡上的梯田村落與紅褐色山壁" loading="lazy"><figcaption>鹽井一帶的山坡：紅褐色山壁、崩塌的碎石坡，坡面上有梯田與村落（2008 年 9 月；Commons 標題只寫 Markam County, Tibet，座標落在上鹽井天主教堂的位置，我判斷是鹽井一帶，但沒標是哪個村；不是書中的 2004 年）<span class="cr">攝影：Reurinkjan ／ CC BY 2.0 ／ <a href="https://commons.wikimedia.org/wiki/File:Markam_County_Tibet.jpg" target="_blank" rel="noopener">Commons</a></span></figcaption></figure>
+    <figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Markam%2C_Qamdo%2C_Tibet%2C_China_-_panoramio.jpg/960px-Markam%2C_Qamdo%2C_Tibet%2C_China_-_panoramio.jpg" alt="河谷旁的村落、農田與遠處積雪山脊" loading="lazy"><figcaption>河谷中的村落與農田，遠方山脊有積雪（2013 年 5 月；Commons 座標約在納西村一帶，也就是鹽井的鄉政府所在地附近，我不確定拍的是不是書中的下鹽井；不是書中的季節與年代）<span class="cr">攝影：christiali ／ CC BY 3.0 ／ <a href="https://commons.wikimedia.org/wiki/File:Markam,_Qamdo,_Tibet,_China_-_panoramio.jpg" target="_blank" rel="noopener">Commons</a></span></figcaption></figure>
+  </div>
+
+  <h3>教堂的來歷（作者的敘述）</h3>
+  <p><span class="tag b">書中</span>作者用一段話交代天主教怎麼進到這裡：<b>1847</b> 年法國傳教士<b>羅勒拿</b>扮成商販進入藏東芒康、昌都一帶傳教，被官員押解遣回四川；<b>1850</b> 年他改道雲南，經麗江、中甸，在維西一帶建立天主教第一個據點；<b>1865</b> 年，兩位法國傳教士用慈善的方式花大錢在上鹽井買地，收容藏族孤寡乞丐、分地蓋房，才得以在佛教地域裡建起教堂，並形成以天主教為主的村莊。他說百多年來教堂與外國傳教士遭遇的毀損與劫難不斷，但它能成為西藏高原上唯一一張「異樣的面孔」，算是奇蹟。（這些年份和人名與資料的對照見 <a href="#ch05-f">F</a> 與 <a href="#ch05-g">G</a>。）</p>
+  <p><span class="tag b">書中</span>往上鹽井還要越過一座山岡。作者聽說山岡下的山溝和佛塔，是上、下鹽井地域的界線，也是族群與宗教的分屬：以上多為藏族，超過半數是天主教徒；以下的村落以納西族和信藏傳佛教者居多。</p>
+
+  <h3>上鹽井天主教堂：被拒於門外</h3>
+  <p><span class="tag b">書中</span>日頭已斜時，作者找到教堂：高如貴族莊園的石砌圍牆，尖頂十字架的門坊與半敞的鐵柵；他未經允許就進到院落，裡頭殿堂深鎖。教堂外觀糅合藏式風格——五彩簷喙、紅漆樑柱、粉白刷牆；他說若不是那個十字架，大概認不出這是教堂。</p>
+  <div class="photos">
+    <figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Tsakalo1.jpg/960px-Tsakalo1.jpg" alt="上鹽井天主教堂：白牆、藏式彩繪簷口、十字架與石砌圍牆" loading="lazy"><figcaption>上鹽井天主教堂（Commons 標題 Our Lady of the Sacred Heart Church, Yerkalo；2015 年 3 月，比書中晚十一年，可能與 2004 年的樣貌有差）<span class="cr">攝影：Commons 使用者 6-A04-W96-K38-S41-V38 ／ CC BY-SA 4.0 ／ <a href="https://commons.wikimedia.org/wiki/File:Tsakalo1.jpg" target="_blank" rel="noopener">Commons</a></span></figcaption></figure>
+    <figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/%E7%9B%90%E4%BA%95%E6%95%99%E5%A0%82.jpg/960px-%E7%9B%90%E4%BA%95%E6%95%99%E5%A0%82.jpg" alt="從村路看上鹽井天主教堂的石牆與屋頂十字架" loading="lazy"><figcaption>從村路上看教堂的石砌高牆與屋頂十字架（2012 年 5 月；Commons 標題為 Our Lady of the Sacred Heart Church, Yerkalo）<span class="cr">攝影：Eric Feng ／ CC BY-SA 2.0 ／ <a href="https://commons.wikimedia.org/wiki/File:%E7%9B%90%E4%BA%95%E6%95%99%E5%A0%82.jpg" target="_blank" rel="noopener">Commons</a></span></figcaption></figure>
+  </div>
+  <p><span class="tag b">書中</span>作者抽了幾根菸，敲門沒人應；後來一位「似乎是藏族的神職人員」回來，沒理他，開了鎖，說了句「不讓進的」就把門關上。約一刻鐘後，他聽到頂樓有人清掃，向上喊問神父在不在；一個持掃帚的「藏漢」說不在，並問他做什麼。他謊稱自己也是教徒，想借宿；對方說「這兒沒能住」。他說「某個作者書上寫過」可以住，也說願意付錢，對方仍不理會就走開。作者心裡不快，在對方背後比了個中指，覺得「神將你拒於門外了，沒有理由」，對信上帝的人感到灰心與質疑。</p>
+  <p class="small"><span class="tag i">我的整理</span>這是作者當時的處境與感受；書中沒有交代教堂為什麼拒絕。我沒有查到這座教堂對參觀或借宿的規定，也不替任何一方解釋原因（現況的開放情形見 <a href="#ch05-g">G</a>）。「藏漢」是書中對這個人的稱呼，書中沒有另外解釋，我也不替它下定義。</p>
+
+  <h3>村外農田，一戶藏族人家</h3>
+  <p><span class="tag b">書中</span>作者牽著單車走到村外農田，幾個男人在採收玉米；他鼓起勇氣問哪裡可以住，他們面面相覷，像他問了一個從沒想過的問題，有人用勉強的漢語指他去下鹽井。他早料到下鹽井有民間招待所，卻不想再走回頭路、隔天又得爬一次山岡，決定「不到最後一刻，絕不回頭」。後來一個六、七歲的小女孩搖頭、跑開，帶回一位抱著小孩的婦人；兩人用手勢溝通（睡覺的手勢），婦人說「去，我」，帶他回家。</p>
+  <p><span class="tag b">書中</span>那是一間在小丘上的農舍：外圈籬笆和與肩齊高的柴薪，前院種著齊整的菜苗。屋裡先是放糧草、關牛羊的畜間，跨過一道窄門才是廳堂；牆是圓木重疊垛成，地板是扎實的平土；靠牆兩張長椅和一張箱型桌，一旁是黑漆的度母神龕，鄰邊的毛澤東圖像頂後掛著太陽彩虹，爐灶在另一角。作者坐在鋪著氆氌的長椅上，逗著婦人兩歲的孩子；婦人的丈夫和父親在喝酥油茶，他們幾乎不會講漢語，作者用「扎西德勒」「土基奇」「果巴」「拉薩」幾個詞應付，買來的香菸讓他們露出難得的笑容。晚餐是微溫的玉米渣飯和一盤辣椒炒土豆，他吃得汗流浹背，睡在客廳的長椅上。</p>
+  <p><span class="tag b">書中</span>夜裡山風把窗架搖得作響，全黑到看不見自己的手；他在地上摸到保特瓶，放棄出門、在瓶罐裡小便；遠方狗吠、風聲不斷，他擔心停在院落的單車——即使前後輪都鎖了——因為它第一次不在他的視線裡。天微亮時他覺得胸口被壓著，猜是高原症，想著「才三千公尺海拔」，更高的地方怎麼辦。婦人一早獨自煮飯、靜靜看他吃；他在婦人身上有種說不出的熟悉感。告別時他說了「拜拜」，婦人也舉著小孩的手貼著掌心回他同樣的「拜拜」；他上車後沒有回頭。作者說：「神」不收留，而人收留了他。</p>
+
+  <h3>北上：橫斷山脈的孤寂</h3>
+  <p><span class="tag b">書中</span>上鹽井朝北出發，先是一段單線道的陡坡，右邊是衝天的絕壁，左邊是幾百公尺的斷崖，路面坑窪、岩壁上散落赭色岩塊；之後是鋸齒般盤上山腰的坡道，原本立在斷崖邊的國道里程標碑不知何時消失，他不太確定自己有沒有走錯。他說「此去再無人煙」，沒有蟲鳴鳥獸，連雲也沒有。從斷崖與懸壁之間望下去，瀾滄江像一條翻出淺黃肚子的小蛇；他想對群山喊叫壯膽，得到的是「震耳欲聾的寂靜」。</p>
+  <p><span class="tag b">書中</span>作者寫橫斷山脈以「紅」為主調：橙紅、棕紅、磚紅、血紅、絳紅，風雨與烈日都沒有改變它的顏色；並用一大段文字說橫斷山脈的形成（見 <a href="#ch05-c">C</a>、<a href="#ch05-g">G</a>）與「一脈一江」的排列：伯舒拉嶺、怒江、他念他翁山、瀾滄江、寧靜山、金沙江、沙魯里山。他說自己在中學地理課本背過這些，如今要用體力一步一步走過，「如朝聖」。</p>
+  <div class="photos">
+    <figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Hengduan_Mountain_Range_%283317218758%29.jpg/960px-Hengduan_Mountain_Range_%283317218758%29.jpg" alt="深谷中的河流、兩側陡峭岩壁與針葉林" loading="lazy"><figcaption>橫斷山脈的深谷與陡峭岩壁（2008 年 9 月；Commons 標題為 Hengduan Mountain Range，說明寫「Yu Chu 河」，座標在鹽井以北約 19 公里直線距離、紅拉山一帶；<b>河是 Yu Chu，不是瀾滄江</b>，也不是書中那一段路確切的位置，只供想像這種地形）<span class="cr">攝影：Reurinkjan ／ CC BY 2.0 ／ <a href="https://commons.wikimedia.org/wiki/File:Hengduan_Mountain_Range_(3317218758).jpg" target="_blank" rel="noopener">Commons</a></span></figcaption></figure>
+  </div>
+  <p><span class="tag b">書中</span>到了鞍部，他遇到一個睡在簡陋塑膠棚架下的漢子，問山口多遠；對方用手一指「那」，手卻擋在他視線前，遠方有四座劍齒般的山嶺；最後只說「不遠，去去去」。作者說依經驗，「不遠」常常指一天內都算數，「去去去」是要他快趕路、免得摸黑；他也承認自己不全是為了問路，而是想要孤獨曠野裡的一點人間氣息。</p>
+  <p><span class="tag b">書中</span>路轉入茂密的針葉林帶，黃昏時望見炊煙。三個小孩從樹叢跑出來幫他推車後座，兩個很快走掉，只剩一個女孩一路跟著；作者回頭想道謝，看到她外貌有明顯的缺陷，心生惋惜；她伸手要錢，他裝作沒聽懂，遞出乾糧，女孩氣得把乾糧摔在地上踩爛；他一時激動，大喊「米都」抓住她的手，隨後又懊悔。之後她始終隔著十尺跟在後面。</p>
+  <h3>紅拉山自然森林保護站</h3>
+  <p><span class="tag b">書中</span>路旁有一排低矮連間的木房，其中一間門前掛著牌子「紅拉山自然森林保護站」。他在敞開的木門前喊了幾聲，沒人回應；他把單車鎖在門口，進去坐在長椅上休息，兩腿痠麻，意識漸漸模糊，睡著了。（接下來是夢，以及醒來時發生的一件小事；我不在這裡細寫，留給你讀。）</p>
+</section>
+
+<section id="ch05-c">
+  <h2><span class="k">C</span>本章新地點與位置關係</h2>
+  <div class="wrapx"><table>
+    <thead><tr><th>地點</th><th>本章角色</th><th>位置關係與現況</th></tr></thead>
+    <tbody>
+    <tr><td><b>鹽井（納西民族鄉）</b></td><td>入藏後的第一站；主場</td><td><span class="tag b">書中</span>滇藏公路入藏後的第一座鄉鎮，特產井鹽與傳統製鹽術。<br><span class="tag n">現況</span>行政上是<b>西藏昌都市芒康縣納西民族鄉</b>（藏語 Tsakalo／察卡洛，意為產鹽處），轄加達、上鹽井、角龍、納西四村，鄉政府駐納西村；轄區面積 374.88 平方公里（<a href="https://zh.wikipedia.org/wiki/%E7%BA%B3%E8%A5%BF%E6%B0%91%E6%97%8F%E4%B9%A1">維基百科</a>）。維基〈鹽井聖心聖母堂〉說鹽井是滇藏公路從雲南進入西藏的第一站（<a href="https://zh.wikipedia.org/wiki/%E9%B9%BD%E4%BA%95%E8%81%96%E5%BF%83%E8%81%96%E6%AF%8D%E5%A0%82">維基百科</a>），與書中說法一致。<br>1960 年以前這裡曾設鹽井縣、鹽井宗；1999 年撤銷鹽井縣建制併入芒康縣（<a href="https://zh.wikipedia.org/wiki/%E7%9B%90%E4%BA%95%E5%8E%BF">維基百科〈盐井县〉</a>）。<br><span class="tag n">現況</span>該條目寫鄉內平均海拔 2400 公尺左右、位於瀾滄江東岸；2011 年前後全鄉 4,486 人，納西族約占四分之一，其他大多是藏族（同上，維基百科）。座標：納西民族鄉（OSM／維基）約 29.034, 98.606（約略）。</td></tr>
+    <tr><td><b>上鹽井村／天主教堂</b></td><td>想借宿被拒的地方</td><td><span class="tag b">書中</span>三公里外、要越過一座山岡；藏族為多，過半是天主教徒。<br><span class="tag n">現況</span>鹽井聖心聖母堂（俗稱鹽井天主堂）位於納西民族鄉上鹽井村，是西藏自治區唯一的天主教教堂（<a href="https://zh.wikipedia.org/wiki/%E9%B9%BD%E4%BA%95%E8%81%96%E5%BF%83%E8%81%96%E6%AF%8D%E5%A0%82">維基百科</a>）；英文維基給的座標約 29.043, 98.610（<a href="https://en.wikipedia.org/wiki/Our_Lady_of_the_Sacred_Heart_Church,_Yerkalo">Wikipedia</a>）；OSM 的上鹽井村點約 29.045, 98.607。2012 年上鹽井村被評為首批「中國傳統村落」（維基〈納西民族鄉〉）。歷史與信徒數見 <a href="#ch05-i">I</a>。</td></tr>
+    <tr><td><b>下鹽井（及「古老的鹽田景觀」）</b></td><td>作者看見、沒進去的村落</td><td><span class="tag b">書中</span>在視線左側、距離道路二百餘公尺；他以為那裡有「古老的鹽田景觀」。<br><span class="tag n">現況</span>維基〈鹽井聖心聖母堂〉說鹽井依地勢分上、下鹽井，下鹽井有很多納西族，他們沒有信本民族的東巴教，而是信藏傳佛教。我沒有查到「下鹽井」的官方座標。<span class="tag i">我的整理</span>鄉政府所在的納西村（OSM 約 29.034, 98.606）到上鹽井村，用 OSRM 路線估算約 3.1 公里（<a href="https://project-osrm.org/">OSRM</a>），和書中「三公里」相符，所以我把它當作下鹽井方向的參考點，位置為<b>約略推定</b>。</td></tr>
+    <tr><td><b>鹽井古鹽田</b></td><td>作者沒進去看的景觀（書中把它連在下鹽井）</td><td><span class="tag n">現況</span>維基說鹽田位於納西鄉與曲孜卡鄉，沿瀾滄江兩岸；維基列的座標約 29.047, 98.593（<a href="https://zh.wikipedia.org/wiki/%E8%8A%92%E5%BA%B7%E5%8E%BF%E7%9B%90%E4%BA%95%E5%8F%A4%E7%9B%90%E7%94%B0">維基百科</a>），OSM 的鹽田點約 29.049, 98.592（<a href="https://nominatim.openstreetmap.org/">Nominatim</a>），都在教堂西北約 1.5 公里、靠江處。書中說的「下鹽井」旁有鹽田，和這個位置是否一致，我沒查到鹽田的精確範圍，不硬對。細節見 <a href="#ch05-i">I</a>。</td></tr>
+    <tr><td><b>瀾滄江</b></td><td>隔江遠望對岸；後來從高處俯看</td><td><span class="tag n">現況</span>西藏境內河段干流長 465 公里，流經昌都、察雅、左貢和芒康等縣（<a href="https://zh.wikipedia.org/wiki/%E7%80%BE%E6%BB%84%E6%B1%9F">維基百科〈瀾滄江〉</a>）；藏語名扎曲（Zachu）；出中國後稱湄公河，經緬甸、老撾、泰國、柬埔寨、越南，在越南南部注入南海（<a href="https://en.wikipedia.org/wiki/Mekong">Wikipedia〈Mekong〉</a>）。<span class="tag i">我的整理</span>書中說瀾滄江「抵越南為湄公河」，和這個流程比較是簡化版（見 <a href="#ch05-g">G</a>）。</td></tr>
+    <tr><td><b>橫斷山脈（三江並流）</b></td><td>作者的感受與地質想像</td><td>範圍性概念，不標點。維基百科：橫斷山脈位於北緯 22°～32°05′、東經 97°～103°（廣義）；山川由東到西並列：邛崍山、大渡河、大雪山、雅礱江、沙魯里山、金沙江、芒康山（寧靜山）－雲嶺、瀾滄江、他念他翁山－怒山、怒江、伯舒拉嶺－高黎貢山（<a href="https://zh.wikipedia.org/wiki/%E6%A9%AB%E6%96%B7%E5%B1%B1%E8%84%88">維基百科</a>）。書中列的七個名字（伯舒拉嶺、怒江、他念他翁山、瀾滄江、寧靜山、金沙江、沙魯里山）與這份順序一致。數字對照見 <a href="#ch05-g">G</a>。</td></tr>
+    <tr><td><b>紅拉山（保護站）</b><br><span class="small">首見於〈之五〉</span></td><td>北上的終點、睡著的地方</td><td><span class="tag b">書中</span>在上鹽井朝北走了一整天；保護站是路旁一排低矮連間木房，其中一間門前掛「紅拉山自然森林保護站」的牌子，沒人在。<br><span class="tag n">現況</span>這一帶現在是<b>西藏芒康滇金絲猴國家級自然保護區</b>；2026 年 7 月科技日報報導寫該區的紅拉山海拔 2,200 至 4,700 公尺、猴群已增至 850 餘隻，並提到「小昌都管理站」（<a href="https://www.stdaily.com/web/gdxw/2026-07/14/content_547141.html">科技日報</a>）。旅遊平台攜程把保護區列在 214 國道旁，並寫海拔 2,300 至 4,400 公尺、距芒康縣城 60 公里（搜尋摘要，我沒讀到原頁；兩個海拔範圍不一致，我沒有找到官方數字，只並列）。<br><span class="tag i">我的整理</span><b>座標（約略、推定）</b>：OSM 在 G214 上有一個「小昌都」地名點，約 29.2246, 98.6507（<a href="https://www.openstreetmap.org/node/332545029">OSM</a>）；OSRM 估上鹽井村到這裡公路約 39 公里。書中沒有寫保護站的距離和地名，2004 年那間木房現在是否仍在、位置是否相同，我都<b>沒查到</b>；這個點只是依「管理站名稱含小昌都」推定，可能偏差。本章沒有寫到紅拉山口。</td></tr>
+    <tr><td><b>鞍部、針葉林帶</b></td><td>問路的漢子；黃昏前的林區</td><td>書中沒有地名，不標。</td></tr>
+    <tr><td><b>芒康</b></td><td>荷蘭人被警察攔阻的地方（背景）</td><td>本章只被提到，沒有場景；不在這裡介紹。縣城在鹽井北方（OSM 縣城約 29.68, 98.59），灰點標在地圖上。</td></tr>
+    <tr><td><b>成都、拉薩</b></td><td>荷蘭人的出發地、兩人的目的地（背景）</td><td>成都在四川盆地，拉薩在西藏中部（拉薩<span class="same" style="display:inline-block;padding:0 8px;margin:0">同〈出發〉</span>）；不標。</td></tr>
+    <tr><td><b>昌都、四川、雲南、麗江、中甸、維西</b></td><td>羅勒拿的傳教路線（歷史敘述）</td><td>只是書中交代歷史的背景地名，不是作者走過的地方，不標。麗江<span class="same" style="display:inline-block;padding:0 8px;margin:0">同〈出發〉</span>、〈<a href="#ch01">之一</a>〉。</td></tr>
+    <tr><td><b>德欽、雲南／西藏界碑</b></td><td>前一章的出發地方向（背景）</td><td>德欽<span class="same" style="display:inline-block;padding:0 8px;margin:0">同〈<a href="#ch03">之三</a>〉</span>；界碑見〈<a href="#ch04">之四</a>〉。<span class="tag i">我的整理</span>用 OSRM 路線估算：德欽縣城到上鹽井村公路約 115 公里（<a href="https://project-osrm.org/">OSRM</a>）；一篇旅遊文章寫德欽到鹽井 122 公里（個人遊記，<a href="https://touch.travel.qunar.com/youji/7648713">去哪兒</a>，只看到搜尋摘要）。本章書中沒有寫他從界碑到鹽井走了多遠。</td></tr>
+    </tbody></table></div>
+</section>
+
+<section id="ch05-d">
+  <h2><span class="k">D</span>本章地圖<small class="small">（只標到本章為止出現的地點；紅色是本章新地點，灰色是前面出現過或背景）</small></h2>
+  <p><b>① 德欽 → 鹽井 → 紅拉山保護站</b></p>
+  <div id="ch05-map1" class="map"></div>
+  <p class="small"><span class="tag i">我的整理</span>德欽、芒康是約略位置；鹽井取上鹽井天主教堂的座標；保護站取 OSM「小昌都」地名點，是<b>推定的約略位置</b>，書中沒有給座標；虛線只是由南向北的示意，不是實際路線。</p>
+  <p><b>② 鹽井一帶：下鹽井方向 → 上鹽井教堂</b></p>
+  <div id="ch05-map2" class="map"></div>
+  <p class="small"><span class="tag i">我的整理</span>「納西村」是鄉政府所在地，我用它代表下鹽井方向（約略）；古鹽田點取維基座標；三點之間的虛線只是示意（<b>不是</b>書中路線：書中他是走 G214 經下鹽井旁邊直接去上鹽井，沒進鹽田）。</p>
+</section>
+
+<section id="ch05-e">
+  <h2><span class="k">E</span>移動</h2>
+  <ul class="clean">
+    <li><span class="tag b">書中</span><b>坡下 → 坪壩（鹽井外圍）</b>：作者推車爬完山系陡坡；荷蘭人反方向騎下去。書中沒有寫他從界碑走到這裡的時間或距離。</li>
+    <li><span class="tag b">書中</span><b>坪壩 → 二一四國道 → 下鹽井（左側，不進）→ 山岡 → 上鹽井村</b>：說「三公里」；抵達時日頭已斜。<span class="tag i">我的整理</span>OSRM 估納西村到上鹽井村約 3.1 公里，量級相符。</li>
+    <li><span class="tag b">書中</span><b>教堂 → 村外農田 → 藏族人家（小丘上）</b>：被帶回家借宿。</li>
+    <li><span class="tag b">書中</span><b>上鹽井 → 朝北 → 單線道陡坡 → 鋸齒山腰坡道 → 鞍部 → 針葉林 → 保護站</b>：一整天；黃昏前看見炊煙；途中三個小孩推車。書中沒有寫這天騎了或推了多少公里。<span class="tag i">我的整理</span>OSRM 估上鹽井村到 OSM「小昌都」點公路約 39 公里；這是用推定終點算的，不是書中數字，只供量級參考。</li>
+    <li><span class="tag b">書中</span>作者推車上坡；荷蘭人問他怎麼不用騎的，他回答「No energy」，並加註胯下磨破皮了。</li>
+  </ul>
+</section>
+
+<section id="ch05-f">
+  <h2><span class="k">F</span>時代事件</h2>
+  <div class="wrapx"><table>
+    <thead><tr><th>時間</th><th>書中說法</th><th>資料怎麼寫／和本章場景的關係</th></tr></thead>
+    <tbody>
+    <tr><td>1847</td><td>法國傳教士羅勒拿扮商販進入藏東芒康、昌都傳教，被官員押解遣回四川</td><td><span class="tag n">現況</span>英文維基〈Catholic Church in Tibet〉：1847 年 Charles-René Renou 扮商人前往打箭爐，再往昌都；1848 年被認出、逮捕，押送廣州（<a href="https://en.wikipedia.org/wiki/Catholic_Church_in_Tibet">Wikipedia</a>）。人名與年份大致相符，但「遣回四川」與「押送廣州」不同；「羅勒拿」與 Renou 是不是同一人，是我依年代與事蹟推的（書中只有中文名）。</td></tr>
+    <tr><td>1850</td><td>改道雲南、麗江、中甸，在維西一帶建立天主教第一個據點</td><td>我<b>沒查到</b>能確認 1850 年行程的資料。GoKunming 一篇文章（搜尋摘要，我沒讀到全文）說一位叫 Renou 的傳教士曾扮商人進迪慶東竹林寺一帶，後來到丙中洛、崩卡一帶（<a href="https://www.gokunming.com/cn/blog/item/3943/new-gods-for-frontier-people-missionaries-in-northwest-yunnan">GoKunming</a>），與書中的路線只部分重疊。</td></tr>
+    <tr><td>1865</td><td>兩位法國傳教士用錢在上鹽井買地、收容孤寡，建起教堂</td><td><span class="tag n">現況</span>維基〈鹽井聖心聖母堂〉：鹽井教會由法國傳教士畢天榮（Félix Biet）和戴高丹（Auguste Desgodins）創立於 1865 年，當時只是座小聖堂；同條目並列其他說法：1855 年（鄧得亮）、1862 年，另有 1879 年一位姓白的傳教士先到鹽井傳教等（<a href="https://zh.wikipedia.org/wiki/%E9%B9%BD%E4%BA%95%E8%81%96%E5%BF%83%E8%81%96%E6%AF%8D%E5%A0%82">維基百科</a>）；一個旅遊平台頁面寫 1858 年（攜程，旅遊網站）。1865 這一年與書中相同，但建堂年份各來源不一，我不裁決。</td></tr>
+    <tr><td>1873</td><td>（書中沒寫）</td><td><span class="tag n">現況</span>維基寫 1873 年 8 月 15 日祝聖，奉獻給聖心聖母（同上）。</td></tr>
+    <tr><td>1940 年代以來</td><td>書中只概述：百多年來教堂與外國傳教士毀傷劫難層出不窮</td><td><span class="tag n">現況</span>維基寫：從建堂到 1940 年代，教堂共有 15 任神父、其中 7 任被殺；1940 年代與剛達寺發生最後一次衝突；1951 年在昌都人民解放委員會調解下，教堂重新成為天主教徒的宗教活動場所；文革期間被毀，改革開放後修復（維基，年份未寫）。這些是維基的敘述，我沒有逐項核對原始史料。</td></tr>
+    <tr><td>2004</td><td>作者來訪的年份</td><td><span class="tag n">現況</span>維基寫：1997 年上鹽井村人魯仁第成為首位藏族神父，2004 年他還俗、仍任教堂民管會主任；丁耀華神父 2005 年 8 月晉鐸後到任。<span class="tag i">我的整理</span>這些年份顯示 2004 年前後教堂神職人員有交替；書中那位「似乎是藏族的神職人員」是誰、當時有沒有駐堂神父，我<b>沒查到</b>，不推測。</td></tr>
+    <tr><td>橫斷山脈形成（億年尺度）</td><td>藏東原是大海，上億年地殼抬升；印度板塊撞擊歐亞板塊</td><td><span class="tag n">現況</span>維基寫橫斷山脈成因是喜馬拉雅運動時期歐亞板塊與印澳板塊碰撞形成褶皺山脈，之後河流侵蝕雕琢（<a href="https://zh.wikipedia.org/wiki/%E6%A9%AB%E6%96%B7%E5%B1%B1%E8%84%88">維基百科</a>）；方向與書中一致。「藏東原是大海」、「上億年」的細節我沒有逐項查證。</td></tr>
+    </tbody></table></div>
+</section>
+
+<section id="ch05-h">
+  <h2><span class="k">H</span>名稱對照</h2>
+  <ul class="clean">
+    <li><b>鹽井 ＝ 察卡洛（Tsakalo）＝ Yerkalo ＝ 納西民族鄉</b>：書中寫「鹽井」；藏語名意為產鹽處（<a href="https://zh.wikipedia.org/wiki/%E8%8A%92%E5%BA%B7%E5%8E%BF%E7%9B%90%E4%BA%95%E5%8F%A4%E7%9B%90%E7%94%B0">維基百科〈芒康縣鹽井古鹽田〉</a>）；英文資料常寫 Yerkalo 或 Yanjing；今日行政區劃是芒康縣納西民族鄉。</li>
+    <li><b>上鹽井／下鹽井</b>：書中的上下之分；維基說「依地勢高低分為上、下鹽井」。</li>
+    <li><b>天主教堂 ＝ 鹽井天主堂 ＝ 鹽井聖心聖母堂 ＝ Our Lady of the Sacred Heart Church, Yerkalo</b>。</li>
+    <li><b>羅勒拿</b>：書中的譯名；英文資料寫 Charles-René Renou（我的對應，書中沒寫原文名）。</li>
+    <li><b>巴黎外方傳教會</b>：書中只寫「法國傳教士」；維基寫創建教堂的兩位傳教士屬巴黎外方傳教會（<a href="https://en.wikipedia.org/wiki/Our_Lady_of_the_Sacred_Heart_Church,_Yerkalo">Wikipedia</a>）。</li>
+    <li><b>瀾滄江 ＝ 扎曲（藏語）＝ 湄公河（出境後）</b>。</li>
+    <li><b>怒江 ＝ 薩爾溫江（緬甸）</b>：下游在緬甸毛淡棉一帶注入安達曼海（<a href="https://zh.wikipedia.org/wiki/%E6%80%92%E6%B1%9F">維基百科〈怒江〉</a>）。書中說注入印度洋，安達曼海屬於印度洋，不衝突。</li>
+    <li><b>寧靜山 ＝ 芒康山</b>：維基把「芒康山（寧靜山）－雲嶺」列在瀾滄江與金沙江之間（見 C 表）。</li>
+    <li><b>他念他翁山 ＝ 怒山</b>：維基的並列順序寫「他念他翁山－怒山」。</li>
+    <li><b>藏漢</b>：書中對頂樓那位持掃帚的人的稱呼；書中沒另外解釋，我不替它下定義。</li>
+    <li><b>氆氌</b>：藏區手織毛料；書中形容長椅鋪著氆氌。<b>度母</b>：藏傳佛教中的菩薩形象，書中寫「度母神龕」。<b>酥油茶</b>：加酥油和鹽的茶（一般常識，我沒另外查來源）。</li>
+    <li><b>扎西德勒、土基奇、果巴、米都</b>：書中作者用括號自己註釋：吉祥如意、謝謝、朝聖、沒錢。</li>
+    <li><b>GIANT</b>：荷蘭人單車上的品牌字樣（書中只寫車身藍漆字樣）。</li>
+  </ul>
+</section>
+
+<section id="ch05-i">
+  <h2><span class="k">I</span>特色</h2>
+  <h3>鹽井的井鹽與古鹽田</h3>
+  <ul class="clean">
+    <li><span class="tag n">現況</span>維基〈芒康縣鹽井古鹽田〉：鹽民用木桶從瀾滄江邊的鹽鹵水井背回鹵水，倒入鹵池風乾濃縮，再倒入鹽田風乾結晶；鹽田建在瀾滄江兩岸的斜坡上，房頂鋪著一層曬鹽。條目寫 21 世紀初納西、曲孜卡兩鄉有 320 多戶從事製鹽、共 2,700 多塊鹽田，年總產量僅 70 餘萬斤；並寫江東（納西、上鹽井）產黃鹽、江西（加達、曲孜卡）產紅鹽（<a href="https://zh.wikipedia.org/wiki/%E8%8A%92%E5%BA%B7%E5%8E%BF%E7%9B%90%E4%BA%95%E5%8F%A4%E7%9B%90%E7%94%B0">維基百科</a>）。2026 年 9 月揚子晚報的報導說東岸產白鹽、西岸產紅鹽（<a href="https://www.yzwb.net/news/yw/202609/t20260916_393439.html">揚子晚報</a>）——兩個來源對東岸顏色說法不同，我沒查出原因。</li>
+    <li><span class="tag n">現況</span>歷史：同一則 2026 年報導和 2023 年中國日報都說這裡的曬鹽已有 1300 多年、可追溯到唐代（<a href="https://www.chinadaily.com.cn/a/202305/30/WS6475a95fa310b6054fad5d09.html">China Daily</a>）。保護身分：2003 年定為芒康縣文物保護單位；2008 年「井鹽晒製技藝」列入國家級非遺；2009 年列入西藏自治區文物保護單位；2013 年列入第七批全國重點文物保護單位（維基、<a href="https://www.ihchina.cn/project_details/14631/">中國非遺網</a>、揚子晚報；2009 年這一項我只在維基看到）。</li>
+    <li><span class="tag n">現況</span>2026 年 9 月報導提到桃花鹽（3 至 5 月桃花開時產、帶粉色）、紅鹽、白鹽三種，並說鹽田已是川滇藏旅遊小環線的一部分，遊客可看鹽田、吃加加麵（同揚子晚報）。書中作者十月到訪，鹽田那時怎麼運作，我<b>沒查到</b>。</li>
+  </ul>
+  <h3>上鹽井的天主教社群</h3>
+  <ul class="clean">
+    <li><span class="tag n">現況</span>維基寫 21 世紀初約 560 位藏族天主教徒，約占上鹽井村居民的 78%；建築是藏式外觀，內部有哥德式拱頂與聖經題材壁畫，使用藏文《聖經》、神父穿藏服；教徒既過藏曆新年，也過聖誕節與復活節；2012 年這座村落被評為中國傳統村落（<a href="https://zh.wikipedia.org/wiki/%E9%B9%BD%E4%BA%95%E8%81%96%E5%BF%83%E8%81%96%E6%AF%8D%E5%A0%82">維基百科</a>）。英文維基引 2014 年 China Daily 說一位神父、兩位修女服務約 559 位信徒（<a href="https://en.wikipedia.org/wiki/Our_Lady_of_the_Sacred_Heart_Church,_Yerkalo">Wikipedia</a>）。書中說「超過半數是天主教徒」，和 78% 方向一致，但書中沒有給數字。</li>
+    <li><span class="tag n">現況</span>維基也寫，鹽井有很多宗教信仰不同的人組成的家庭，彼此相處和平（同上）。這是維基的概括，我沒有查到更細的訪查資料。</li>
+  </ul>
+  <h3>其他</h3>
+  <ul class="clean">
+    <li><span class="tag b">書中</span><b>藏族人家的廳堂</b>：圓木垛牆、平土地、度母神龕和領袖畫像同在一室、酥油茶、玉米渣飯、辣椒炒土豆。這是作者的個別見聞，不代表所有藏族家庭；我沒有查到相關的民居研究。</li>
+    <li><span class="tag b">書中</span><b>里程標碑消失的山路</b>：書中他懷疑自己走錯；我沒有查到當年這一段的標誌情形。</li>
+  </ul>
+</section>
+
+<section id="ch05-g">
+  <h2><span class="k">G</span>書中 vs 現況<small class="small">（可能劇透，先讀完本章再開）</small></h2>
+  <details>
+    <summary>打開看今日的差別與資料矛盾</summary>
+    <ul class="clean">
+      <li><b>荷蘭騎士在芒康被警察攔下</b>：<span class="tag b">書中</span>荷蘭人說的經歷。<span class="tag n">現況</span>我<b>沒有找到</b> 2004 年針對單車騎士、芒康檢查站或這個荷蘭人的報導或條文。旁證只有：①美國高山俱樂部報導，2004 年秋拉薩當局收緊，禁止外國人進入未開放地區與登山，並罰款某旅行社 5,000 美元（<a href="https://americanalpineclub.org/publications/aaj/permit-problems-in-east-tibet-what-went-wrong/">American Alpine Journal</a>）；②一位旅行者回憶約 1995 年在芒康被公安罰款 50 元，並被指示改道成都、買旅行團去拉薩（<a href="https://kathmanduandbeyond.com/?p=3722">Kathmandu and Beyond</a>，個人回憶，不是 2004 年）；③搜尋摘要顯示支持西藏的倡議組織 2006 年文件寫外國人要有簽證、外國人旅行證與未開放地區的許可，且要經旅行社辦理（<a href="https://savetibet.org/?p=5058">savetibet.org</a>，原頁拒絕存取，我只看到摘要）。它們都和「外國人在西藏邊緣地區被攔」的方向一致，但都不能證實書中這件事，也不能判斷當年對台灣人與荷蘭人是否寬嚴不同；現行規定（旅行社代辦入藏函，台灣人也需要）見商業網站（<a href="https://lxs.cncn.com/79089/n599523">欣欣旅遊網</a>），不是 2004 年的規定。</li>
+      <li><b>「滇藏公路入藏後的第一座鄉鎮」</b>：維基〈鹽井聖心聖母堂〉說鹽井是滇藏公路從雲南進入西藏的第一站，與書中一致。</li>
+      <li><b>海拔「三千公尺」</b>：<span class="tag b">書中</span>作者在農舍醒來想「才三千公尺海拔」。<span class="tag n">現況</span>維基〈盐井县〉寫納西民族鄉平均海拔 2400 公尺左右；英文維基〈Yerkalo 教堂〉寫村落海拔 2,650 至 3,109 公尺（含村域的高低差）；攜程的鹽田頁面寫 2,300 公尺（旅遊網站，搜尋摘要）。書中的「三千」是作者的約數，比這些資料偏高，我不判斷哪個對。</li>
+      <li><b>「三江水道最近距離六十六公里」</b>：<span class="tag b">書中</span>橫斷山脈的三條江（怒江、瀾滄江、金沙江）。<span class="tag n">現況</span>chinaculture.org 的一篇英文文章（2004 年）寫：金沙江與瀾滄江的直線距離是 66 公里；瀾滄江與怒江之間不到 19 公里；三江大致平行南北流約 170 公里（<a href="https://en.chinaculture.org/focus/2004-02/13/content_46003.htm">chinaculture.org</a>）。所以 66 公里是「金沙江—瀾滄江」這一對的最近距離，而不是三江彼此的最近距離；中文維基〈橫斷山脈〉另寫三江「直線距離僅 76 公里」（<a href="https://zh.wikipedia.org/wiki/%E6%A9%AB%E6%96%B7%E5%B1%B1%E8%84%88">維基百科</a>），英文維基〈三江並流〉則寫三條江平行約 300 公里（<a href="https://en.wikipedia.org/wiki/Three_Parallel_Rivers_of_Yunnan_Protected_Areas">Wikipedia</a>）。我沒有查出這些數字為何不同，只並列。</li>
+      <li><b>瀾滄江的出海處</b>：<span class="tag b">書中</span>「瀾滄江抵越南為湄公河流往南海」。<span class="tag n">現況</span>中文維基寫該江在勐臘縣出境後稱湄公河（成為老撾與緬甸的界河）；英文維基寫湄公河流經中國、緬甸、老撾、泰國、柬埔寨、越南，經湄公河三角洲注入南海。書中是簡化說法，不算錯。長度各來源也不同：中文維基寫瀾滄江主幹長 2,139 公里（中國境內），英文維基寫整條湄公河約 4,350 或 4,909 公里（<a href="https://zh.wikipedia.org/wiki/%E7%80%BE%E6%BB%84%E6%B1%9F">維基百科</a>、<a href="https://en.wikipedia.org/wiki/Mekong">Wikipedia</a>）。</li>
+      <li><b>「紅是山脈的主調，東經九十八度以東、北緯二十九度以北」</b>：這是書中對山色與範圍的描述，我<b>沒查到</b>對應的地質或岩層資料，不替它背書。</li>
+      <li><b>上鹽井的信仰人口</b>：書中「超過半數是天主教徒」；維基寫 560 人、約 78%。書中是約略說法，資料也是 21 世紀初的數字，不是 2004 年當年的統計。</li>
+      <li><b>古鹽田的命運</b>：<span class="tag n">現況</span>維基寫鹽田曾因古水水電站的興建面臨被淹沒的命運，後來因考古學家宿白的呼籲得到保護（<a href="https://zh.wikipedia.org/wiki/%E8%8A%92%E5%BA%B7%E5%8E%BF%E7%9B%90%E4%BA%95%E5%8F%A4%E7%9B%90%E7%94%B0">維基百科</a>）；我沒有查這句話的原始出處，也沒查到水電站現在的狀況。2023 年中國日報寫一部保護鹽田的地方條例當年 6 月 1 日起施行，縣政府並在爭取把鹽田打造成 5A 級旅遊區（<a href="https://www.chinadaily.com.cn/a/202305/30/WS6475a95fa310b6054fad5d09.html">China Daily</a>）。</li>
+      <li><b>鹽田與教堂開放</b>：攜程頁面寫鹽田每天 8:00–17:00 開放、教堂 8:00–18:00（兩者皆是旅遊平台，搜尋摘要，不一定即時）；票價我<b>沒查到</b>。有旅客評論說教堂平時多開放，但門鎖著就進不去（攜程用戶評論）。教堂是宗教場所，參觀請尊重當地規定。</li>
+      <li><b>保護站</b>：<span class="tag b">書中</span>只有一排木房、門前掛牌。<span class="tag n">現況</span>保護區現稱西藏芒康滇金絲猴國家級自然保護區，2026 年報導寫猴群冬季會下遷到 G214 旁的低海拔區域過冬，並有二百多名本地護林員、管理站（同科技日報）；2025 年 10 月專家評審的科學考察報告記錄到維管植物 1,349 種（同上）。2004 年那間木房的後續，我<b>沒查到</b>。</li>
+      <li><b>教堂本身</b>：2015 年與 2012 年的照片顯示教堂是白牆、藏式彩繪簷口的建築，與書中「五彩簷喙、紅漆樑柱、粉白刷牆」的描述相近；但照片年代都晚於書中，不能證明 2004 年的樣子。</li>
+    </ul>
+  </details>
+</section>
+
+<section id="ch05-src">
+  <h2>照片與來源</h2>
+  <p class="small">本章用了 5 張 Wikimedia Commons 的真實照片（沒有 AI 生成），作者、授權、原頁連結在各圖下方；全部是 2008 至 2015 年拍的，比書中晚 4 至 11 年。<b>我在 Commons 沒找到鹽井古鹽田、瀾滄江（鹽井段）、紅拉山保護站、書中那種藏族人家農舍的合適照片，所以沒放。</b>其中「橫斷山脈」那張的河是 Yu Chu，不是瀾滄江。照片是直接連到 Commons 的縮圖（約 960 px），沒有存在這個資料夾裡，需要連網才顯示；地圖底圖 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> 貢獻者，程式 <a href="https://leafletjs.com">Leaflet</a>，也需連網。</p>
+  <p class="small">原文依校對版 EPUB；本章擷取稿見 <code>chapters/ch05.md</code>。路程估算用的是 OSRM（OpenStreetMap 資料）公開服務，只是量級，不是官方里程。資料多取自中文與英文維基百科；旅遊網站（攜程等）只標示為旅遊網站，我沒有讀到的頁面都寫明「搜尋摘要」。</p>
+</section>
+
+<nav class="pn"><a href="#ch04">← 之四</a><a href="#ch06">之六 →</a></nav>
+</div></article>
+<article class="chap" id="ch06" data-label="之六　紅塵"><header class="top"><div class="wrap">
+  <div class="crumb"><a href="#home">《轉山》章節導讀</a> › 之六</div>
+  <h1>之六　紅塵</h1>
+  <p>書中時間：2004 年十月末（章內寫「十月末尾」）｜場景：紅拉山保護站 → 紅拉山口 → 芒康縣城、維色寺</p>
+</div></header><nav class="sticky"><div class="wrap">
+  <a href="#ch06-a">30 秒</a><a href="#ch06-b">場景</a><a href="#ch06-c">地點</a><a href="#ch06-d">地圖</a><a href="#ch06-e">移動</a><a href="#ch06-f">事件</a><a href="#ch06-h">名稱</a><a href="#ch06-i">特色</a><a href="#ch06-g">現況</a><a href="#ch06-src">來源</a>
+</div></nav><div class="wrap">
+<nav class="pn"><a href="#ch05">← 之五</a><span class="off">之七（尚未製作）→</span></nav>
+
+<section id="ch06-a">
+  <h2><span class="k">A</span>讀前 30 秒</h2>
+  <div class="card quick">
+    <ul class="clean">
+      <li>接著〈之五〉：作者在<b>紅拉山保護站</b>醒來，一位在山上看護的<b>藏漢</b>留他借宿；夜裡兩人聊起班禪、達賴、逃往印度的藏人，以及漢人與藏人的關係。</li>
+      <li>隔天他翻過<b>四千三百公尺的紅拉山口</b>，傍晚抵達<b>芒康</b>——川、滇、藏三條路線的交會處；發燒、咳嗽，打電話回台灣。</li>
+      <li>清晨在旅社，他把帶在身上的馬麗華《藏東紅山脈》一頁頁撕掉；接著去找<b>維色寺</b>，只能在外頭繞行，沒人聽得懂他的問題。</li>
+      <li>最後離開寺院，朝寺後赭紅山坡走去。</li>
+    </ul>
+  </div>
+  <p><span class="tag i">我的整理</span>章節順序：這章和〈之五〉的結尾是<b>時間連續</b>的（〈之五〉以他在保護站睡著收尾，〈之六〉從他醒來、藏漢提水回來開始），不像〈之二〉那樣是時間上的側線。</p>
+  <div class="warn"><b>閱讀提醒（敏感主題）：</b>這章有藏漢和作者談達賴、班禪、解放軍、寺院被毀、越境逃亡，也有作者撕書的一幕。本頁把它們都寫成「<b>書中某人物說</b>」，並標「書中」；那是人物或作者的說法，<b>不是我查證過的事實</b>。需要背景時我只附來源、並列各方說法，不替任何一方背書，也不省略書中寫到的事。</div>
+</section>
+
+<section id="ch06-b">
+  <h2><span class="k">B</span>本章場景</h2>
+
+  <h3>季風的盡頭：德欽進西藏之後的山谷</h3>
+  <p><span class="tag b">書中</span>章首寫，從雲南德欽進西藏一百五十多公里，瀾滄江峽谷兩旁原是稀疏的灌木植被，到這裡突然改觀：能遠望六千七百四十公尺的梅里雪山，和六千三百九十四公尺的達美永雪山；兩山之間，季風不再被峰巒擋住，滲進坡谷，雲杉開始生長，葉色紅黃相間，針葉沾滿水氣、裹上一層半白的透明。</p>
+
+  <h3>紅拉山保護站：借宿與夜談</h3>
+  <div class="same">同〈之五〉<a href="#ch05">紅拉山保護站</a>（結尾他在那裡睡著）。本章差異：他在這裡住了一夜。</div>
+  <p><span class="tag b">書中</span>藏漢提著兩桶水走回來，說天色太晚、山口還有十幾公里，勸他別再騎，晚上山裡可能有狼。屋後鐵籠裡關著一隻病懨懨的幼熊：藏漢說是農民抓到、他花錢贖來的，打算養壯再野放；另有兩隻猴子。房裡堆滿雜物、有霉酸味；只有一條舊棉被，藏漢自己睡「有火烤」的公房。</p>
+  <p><span class="tag b">書中</span>牆上有兩張像：掛在鐵釘上、泛黃的毛澤東像，和供在神龕前、點著酥油燈的十世班禪像，作者形容「毛澤東看外，班禪望內」。藏漢燒牛糞餅，端上酥油茶、青稞酒；出門買回方便麵；作者掏二十元付食宿，被推回。作者向他說自己是<b>廈門大學的研究生</b>，是為了保護自己、也故意把自己說得很窮，後來才承認是台灣來的旅者。</p>
+  <p><span class="tag b">書中</span>藏漢拿出縣府規劃的簡體字《芒康圖誌》，列出鹽井、曲孜卡溫泉、紅拉山、莽錯湖等景區，說此地稱「小昌都」，往山谷深處不遠就是滇金絲猴保育區；但所謂保育站，只是幾根木條薄板拼成的屋子。他說自己來這裡「顧猴子」，總好過城裡唸教條的公務員。</p>
+
+  <h3>夜談：藏漢說了什麼（書中人物的說法）</h3>
+  <p class="small">以下每一點，都是<b>書中那位藏漢</b>在 2004 年對作者說的話；作者另外加上自己的反思與想像，我分開標。背景資料和各方說法在 <a href="#ch06-f">F 事件</a>與 <a href="#ch06-g">G 現況</a>。</p>
+  <ul class="clean">
+    <li><span class="tag b">書中</span>藏漢說，十世班禪是「我們的活佛」；達賴也是，只是「沒法兒回來」，他在印度很久了，藏人想他。</li>
+    <li><span class="tag b">書中</span>他說在這裡談達賴是禁忌，老一輩人會動怒；人們「偷偷地做，偷偷地想」，官員仍會來檢查收藏；有人把照片藏在屋簷花盆裡，有人包在護身符「嘎烏」裡，也有人乾脆逃去印度追隨他。</li>
+    <li><span class="tag b">書中</span>他說每年有一兩千藏人逃過南方邊境，有的在半途被邊防武警逮住、槍打死，有的逃過去了卻凍壞鼻子耳朵手腳。</li>
+    <li><span class="tag b">書中</span>他說到芒康就知道有多少漢人；拉薩藏人多，但政治和經濟的實權仍在漢人手裡，高官從中央派下，藏人最多做「副」的；眾人敢怒不敢言。他也提到山裡有持槍搶劫的「老藏」，說四川甘孜州一帶最多。</li>
+    <li><span class="tag b">書中</span>他說藏族要革命已不可能，但如果達賴號召，他相信八九成藏人還是會支持；他擔心達賴去世後，這邊的政府會選一位活佛、印度那邊也會另尋一位，又要引起爭論和分裂。</li>
+    <li><span class="tag b">書中</span>他建議作者去看芒康的寺廟：最鼎盛時住過數百位喇嘛，解放時遭軍隊壓境，如今剩二十多位。</li>
+  </ul>
+  <p><span class="tag b">書中</span><b>作者的部分：</b>聽到逃亡的話，他腦中浮現一個九歲男孩被父母送出西藏、哭著跟在逃亡人群後面的畫面（這是作者的想像，不是藏漢說的細節）；他也回想兩年前曾在岡底斯山脈搭卡車去拉薩、看過磕長頭的朝聖者。他對藏漢承認自己只是台灣來的旅者，藏漢聽完沒有表示驚訝。他事後反省自己所謂的「了解」可能只立足在一方的觀點；並提到過去有人（旅遊專家等）勸他在西藏最好別對藏人提達賴，但他偏偏要憑直覺碰這個禁忌。隔天一早兩人重新變得陌生，他不多說就告別。</p>
+  <p><span class="tag b">書中</span>作者還想起馬麗華：他讀過她的西藏報導，引了她書中的兩種寫法（一種談軍隊與民心，一種借一位老人之口談舊制度與達賴若回來的後果），覺得與藏漢說的、也與自己這一路的經驗不同，自問「誰被蒙蔽」。他並提出：如果藏地一切平和，為何要那麼多部隊鎮守——這是作者的疑問，不是查證的結論。</p>
+
+  <h3>紅拉山口到芒康：下坡與落石</h3>
+  <p><span class="tag b">書中</span>第二天他覺得已能接受「三天爬山、一天下山」的日子。五公里外的小村有農民伐木，十米長的樹幹從高坡滾下；再半公里道路施工，怪手把山壁開腸破肚，他邊騎邊扛閃過，施工人員反而說他勇敢。越過<b>四千三百公尺</b>的紅拉山口後順坡下滑，沿途藏村的孩子對他喊「Hello」；腳筋被緩坡扯緊時，離芒康還有三十多公里。</p>
+
+  <h3>芒康縣城：傍晚抵達的第一印象</h3>
+  <p><span class="tag b">書中</span>傍晚到<b>川、滇、藏線三岔路口</b>的芒康，書中稱它為「善妙的地域」。他寫康巴男子身材高大、腰佩藏刀、一手插在左衽內走路，讓外人敬而遠之；縣城則雜亂：屋舍荒敗、牲畜瘦弱，滿街垃圾、碎玻璃、人畜糞便、沙塵，入夜只有零星小燈泡和火燭，他覺得自己像飄在廢墟裡的幽靈。他找到招待所，在陝北餐館吃了一碗陽春麵。</p>
+  <div class="photos">
+    <figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Gartok_city_live.jpg/960px-Gartok_city_live.jpg" alt="芒康縣城街上，紅土路邊有婦女拉著板車" loading="lazy"><figcaption>芒康縣城（Commons 標為 Gartok／Markham）的街頭：紅褐色泥土、板車、藏族婦女（2008 年 9 月，比書中晚四年；Commons 沒標是哪條街）<span class="cr">攝影：reurinkjan ／ CC BY 2.0 ／ <a href="https://commons.wikimedia.org/wiki/File:Gartok_city_live.jpg" target="_blank" rel="noopener">Commons</a></span></figcaption></figure>
+  </div>
+  <p><span class="tag b">書中</span>夜風裡他開始乾咳、發燒，擔心肺水腫；在雜貨店買水、紅糖和電話卡，找到一支能撥回台灣的電話：他告訴母親自己住在大陸朋友家，過幾天要上山一個禮拜，通話一分十多秒，每次計費二塊二，他沒有提自己的辛苦。再撥給一位熟人時，對方聲音溫柔，他差點流淚。電話旁有頭犛牛在啃紙箱；母親提到台灣這段期間遭遇幾場颱風、已有人死亡，他因此覺得自己不該多說。十月末尾，芒康冰點以下，風像拳頭打在臉上。</p>
+
+  <h3>旅社清晨：撕書</h3>
+  <p><span class="tag b">書中</span>天剛亮，隔壁房住進一對藏族男女，木板隔間只有三分之二高，聲響全傳過來。他拿起枕邊的《藏東紅山脈》，想看馬麗華怎麼寫芒康，又拿出另一本談「西藏抗暴四十年」的書對照——這兩本都是他從台灣帶來的，原本想在同一個地方比較不同人對同一件事的看法。他覺得自己分不清真偽，也無法確立自己的親身感受；一向愛書的他，把《藏東紅山脈》一頁頁撕下，撕完時覺得得到某種釋放。（書中引了該書談軍隊行動與軍紀的兩段文字，我不照抄。）他自問為什麼來這裡，並問起那些連蚊子都不忍殺的喇嘛，要如何拿起鋤頭與刀劍。</p>
+
+  <h3>街上找寺、維色寺外</h3>
+  <p><span class="tag b">書中</span>他在街上問路，有人指東、指南，旅行指南全無記載。沿途的見聞：理髮指壓店的「川女郎」招攬、陝北饅頭店門口的包子、鋪油皮紙賣五金的藏攤販、板車上被蒼蠅叮咬的犛牛軀；他覺得藏民「活得像在自家後院的流民」。他在川菜館吃炒飯，看見店小妹對他殷勤斟茶，對同桌的藏族食客卻份量少、不斟茶——他認為這不是錢的差別，而是長相、服裝，「甚至是血液」；他也說，來自陝西、四川的移民在高原生活同樣不易。</p>
+  <p><span class="tag b">書中</span>轉過一個巷口，<b>維色寺</b>就隱身在兩側土磚民宅之間。他沿牆順時針繞行，手撫的土牆一劃就掉細沙，手指被牆內尖石劃破流血。寺的主殿居中、背靠赭色山頭，左右兩層樓廂房；每道門窗都緊閉，沒有誦經聲，中庭一角散落岩塊與石灰粉，幾位頭髮斑白的藏民繞著轉經筒走，偶爾有喇嘛低頭經過。他逛遍整座寺，卻「看不到它的內裡」。</p>
+  <div class="photos">
+    <figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Markham_Gompa.jpg/960px-Markham_Gompa.jpg" alt="寺院院落裡兩位僧人，背後是彩繪的殿堂牆面" loading="lazy"><figcaption>芒康縣城內的一座寺院院落（2008 年 9 月；Commons 標為 Markham Gompa、座標在縣城內，我推測是維色寺，但 Commons 沒寫寺名；也不是書中的 2004 年、只拍到建築一角）<span class="cr">攝影：reurinkjan ／ CC BY 2.0 ／ <a href="https://commons.wikimedia.org/wiki/File:Markham_Gompa.jpg" target="_blank" rel="noopener">Commons</a></span></figcaption></figure>
+  </div>
+  <p><span class="tag b">書中</span>作者在牆邊想像：這四面牆曾經傾頹幾次？他腦中浮現解放軍用鐵鍊拉垮土牆、砲轟、坦克輾過，喇嘛和村民以人牆代替缺口，一排排倒下又補上——這是作者的想像，書中沒有說他是從誰那裡聽來。他接著寫，清代趙爾豐、解放軍、紅衛兵三個時期寺院都被摧毀過，最近這一次還有不少藏人參與砸自己的殿堂；他寫道現在沒人會說這些、也不准人提。這些都是作者的敘述，不是寺內人物告訴他的。</p>
+  <p><span class="tag b">書中</span>他向周圍的喇嘛問話、問天葬台怎麼走，比手畫腳學鷹鷲、做砍頭剖胸的動作，沒有人聽懂。他想，也許他們不必懂，只要繼續說自己的語言、吃飯、安靜過日子。最後他從寺後一扇扣著生鏽鐵鉤的木門離開，往赭紅山坡最高處走，想從那裡看全縣城、找天葬台，也想過也許什麼都沒有。章節到此結束。</p>
+</section>
+
+<section id="ch06-c">
+  <h2><span class="k">C</span>本章新地點與位置關係</h2>
+  <div class="wrapx"><table>
+    <thead><tr><th>地點</th><th>本章角色</th><th>位置關係</th></tr></thead>
+    <tbody>
+    <tr><td><b>紅拉山保護站</b></td><td>借宿、夜談</td><td><span class="same" style="display:inline-block;padding:0 8px;margin:0">同〈之五〉</span> <a href="#ch05">之五</a>。本章差異：書中藏漢說保護站離山口「十幾公里」、六七公里外有道班；作者形容它是幾根木條薄板拼成的屋子。書中沒有給座標；〈之五〉地圖標了一個約略推定點，本章地圖不重複標。</td></tr>
+    <tr><td><b>紅拉山口</b></td><td>翻越</td><td>鹽井北上、芒康縣城以南，滇藏線（G214）上；<span class="tag n">現況</span>OpenStreetMap 的山口點約 29.263, 98.680（<a href="https://www.openstreetmap.org/node/2599958827">OSM</a>）。海拔數字各來源不同，見 <a href="#ch06-g">G</a>。</td></tr>
+    <tr><td><b>芒康縣城（嘎托鎮）</b></td><td>夜宿、兩天活動；<b>本章完整介紹</b></td><td>首見於〈之五〉（背景，荷蘭人提到）。<span class="tag n">現況</span>芒康縣屬昌都市，位在西藏最東邊，與四川巴塘隔金沙江、與雲南德欽相鄰；縣治是嘎托鎮；中文維基寫縣城海拔約 3,880 公尺、2020 年全縣常住人口 79,001（<a href="https://zh.wikipedia.org/wiki/%E8%8A%92%E5%BA%B7%E5%8E%BF">維基百科</a>）。OSM 的嘎托鎮約 29.682, 98.594，書中描寫的縣城就是這裡。</td></tr>
+    <tr><td><b>川滇藏三岔路口</b></td><td>書中形容芒康</td><td><span class="tag n">現況</span>G214（往德欽、麗江）和 G318（往巴塘、成都方向）都經過芒康縣（<a href="https://zh.wikipedia.org/wiki/%E8%8A%92%E5%BA%B7%E5%8E%BF">維基百科</a>）；中文維基說縣名在藏語裡是「善妙之地」，與書中「善妙的地域」一致。</td></tr>
+    <tr><td><b>維色寺</b></td><td>次日找寺、繞牆</td><td>在縣城內，書中說隱在土磚民宅之間、背靠赭色山頭。<span class="tag n">現況</span>維基百科的文物保護單位列表把維色寺列為西藏自治區文物保護單位，位置寫嘎托鎮嘎托村、時代 1444 年（<a href="https://zh.wikipedia.org/zh-hans/%E8%8A%92%E5%BA%B7%E5%8E%BF%E5%90%84%E7%BA%A7%E6%96%87%E7%89%A9%E4%BF%9D%E6%8A%A4%E5%8D%95%E4%BD%8D%E5%88%97%E8%A1%A8">維基百科列表</a>）。我沒有找到可靠的單點座標；地圖上的點取自 Commons 一張標為 Markham Gompa 的照片座標（29.6865, 98.5937），<b>約略</b>。</td></tr>
+    <tr><td><b>德欽、瀾滄江峽谷、鹽井</b></td><td>章首描寫與前一日出發地</td><td>德欽<span class="same" style="display:inline-block;padding:0 8px;margin:0">同〈之三〉</span>；瀾滄江、鹽井<span class="same" style="display:inline-block;padding:0 8px;margin:0">同〈之五〉</span>。本章只是回望：書中說從德欽進西藏一百五十多公里。</td></tr>
+    <tr><td><b>梅里雪山</b></td><td>對面遠望的神山</td><td><span class="same" style="display:inline-block;padding:0 8px;margin:0">同〈之三〉</span> <a href="#ch03">之三</a>。本章寫「六千七百四十公尺」，與中文維基寫的卡瓦格博 6,740 公尺相同。</td></tr>
+    <tr><td><b>達美永雪山</b></td><td>章首遠望，與梅里「兩山頡頏」</td><td>書中寫 6,394 公尺。<span class="tag n">現況</span>PeakVisor 列「Damiyong」為芒康縣最高峰 6,324 公尺（<a href="https://peakvisor.com/adm/markam-county.html">PeakVisor</a>），與書中差 70 公尺，我沒有第二個來源可對照，不確定哪個準；我沒有查到可靠座標，不標地圖。</td></tr>
+    <tr><td><b>小昌都、曲孜卡溫泉、莽錯湖</b></td><td>藏漢口中的景區（《芒康圖誌》）</td><td>小昌都：書中說就是這一帶山谷；<span class="tag n">現況</span>2026 年的報導提到保護區有「小昌都管理站」（<a href="https://www.stdaily.com/web/gdxw/2026-07/14/content_547141.html">科技日報</a>）。曲孜卡鄉在鹽井北邊、OSM 約 29.095, 98.608；莽錯湖我沒查座標，不標。</td></tr>
+    <tr><td><b>四川甘孜州</b></td><td>背景：藏漢說「老藏」狀況最多</td><td>在芒康東邊、金沙江對岸；書中沒到，不標。</td></tr>
+    <tr><td><b>印度、北京</b></td><td>背景：達賴所在；十世班禪被囚與軟禁</td><td>不標。</td></tr>
+    <tr><td><b>岡底斯山脈</b></td><td>回憶：兩年前搭卡車去拉薩</td><td><span class="tag n">現況</span>在西藏西南部、喜馬拉雅山脈以北，約 1,600 公里長（<a href="https://zh.wikipedia.org/wiki/%E5%86%88%E5%BA%95%E6%96%AF%E5%B1%B1%E8%84%89">維基百科</a>）；書中只說那次在四五千米的山上搭車，路線我沒有再查，不標。</td></tr>
+    <tr><td><b>台灣、廈門大學</b></td><td>作者的謊稱：說自己是廈大研究生</td><td>廈門大學在福建廈門（<a href="https://zh.wikipedia.org/wiki/%E5%8E%A6%E9%97%A8%E5%A4%A7%E5%AD%A6">維基百科</a>）。這只是作者對藏漢的說法，不標。</td></tr>
+    <tr><td><b>拉薩</b></td><td>目標</td><td><span class="same" style="display:inline-block;padding:0 8px;margin:0">同〈出發〉</span> <a href="#ch00">出發</a>。書中說還有至少十個兵站要經過。</td></tr>
+    </tbody></table></div>
+</section>
+
+<section id="ch06-d">
+  <h2><span class="k">D</span>本章地圖<small class="small">（只標到本章為止出現的地點；紅色是本章新地點，灰色是前面出現過或背景）</small></h2>
+  <p><b>① 德欽 → 鹽井 → 紅拉山口 → 芒康</b></p>
+  <div id="ch06-map1" class="map"></div>
+  <p class="small"><span class="tag i">我的整理</span>德欽、鹽井、梅里的點都是約略位置（鹽井取 OSM 納西民族鄉一帶）；紅拉山口取 OSM 山口點；虛線只是「由南向北」的示意，不是實際路線。保護站位置沒有可靠座標，這張圖不標；〈之五〉的地圖有標一個約略推定點（OSM「小昌都」地名點，可能偏差），見<a href="#ch05">之五</a>。</p>
+  <p><b>② 芒康縣城與維色寺</b></p>
+  <div id="ch06-map2" class="map"></div>
+  <p class="small"><span class="tag i">我的整理</span>縣城點是 OSM 的嘎托鎮；維色寺的點取自 Commons 照片座標，<b>約略</b>，兩點相距不到一公里，實際位置請以現場為準。</p>
+</section>
+
+<section id="ch06-e">
+  <h2><span class="k">E</span>移動</h2>
+  <ul class="clean">
+    <li><span class="tag b">書中</span><b>鹽井 → 紅拉山保護站</b>：前一天（〈之五〉）；本章章首他坐在保護站紅土路旁。</li>
+    <li><span class="tag b">書中</span><b>保護站 → 紅拉山口 → 芒康</b>：第二天一早出發，單車；五公里外小村伐木、再半公里施工，越過四千三百公尺山口後下坡，距芒康三十多公里時腳筋已被緩坡扯緊，傍晚抵達。作者說這是「三天爬山一天下山」的日子。</li>
+    <li><span class="tag i">我的整理</span>我用 OSRM 路線（OpenStreetMap 資料）估算：德欽升平鎮到紅拉山口公路約 157 公里；紅拉山口到芒康縣城約 60 公里（<a href="https://project-osrm.org/">OSRM</a>）。前者和書中「德欽進西藏一百五十多公里」量級相符，但書中的起點和終點寫法不同，只是對照，不是同一個量法。</li>
+    <li><span class="tag b">書中</span><b>芒康縣城內</b>：招待所（電話在樓下）→ 陝北餐館 → 雜貨店 → 公用電話；次日在街上問路、找到維色寺、繞牆、由寺後木門離開，走向赭紅山坡。</li>
+    <li><span class="tag b">書中</span>回憶：兩年前在岡底斯山脈搭東風卡車去拉薩，三天三夜。</li>
+  </ul>
+</section>
+
+<section id="ch06-f">
+  <h2><span class="k">F</span>時代事件</h2>
+  <p class="small">下表左欄是<b>書中提到的事</b>，並標明是誰說的；右欄是我查到的背景，來源不同、說法不同的我都並列，不替任何一方背書。</p>
+  <div class="wrapx"><table>
+    <thead><tr><th>書中提到（誰說）</th><th>背景資料與各方說法（附來源）</th></tr></thead>
+    <tbody>
+    <tr><td><span class="tag b">書中</span>清代趙爾豐「大規模摧毀」寺院一次（作者敘述）</td><td><span class="tag n">現況</span>中文維基的〈趙爾豐〉條目：1905 年巴塘事變後他用兵川邊，1906 年起推行改土歸流，章程限制新建寺院、每寺喇嘛不得超過 300 人；條目記載若干寺院在戰事中被毀。評價分歧：正面者認為減輕底層負擔、鞏固邊防；負面者稱其殘酷屠殺，藏方也控訴其焚寺、毀佛像；也有人認為指控有誇大（<a href="https://zh.wikipedia.org/wiki/%E8%B5%B5%E5%B0%94%E4%B8%B0">維基百科</a>）。</td></tr>
+    <tr><td><span class="tag b">書中</span>「解放」、解放軍進入藏地；藏漢說軍隊壓境後維色寺只剩二十多位喇嘛（藏漢）；作者想像軍隊圍攻寺院（作者）</td><td><span class="tag n">現況</span>英文維基〈昌都戰役〉：1950 年 10 月 6 日前後解放軍渡過金沙江，約 10 月 19 日前攻占昌都，24 日停止軍事行動，藏軍指揮官阿沛·阿旺晉美率約 2,700 人投降。中方說法：此後的「和平解放」是在拉薩拒絕和談後不得不打；流亡藏人政府則稱這是解放軍對西藏的「入侵」（<a href="https://en.wikipedia.org/wiki/Battle_of_Chamdo">Wikipedia</a>）。這條只是大背景；我<b>沒有查到</b>維色寺本身在 1950 年代的具體遭遇，書中藏漢與作者的說法我無法證實或反駁。</td></tr>
+    <tr><td><span class="tag b">書中</span>康巴人組成的護衛隊護送十四世達賴一夜逃往印度（作者「據史料記載」）；康巴民軍「身體能擋的子彈是一般人的三倍」（作者「據史料記載」）</td><td><span class="tag n">現況</span>英文維基〈四水六崗〉：1958 年由康區各部組成的武裝，1959 年 3 月協助達賴喇嘛出走印度（條目寫 "assisted the escape"），同年 4 月在印度提茲普爾繳械（<a href="https://en.wikipedia.org/wiki/Chushi_Gangdruk">Wikipedia</a>）。「擋三倍子彈」的說法我<b>沒查到</b>出處，只能當作書中對傳說的轉述。</td></tr>
+    <tr><td><span class="tag b">書中</span>十世班禪曾在北京坐十幾年牢，釋放後被長期軟禁（作者讀文獻所知）</td><td><span class="tag n">現況</span>英文維基〈十世班禪〉：1964 年遭批鬥、撤職後被關押；1977 年 10 月獲釋，仍在北京軟禁至 1982 年；1989 年 1 月在日喀則去世。關押起迄的精確日期條目沒有寫（<a href="https://en.wikipedia.org/wiki/10th_Panchen_Lama">Wikipedia</a>）。大致與書中說法一致。</td></tr>
+    <tr><td><span class="tag b">書中</span>「三千多座寺院曾被踏平到只剩三座」（作者）；紅衛兵時期寺院變養豬寮、不少藏人參與砸殿堂（作者）</td><td><span class="tag n">現況</span>英文維基〈西藏的文化大革命〉並列幾種數字：流亡藏人政府 1996 年報告，6,259 座寺院與尼庵中到 1976 年只剩約 8 座；1980 年代中國官員（經記者轉述）說 1959 年前約 2,464 座、之後剩 10 座；國際聲援西藏運動說約 6,000 座寺院、尼庵、廟宇被部分或全部毀壞；學者 Fabienne Jagou 質疑這些數字與年代，認為 1966 年前已毀去約四分之三、多數破壞發生在 1959–1966 年。關於藏人是否參與：Wang Lixiong 等人認為不少參與者是藏人，Kunsang Paljor 等人則舉出大量漢人紅衛兵（<a href="https://en.wikipedia.org/wiki/Cultural_Revolution_in_Tibet">Wikipedia</a>）。<b>書中的「三千多座→三座」和我查到的任何一組數字都不同</b>，我沒找到它的出處。</td></tr>
+    <tr><td><span class="tag b">書中</span>每年一兩千藏人逃往南方邊境，有人被武警槍擊、有人凍傷（藏漢）</td><td><span class="tag n">現況</span>英文維基〈藏人離散〉：1959 年後的出逃估計每年 1,000 到 2,500 人；一份外洩的美國外交電報稱 1980 至 2009 年有 87,096 人到達蘭薩拉登記；2008 年一部紀錄片稱每年 3,000–4,500 人；並說近年已大幅減少（<a href="https://en.wikipedia.org/wiki/Tibetan_diaspora">Wikipedia</a>）。這些是「抵達登記」或估計，不是越界人數的精確統計，且和書中「一兩千」量級相近但不等同。書中「被槍打死」的說法我在這章寫作時沒有查到 2004 年前的對應紀錄；2006 年的事件放在 <a href="#ch06-g">G</a>。</td></tr>
+    <tr><td><span class="tag b">書中</span>馬麗華：漢人作家、生活藏地十多年、寫了四大冊西藏報導、擔任西藏作家協會副主席（作者）；作者撕毀她的《藏東紅山脈》</td><td><span class="tag n">現況</span>中文維基：馬麗華 1953 年生、1976 年進藏、著作列表有《藏東紅山脈》（沒有出版年與出版社）；英文維基：曾任西藏作家協會副主席；中國作家網 2018 年介紹她是中國藏學出版社總編輯（<a href="https://zh.wikipedia.org/wiki/%E9%A9%AC%E4%B8%BD%E5%8D%8E">中文維基</a>、<a href="https://en.wikipedia.org/wiki/Ma_Lihua">英文維基</a>、<a href="https://www.chinawriter.com.cn/n1/2018/0706/c405078-30131448.html">中國作家網</a>）。我沒有查到《藏東紅山脈》的出版資料，也沒有核對書中引用的原文。</td></tr>
+    <tr><td><span class="tag b">書中</span>藏漢擔心達賴去世後兩邊各選活佛（藏漢，2004）</td><td>書中之後的發展見 <a href="#ch06-g">G</a>（可能劇透）。</td></tr>
+    </tbody></table></div>
+</section>
+
+<section id="ch06-h">
+  <h2><span class="k">H</span>名稱對照</h2>
+  <ul class="clean">
+    <li><b>藏漢</b>：書中對這位人物的稱呼（藏族漢子之意）；章內沒給他名字。</li>
+    <li><b>芒康 ＝ 嘎托（縣城）</b>：芒康是縣名，縣城所在是嘎托鎮；Commons 照片常標 Gartok 或 Markham／Markam（<a href="https://en.wikipedia.org/wiki/Markam_County">英文維基</a>）。<span class="tag n">現況</span>中文維基：1960 年後稱寧靜縣，1965 年改名芒康。</li>
+    <li><b>「善妙的地域」</b>：書中對芒康的說法。中文維基寫藏語意為「善妙之地」，一致。</li>
+    <li><b>康、康巴</b>：書中藏漢說「康」是「大地」的意思；英文維基〈Kham〉寫 "kham" 通常被解釋為「邊地、邊疆」（<a href="https://en.wikipedia.org/wiki/Kham">Wikipedia</a>）。兩種說法不同，我不判定；這是藏漢（書中人物）的說法。</li>
+    <li><b>小昌都</b>：書中藏漢說「此地稱小昌都」；昌都是西藏東部的大城。我沒有查到這個稱呼的由來。</li>
+    <li><b>十世班禪 ／ 達賴（喇嘛）</b>：書中藏漢都稱「我們的活佛」；書中說的是十四世達賴（作者寫「十四世達賴喇嘛」）。</li>
+    <li><b>嘎烏</b>：書中說的護身小盒／護身符，藏人貼身戴；達賴照片有人包在裡面（藏漢說）。</li>
+    <li><b>公房</b>：保護站同伴們住的房間；書中說「有火烤」。</li>
+    <li><b>道班</b>：公路養護班組的駐點；書中藏漢說六七公里外有個道班。</li>
+    <li><b>老藏</b>：藏漢口中的稱呼，指深山裡持槍搶劫的人；這是書中人物的用詞。</li>
+    <li><b>解放</b>：書中藏漢和作者都用的詞；英文與流亡藏人說法則稱 "invasion"，見 <a href="#ch06-f">F</a>。</li>
+    <li><b>維色寺</b>：書中寫法；中文維基列表寫「维色寺」。</li>
+    <li><b>川女郎</b>：書中指街上理髮指壓店的四川籍女子；這是作者的用語。</li>
+  </ul>
+</section>
+
+<section id="ch06-i">
+  <h2><span class="k">I</span>特色</h2>
+  <ul class="clean">
+    <li><span class="tag b">書中</span><b>酥油茶與青稞酒</b>：藏漢一碗碗斟酥油茶，說高原上喝它有必要；也拿出青稞酒；用牛糞餅生火，濃煙熏得作者流淚。</li>
+    <li><span class="tag b">書中</span><b>康巴人</b>：書中說西藏三個地區各有特色——安多的馬、衛藏的法、康巴的人。<span class="tag n">現況</span>中文維基〈康巴人〉引《安多政教史》的概括「衛藏法區、安多馬區、康人區」，意思相近；也寫康巴男子多帶腰刀，頭上用黑或紅絲線與頭髮辮成「英雄穗」盤在頭頂（<a href="https://zh.wikipedia.org/wiki/%E5%BA%B7%E5%B7%B4%E4%BA%BA">維基百科</a>）。書中的康巴歌謠我不照抄。</li>
+    <li><span class="tag b">書中</span><b>滇金絲猴保育區</b>：藏漢說它被視為可比國寶熊貓。<span class="tag n">現況</span>中文維基：滇金絲猴為中國一級保護動物、IUCN 列瀕危（<a href="https://zh.wikipedia.org/wiki/%E6%BB%87%E9%87%91%E4%B8%9D%E7%8C%B4">維基百科</a>）；2026 年 7 月科技日報報導，紅拉山一帶猴群已增至 850 餘隻（<a href="https://www.stdaily.com/web/gdxw/2026-07/14/content_547141.html">科技日報</a>）。</li>
+    <li><span class="tag b">書中</span><b>維色寺</b>：主殿、廂房、轉經筒、赭色山頭背景，見 B。現況見下方 G。</li>
+    <li><span class="tag b">書中</span><b>天葬台</b>：作者想找而沒找到，也沒人聽得懂他問。我沒有查芒康的天葬台位置，不標。</li>
+    <li><span class="tag b">書中</span><b>《芒康圖誌》景點</b>：鹽井、曲孜卡溫泉、紅拉山、莽錯湖。<span class="tag n">現況</span>芒康縣 2024 年旅遊宣傳提到鹽井古鹽田、曲孜卡溫泉度假區、紅拉山滇金絲猴觀賞等（<a href="https://www.xzxw.com/lyrw/2025-01/15/content_6422598.html">西藏新聞網</a>）。</li>
+  </ul>
+</section>
+
+<section id="ch06-g">
+  <h2><span class="k">G</span>書中 vs 現況<small class="small">（可能劇透，先讀完本章再開；含書後的事）</small></h2>
+  <details>
+    <summary>打開看數字比對與今日的差別</summary>
+    <ul class="clean">
+      <li><b>紅拉山口海拔</b>：<span class="tag b">書中</span>四千三百公尺。<span class="tag n">現況</span>各來源不一致：OSM 山口點標 4,200（<a href="https://www.openstreetmap.org/node/2599958827">OSM</a>，社群資料）；新浪部落格的垭口介紹寫 4,448（<a href="https://blog.sina.cn/dpool/blog/s/blog_623873600102wclb.html?md=gd">新浪部落格</a>，旅遊性質）；一份騎行攻略的分段資料寫 4,192（我只看到搜尋摘要，原頁拒絕存取：<a href="https://www.weizan.cn/t/d-10018587">微贊</a>）；一家旅遊網站寫「最高 4,300」（搜尋摘要，我沒讀到原頁）。我沒有找到官方測量值，所以只並列、不判斷；書中 4,300 落在這些數字範圍內。</li>
+      <li><b>「從德欽進西藏一百五十多公里」</b>：我用 OSRM 估德欽升平鎮到紅拉山口約 157 公里，量級相符（見 E）。這是我的估算，不是官方里程。</li>
+      <li><b>梅里 6,740 與達美永 6,394</b>：梅里（卡瓦格博）6,740 與中文維基一致（<a href="https://zh.wikipedia.org/wiki/%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1">維基百科</a>）；達美永 6,394，PeakVisor 寫 6,324，差 70 公尺，我只有這一個來源可比。</li>
+      <li><b>「芒康——善妙的地域」</b>：與中文維基的縣名釋義一致。</li>
+      <li><b>紅拉山一帶保護區</b>：<span class="tag b">書中</span>只有木板拼成的保育站、籠中病弱幼熊。<span class="tag n">現況</span>旅遊平台攜程稱保護區現名「芒康滇金絲猴國家級自然保護區」（<a href="https://gs.ctrip.com/html5/you/sight/2452/56114.html">攜程</a>，旅遊網站）；2026 年科技日報稱紅拉山「海拔 2,200 至 4,700 公尺」、猴群約 850 餘隻、並提到管理站。書中那隻幼熊的後續、保護站今日的樣子，我<b>沒查到</b>。</li>
+      <li><b>芒康縣城</b>：<span class="tag b">書中</span>2004 年的髒亂、昏暗街景。<span class="tag n">現況</span>2020 年全縣常住人口 79,001（<a href="https://zh.wikipedia.org/wiki/%E8%8A%92%E5%BA%B7%E5%8E%BF">維基百科</a>）；縣政府系統報導稱 2024 年全縣累計接待遊客 100.13 萬人次、旅遊總收入 1.41 億元（<a href="https://www.xzxw.com/lyrw/2025-01/15/content_6422598.html">西藏新聞網</a>，官方宣傳性質）。縣城今日的街景與環境，我<b>沒有查到可靠的敘述</b>。</li>
+      <li><b>維色寺</b>：<span class="tag b">書中</span>2004 年門窗緊閉、無誦經聲、藏漢說僧人剩二十多位。<span class="tag n">現況</span>維基百科列表：西藏自治區文物保護單位、時代 1444 年（見 C）。搜尋摘要提到（我沒能讀到全文，兩個網站拒絕存取或憑證錯誤，只看到摘要）：百度百科稱 1444 年由「衮欽·江求崩巴」創建、屬格魯派、昌都地區三大「呼圖克圖」之一，民主改革前有僧人 195 人、現有 64 人（年份未標）；中國西藏網稱活佛轉世已十五世，百度百科稱延續到十七世，兩者<b>不一致</b>（<a href="https://baike.baidu.com/item/%E7%B6%AD%E8%89%B2%E5%AF%BA/17404689">百度百科</a>、<a href="http://media.tibet.cn/09zcfj/xwdt/201309/t20130911_1929815.htm">中國西藏網</a>）。書中藏漢說的「最盛數百位」與 195 人也不同。最新的開放時間、門票、修繕狀況，我<b>沒查到</b>；請以官方資訊或現場為準。</li>
+      <li><b>達賴喇嘛的後續</b>：<span class="tag b">書中</span>藏漢擔心達賴去世後兩邊各選活佛。<span class="tag n">現況</span>2025 年 7 月達賴喇嘛公開說明，其機構將延續、由甘丹頗章基金會（Gaden Phodrang Trust）認定轉世；北京方面主張轉世須在國內尋訪、經中央政府批准。2026 年 7 月 9 日中國駐印度使館發言人再次表示須經中央批准、並提到金瓶掣籤；達賴喇嘛本人在該報導裡仍在世（2026 年 7 月 6 日慶生）（<a href="https://www.businesstoday.in/amp/world/story/china-again-claims-right-to-choose-next-dalai-lama-why-tibetan-buddhists-object-542100-2026-07-09">Business Today 報導</a>，印度媒體）。我只讀到這一篇細節，另有幾篇 2025 年主流媒體的標題，內容我沒讀；北京一方的完整說法我沒讀到原文。</li>
+      <li><b>越境與邊防</b>：<span class="tag n">現況</span>英文維基〈Nangpa La〉：2006 年中國武警向一批共 75 名越境藏人開槍，一名 17 歲尼姑 Kelsang Namtso 死亡，另有 17 人失蹤；條目稱外國登山者拍下過程、引起國際譴責（<a href="https://en.wikipedia.org/wiki/Nangpa_La">Wikipedia</a>）。中國官方當時的說法，我<b>沒有讀到</b>，無法並列。這是 2006 年的事，在書出版或書中時間之後。〈藏人離散〉條目還寫，近年抵達印度的人數已大幅減少（2011 年約 3,000，2018 年約 100），2026 年流亡政府一位部長稱 9 月底前只有 7 名新到者（同上〈Tibetan diaspora〉條目）。</li>
+      <li><b>馬麗華</b>：<span class="tag n">現況</span>見 F；她後來的職務（中國藏學出版社總編輯）與書中時間不同。</li>
+    </ul>
+  </details>
+</section>
+
+<section id="ch06-src">
+  <h2>照片與來源</h2>
+  <p class="small">本章用了 2 張 Wikimedia Commons 的真實照片（沒有 AI 生成），作者、授權、原頁連結在各圖下方；都是 2008 年拍的芒康縣城（比書中晚四年）。<b>紅拉山、紅拉山口、康巴人的服飾，我在 Commons 沒找到能確定地點的合適照片，所以沒放。</b>地圖底圖 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> 貢獻者，程式 <a href="https://leafletjs.com">Leaflet</a>，需連網。</p>
+  <p class="small">原文依校對版 EPUB；本章擷取稿見 <code>chapters/ch06.md</code>。書中藏漢與作者的話都是書中的說法；維基百科與各新聞來源品質不一，已在文中標明（旅遊網站、部落格、搜尋摘要都已註明性質）。</p>
+</section>
+
+<nav class="pn"><a href="#ch05">← 之五</a><span class="off">之七（尚未製作）→</span></nav>
+</div></article>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+var INITS={};
+INITS['ch00']=function(){
+(function(){
+  if (typeof L === 'undefined') {
+    document.querySelectorAll('.map').forEach(function(m){m.innerHTML='<div style="padding:20px;text-align:center;color:#6a746f">地圖需要連網才會載入。</div>';});
+    return;
+  }
+  var tile='https://tile.openstreetmap.org/{z}/{x}/{y}.png', attr='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>';
+  function base(id){var m=L.map(id,{scrollWheelZoom:false});L.tileLayer(tile,{maxZoom:18,attribution:attr}).addTo(m);m.on('click',function(){m.scrollWheelZoom.enable();});return m;}
+  function dot(m,ll,color,label,dir,r){var c=L.circleMarker(ll,{radius:r||7,color:'#fff',weight:2,fillColor:color,fillOpacity:1}).addTo(m);c.bindTooltip(label,{permanent:true,direction:dir||'right',className:'lbl',offset:[6,0]});return c;}
+  function fit(m,id,pts,pad,maxZ){function f(){m.invalidateSize();m.fitBounds(L.latLngBounds(pts),{padding:[pad,pad],maxZoom:maxZ,animate:false});}setTimeout(f,250);window.addEventListener('load',f);if(window.ResizeObserver)new ResizeObserver(f).observe(document.getElementById(id));}
+  var RED='#c0392b',TEAL='#2c7a7b',GRY='#7f8c8d';
+
+  var m1=base('ch00-map1');
+  var lj=[26.8797,100.2269], km=[25.04,102.717], dl=[25.696,100.16], jc=[26.419,99.74], ls=[29.654,91.117];
+  dot(m1,lj,RED,'麗江（倒敘場景）','bottom',10);
+  dot(m1,km,TEAL,'昆明（夜車目的地）','right',7);
+  dot(m1,dl,GRY,'大理（前一站）','left');
+  dot(m1,jc,GRY,'劍川','left');
+  dot(m1,ls,GRY,'拉薩（目標）','top');
+  L.polyline([lj,km],{color:TEAL,weight:4,opacity:.8}).addTo(m1).bindTooltip('臥鋪車（示意）');
+  L.polyline([lj,ls],{color:'#d68910',weight:3,dashArray:'6 8'}).addTo(m1).bindTooltip('目標方向（示意，不是路線）');
+  fit(m1,'ch00-map1',[lj,km,dl,jc,ls],40,6);
+
+  var m2=base('ch00-map2');
+  var zl=[24.9653,121.2249], lt=[24.8639,121.2164], ym=[24.9076,121.1459], hc=[24.8066,120.9687], tc=[24.1632,120.6478];
+  dot(m2,zl,RED,'中壢','top',8);
+  dot(m2,lt,TEAL,'龍潭','right');
+  dot(m2,ym,TEAL,'楊梅','left');
+  dot(m2,hc,GRY,'新竹','left');
+  dot(m2,tc,GRY,'台中','right');
+  L.polyline([zl,hc,tc],{color:'#d68910',weight:3,dashArray:'6 6'}).addTo(m2).bindTooltip('最後練騎（示意）');
+  fit(m2,'ch00-map2',[zl,lt,ym,hc,tc],40,10);
+})();
+};
+INITS['ch01']=function(){
+(function(){
+  if (typeof L === 'undefined') {
+    document.querySelectorAll('.map').forEach(function(m){m.innerHTML='<div style="padding:20px;text-align:center;color:#6a746f">地圖需要連網才會載入。</div>';});
+    return;
+  }
+  var tile='https://tile.openstreetmap.org/{z}/{x}/{y}.png', attr='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>';
+  function base(id){var m=L.map(id,{scrollWheelZoom:false});L.tileLayer(tile,{maxZoom:18,attribution:attr}).addTo(m);m.on('click',function(){m.scrollWheelZoom.enable();});return m;}
+  function dot(m,ll,color,label,dir,r){var c=L.circleMarker(ll,{radius:r||7,color:'#fff',weight:2,fillColor:color,fillOpacity:1}).addTo(m);c.bindTooltip(label,{permanent:true,direction:dir||'right',className:'lbl',offset:[6,0]});return c;}
+  function fit(m,id,pts,pad,maxZ){function f(){m.invalidateSize();m.fitBounds(L.latLngBounds(pts),{padding:[pad,pad],maxZoom:maxZ,animate:false});}setTimeout(f,250);window.addEventListener('load',f);if(window.ResizeObserver)new ResizeObserver(f).observe(document.getElementById(id));}
+  var RED='#c0392b',TEAL='#2c7a7b',GRY='#7f8c8d';
+
+  var m1=base('ch01-map1');
+  var lj=[26.8797,100.2269], ap=[26.675,100.246], qt=[27.1866,100.0505], zh=[27.2557,100.1638], dj=[27.303,100.2503];
+  var km=[25.04,102.717], dl=[25.696,100.16], jc=[26.419,99.74], dq=[28.475,98.918], bm=[28.306,98.976];
+  dot(m1,lj,RED,'麗江古城','left',10);
+  dot(m1,ap,RED,'機場（約略）','right',6);
+  dot(m1,qt,RED,'橋頭（虎跳峽）','left',7);
+  dot(m1,dj,RED,'大具','right',7);
+  dot(m1,km,GRY,'昆明','right');
+  dot(m1,dl,GRY,'大理','left');
+  dot(m1,jc,GRY,'劍川','left');
+  dot(m1,dq,GRY,'德欽（背景）','right');
+  dot(m1,bm,GRY,'白馬雪山（背景）','left');
+  fit(m1,'ch01-map1',[lj,ap,qt,dj,km,dl,jc,dq,bm],35,7);
+
+  var m2=base('ch01-map2');
+  var yl=[27.098,100.177], hb=[27.322,100.106];
+  dot(m2,qt,RED,'橋頭（起點）','left',8);
+  dot(m2,zh,RED,'中虎跳（約略）','left',8);
+  dot(m2,dj,RED,'大具（終點）','right',8);
+  dot(m2,yl,GRY,'玉龍雪山（南）','right',6);
+  dot(m2,hb,GRY,'哈巴雪山（北）','left',6);
+  L.polyline([qt,zh,dj],{color:'#d68910',weight:3,dashArray:'6 6'}).addTo(m2).bindTooltip('徒步方向（示意）');
+  fit(m2,'ch01-map2',[qt,zh,dj,yl,hb],45,12);
+})();
+};
+INITS['ch02']=function(){
+(function(){
+  if (typeof L === 'undefined') {
+    document.querySelectorAll('.map').forEach(function(m){m.innerHTML='<div style="padding:20px;text-align:center;color:#6a746f">地圖需要連網才會載入。</div>';});
+    return;
+  }
+  var tile='https://tile.openstreetmap.org/{z}/{x}/{y}.png', attr='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>';
+  function base(id){var m=L.map(id,{scrollWheelZoom:false});L.tileLayer(tile,{maxZoom:18,attribution:attr}).addTo(m);m.on('click',function(){m.scrollWheelZoom.enable();});return m;}
+  function dot(m,ll,color,label,dir,r){var c=L.circleMarker(ll,{radius:r||7,color:'#fff',weight:2,fillColor:color,fillOpacity:1}).addTo(m);c.bindTooltip(label,{permanent:true,direction:dir||'right',className:'lbl',offset:[6,0]});return c;}
+  function fit(m,id,pts,pad,maxZ){function f(){m.invalidateSize();m.fitBounds(L.latLngBounds(pts),{padding:[pad,pad],maxZoom:maxZ,animate:false});}setTimeout(f,250);window.addEventListener('load',f);if(window.ResizeObserver)new ResizeObserver(f).observe(document.getElementById(id));}
+  var RED='#c0392b',TEAL='#2c7a7b',GRY='#7f8c8d';
+
+  var lj=[26.8797,100.2269], lg=[27.706,100.790], nl=[27.282,100.847], ml=[27.929,101.279], zd=[27.82,99.70];
+  var m1=base('ch02-map1');
+  dot(m1,lg,RED,'瀘沽湖','right',10);
+  dot(m1,lj,GRY,'麗江','left');
+  dot(m1,nl,GRY,'寧蒗（背景）','right');
+  dot(m1,ml,GRY,'木里（背景）','right');
+  dot(m1,zd,GRY,'中甸（計畫）','left');
+  L.polyline([lg,nl,lj],{color:'#d68910',weight:3,dashArray:'6 6'}).addTo(m1).bindTooltip('預定回程（示意）');
+  fit(m1,'ch02-map1',[lj,lg,nl,ml,zd],35,8);
+
+  var m2=base('ch02-map2');
+  var lige=[27.732,100.746], lsh=[27.683,100.769], ch=[27.727,100.827];
+  dot(m2,lige,RED,'里格','left',9);
+  dot(m2,lsh,RED,'落水（約略）','right',8);
+  dot(m2,ch,GRY,'草海（計畫）','right',7);
+  L.polyline([lsh,lige],{color:'#d68910',weight:3,dashArray:'6 6'}).addTo(m2).bindTooltip('環湖公路往北（示意）');
+  L.polyline([lige,ch],{color:'#7f8c8d',weight:2,dashArray:'3 8'}).addTo(m2).bindTooltip('預定去向（示意）');
+  fit(m2,'ch02-map2',[lige,lsh,ch],45,13);
+})();
+};
+INITS['ch03']=function(){
+(function(){
+  if (typeof L === 'undefined') {
+    document.querySelectorAll('.map').forEach(function(m){m.innerHTML='<div style="padding:20px;text-align:center;color:#6a746f">地圖需要連網才會載入。</div>';});
+    return;
+  }
+  var tile='https://tile.openstreetmap.org/{z}/{x}/{y}.png', attr='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>';
+  function base(id){var m=L.map(id,{scrollWheelZoom:false});L.tileLayer(tile,{maxZoom:18,attribution:attr}).addTo(m);m.on('click',function(){m.scrollWheelZoom.enable();});return m;}
+  function dot(m,ll,color,label,dir,r){var c=L.circleMarker(ll,{radius:r||7,color:'#fff',weight:2,fillColor:color,fillOpacity:1}).addTo(m);c.bindTooltip(label,{permanent:true,direction:dir||'right',className:'lbl',offset:[6,0]});return c;}
+  function fit(m,id,pts,pad,maxZ){function f(){m.invalidateSize();m.fitBounds(L.latLngBounds(pts),{padding:[pad,pad],maxZoom:maxZ,animate:false});}setTimeout(f,250);window.addEventListener('load',f);if(window.ResizeObserver)new ResizeObserver(f).observe(document.getElementById(id));}
+  var RED='#c0392b',TEAL='#2c7a7b',GRY='#7f8c8d';
+
+  var lj=[26.8797,100.2269], zd=[27.82,99.70];
+  var ps=[28.383,99.005], dq=[28.483,98.916], kw=[28.439,98.684];
+
+  var m1=base('ch03-map1');
+  dot(m1,lj,GRY,'麗江','left');
+  dot(m1,zd,GRY,'中甸','left');
+  dot(m1,ps,RED,'白馬雪山口','right',7);
+  dot(m1,dq,RED,'德欽縣城','right',8);
+  dot(m1,kw,RED,'卡瓦格博','left',7);
+  L.polyline([lj,zd,ps,dq],{color:'#d68910',weight:3,dashArray:'6 6'}).addTo(m1).bindTooltip('由南向北（示意）');
+  fit(m1,'ch03-map1',[lj,zd,ps,dq,kw],35,9);
+
+  var m2=base('ch03-map2');
+  dot(m2,ps,RED,'山口（約略）','right',8);
+  dot(m2,dq,RED,'德欽縣城','left',9);
+  dot(m2,kw,RED,'卡瓦格博（約略）','left',8);
+  L.polyline([ps,dq],{color:'#d68910',weight:3,dashArray:'6 6'}).addTo(m2).bindTooltip('下坡方向（示意）');
+  fit(m2,'ch03-map2',[ps,dq,kw],50,11);
+})();
+};
+INITS['ch04']=function(){
+(function(){
+  if (typeof L === 'undefined') {
+    document.querySelectorAll('.map').forEach(function(m){m.innerHTML='<div style="padding:20px;text-align:center;color:#6a746f">地圖需要連網才會載入。</div>';});
+    return;
+  }
+  var tile='https://tile.openstreetmap.org/{z}/{x}/{y}.png', attr='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>';
+  function base(id){var m=L.map(id,{scrollWheelZoom:false});L.tileLayer(tile,{maxZoom:18,attribution:attr}).addTo(m);m.on('click',function(){m.scrollWheelZoom.enable();});return m;}
+  function dot(m,ll,color,label,dir,r){var c=L.circleMarker(ll,{radius:r||7,color:'#fff',weight:2,fillColor:color,fillOpacity:1}).addTo(m);c.bindTooltip(label,{permanent:true,direction:dir||'right',className:'lbl',offset:[6,0]});return c;}
+  function fit(m,id,pts,pad,maxZ){function f(){m.invalidateSize();m.fitBounds(L.latLngBounds(pts),{padding:[pad,pad],maxZoom:maxZ,animate:false});}setTimeout(f,250);window.addEventListener('load',f);if(window.ResizeObserver)new ResizeObserver(f).observe(document.getElementById(id));}
+  var RED='#c0392b',TEAL='#2c7a7b',GRY='#7f8c8d';
+
+  var dq=[28.4831,98.9162], fl=[28.4463,98.8803], fs=[28.7233,98.6853], bd=[28.976,98.631], kw=[28.438,98.683];
+  var road=[[28.4821,98.9141],[28.4733,98.9132],[28.4682,98.9052],[28.4752,98.8979],[28.4705,98.8882],[28.4635,98.8888],[28.4565,98.8833],[28.4465,98.8806],[28.4445,98.8727],[28.455,98.8729],[28.4525,98.8618],[28.4555,98.8556],[28.4644,98.8508],[28.4697,98.8476],[28.4789,98.8542],[28.478,98.8434],[28.4781,98.8325],[28.4883,98.8339],[28.4894,98.8249],[28.4937,98.8163],[28.5038,98.8135],[28.513,98.8085],[28.5164,98.8198],[28.5222,98.8111],[28.528,98.8006],[28.5374,98.8018],[28.5472,98.8006],[28.556,98.8085],[28.5529,98.801],[28.5457,98.7961],[28.5543,98.7895],[28.5644,98.7842],[28.575,98.7829],[28.5841,98.7758],[28.5942,98.7663],[28.603,98.7594],[28.6118,98.7529],[28.6107,98.7418],[28.6205,98.739],[28.6309,98.7349],[28.6385,98.7281],[28.6459,98.7202],[28.6549,98.714],[28.6651,98.7147],[28.6754,98.7111],[28.6794,98.7006],[28.6886,98.6972],[28.6964,98.6946],[28.6969,98.6844],[28.7048,98.6777],[28.7117,98.6835],[28.7219,98.6854],[28.7324,98.6835],[28.742,98.6821],[28.7518,98.6834],[28.7594,98.677],[28.7702,98.6781],[28.7809,98.677],[28.7885,98.6698],[28.796,98.6633],[28.8048,98.6637],[28.8101,98.6569],[28.8174,98.6527],[28.8279,98.6554],[28.8356,98.6604],[28.8444,98.6653],[28.8517,98.6624],[28.8601,98.6547],[28.8704,98.6512],[28.8812,98.6494],[28.8922,98.6462],[28.9016,98.6488],[28.9098,98.6559],[28.9165,98.6514],[28.9245,98.6521],[28.9332,98.6585],[28.9343,98.6476],[28.9441,98.6423],[28.9469,98.6315],[28.9552,98.6366],[28.9622,98.6292],[28.9689,98.6245],[28.976,98.6309]];
+
+  var m1=base('ch04-map1');
+  L.polyline(road,{color:'#d68910',weight:3}).addTo(m1).bindTooltip('G214（OSM 今日路線，簡化）',{sticky:true});
+  dot(m1,dq,GRY,'德欽縣城','right',8);
+  dot(m1,fl,RED,'飛來寺','right',8);
+  dot(m1,kw,GRY,'卡瓦格博（約略）','left',6);
+  dot(m1,fs,RED,'佛山（約略）','right',8);
+  dot(m1,bd,RED,'界碑（推算，約略）','right',8);
+  fit(m1,'ch04-map1',[dq,fl,kw,fs,bd],40,11);
+
+  var m2=base('ch04-map2');
+  var lj=[26.8797,100.2269], bm=[28.306,98.976];
+  dot(m2,lj,GRY,'麗江','right',7);
+  dot(m2,bm,GRY,'白馬雪山','left',6);
+  dot(m2,dq,GRY,'德欽縣城','right',6);
+  dot(m2,fs,RED,'佛山（約略）','left',7);
+  dot(m2,bd,RED,'界碑（約略）','right',7);
+  fit(m2,'ch04-map2',[lj,bm,dq,fs,bd],35,8);
+})();
+};
+INITS['ch05']=function(){
+(function(){
+  if (typeof L === 'undefined') {
+    document.querySelectorAll('.map').forEach(function(m){m.innerHTML='<div style="padding:20px;text-align:center;color:#6a746f">地圖需要連網才會載入。</div>';});
+    return;
+  }
+  var tile='https://tile.openstreetmap.org/{z}/{x}/{y}.png', attr='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>';
+  function base(id){var m=L.map(id,{scrollWheelZoom:false});L.tileLayer(tile,{maxZoom:18,attribution:attr}).addTo(m);m.on('click',function(){m.scrollWheelZoom.enable();});return m;}
+  function dot(m,ll,color,label,dir,r){var c=L.circleMarker(ll,{radius:r||7,color:'#fff',weight:2,fillColor:color,fillOpacity:1}).addTo(m);c.bindTooltip(label,{permanent:true,direction:dir||'right',className:'lbl',offset:[6,0]});return c;}
+  function fit(m,id,pts,pad,maxZ){function f(){m.invalidateSize();m.fitBounds(L.latLngBounds(pts),{padding:[pad,pad],maxZoom:maxZ,animate:false});}setTimeout(f,250);window.addEventListener('load',f);if(window.ResizeObserver)new ResizeObserver(f).observe(document.getElementById(id));}
+  var RED='#c0392b',GRY='#7f8c8d';
+
+  var m1=base('ch05-map1');
+  var dq=[28.4831,98.9162], yj=[29.0432,98.6105], bh=[29.2246,98.6507], mk=[29.6819,98.5944];
+  dot(m1,dq,GRY,'德欽','right',7);
+  dot(m1,yj,RED,'鹽井','left',9);
+  dot(m1,bh,RED,'保護站（約略）','left',8);
+  dot(m1,mk,GRY,'芒康（背景）','right',7);
+  L.polyline([dq,yj,bh],{color:'#d68910',weight:3,dashArray:'6 6'}).addTo(m1).bindTooltip('由南向北（示意）');
+  fit(m1,'ch05-map1',[dq,yj,bh,mk],35,9);
+
+  var m2=base('ch05-map2');
+  var nx=[29.0345,98.6063], ch=[29.0432,98.6105], sf=[29.0473,98.5934];
+  dot(m2,nx,RED,'納西村／下鹽井方向（約略）','right',8);
+  dot(m2,ch,RED,'上鹽井天主教堂','right',9);
+  dot(m2,sf,RED,'古鹽田（約略）','left',8);
+  L.polyline([nx,ch],{color:'#d68910',weight:3,dashArray:'6 6'}).addTo(m2).bindTooltip('約 3 公里（示意）');
+  fit(m2,'ch05-map2',[nx,ch,sf],55,14);
+})();
+};
+INITS['ch06']=function(){
+(function(){
+  if (typeof L === 'undefined') {
+    document.querySelectorAll('.map').forEach(function(m){m.innerHTML='<div style="padding:20px;text-align:center;color:#6a746f">地圖需要連網才會載入。</div>';});
+    return;
+  }
+  var tile='https://tile.openstreetmap.org/{z}/{x}/{y}.png', attr='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>';
+  function base(id){var m=L.map(id,{scrollWheelZoom:false});L.tileLayer(tile,{maxZoom:18,attribution:attr}).addTo(m);m.on('click',function(){m.scrollWheelZoom.enable();});return m;}
+  function dot(m,ll,color,label,dir,r){var c=L.circleMarker(ll,{radius:r||7,color:'#fff',weight:2,fillColor:color,fillOpacity:1}).addTo(m);c.bindTooltip(label,{permanent:true,direction:dir||'right',className:'lbl',offset:[6,0]});return c;}
+  function fit(m,id,pts,pad,maxZ){function f(){m.invalidateSize();m.fitBounds(L.latLngBounds(pts),{padding:[pad,pad],maxZoom:maxZ,animate:false});}setTimeout(f,250);window.addEventListener('load',f);if(window.ResizeObserver)new ResizeObserver(f).observe(document.getElementById(id));}
+  var RED='#c0392b',GRY='#7f8c8d';
+
+  var m1=base('ch06-map1');
+  var dq=[28.4831,98.9162], ml=[28.44,98.69], yj=[29.034,98.606], hl=[29.263,98.680], mk=[29.6819,98.5944];
+  dot(m1,dq,GRY,'德欽','right',7);
+  dot(m1,ml,GRY,'梅里（約略）','left',6);
+  dot(m1,yj,GRY,'鹽井（約略）','left',7);
+  dot(m1,hl,RED,'紅拉山口','left',8);
+  dot(m1,mk,RED,'芒康縣城','right',10);
+  L.polyline([dq,yj,hl,mk],{color:'#d68910',weight:3,dashArray:'6 6'}).addTo(m1).bindTooltip('由南向北（示意）');
+  fit(m1,'ch06-map1',[dq,ml,yj,hl,mk],35,9);
+
+  var m2=base('ch06-map2');
+  var ws=[29.6865,98.5937];
+  dot(m2,mk,RED,'芒康縣城（嘎托鎮）','right',8);
+  dot(m2,ws,RED,'維色寺（約略）','left',8);
+  fit(m2,'ch06-map2',[mk,ws],70,14);
+})();
+};
+var ORDER=["ch00", "ch01", "ch02", "ch03", "ch04", "ch05", "ch06"], started={};
+function showChapter(id,sub){
+  document.querySelectorAll('.chap').forEach(function(c){c.classList.toggle('show',c.id===id);});
+  document.body.classList.toggle('has-chap',!!id);
+  document.querySelectorAll('details.menu a').forEach(function(a){a.classList.toggle('cur',a.dataset.c===id);});
+  var i=ORDER.indexOf(id), p=document.getElementById('gprev'), n=document.getElementById('gnext');
+  function setNav(a,tid,txt){ if(tid){a.href='#'+tid;a.classList.remove('off');a.textContent=txt;} else {a.removeAttribute('href');a.classList.add('off');a.textContent=txt;} }
+  setNav(p,i>0?ORDER[i-1]:(id?'home':null),i>0?'← 上一章':'← 首頁');
+  setNav(n,i>=0&&i<ORDER.length-1?ORDER[i+1]:null,'下一章 →');
+  if(id&&!started[id]&&INITS[id]){started[id]=true;try{INITS[id]();}catch(e){console.error(e);}}
+  if(id){var m=document.querySelector('#'+id+' .leaflet-container');}
+  if(sub){var el=document.getElementById(sub);if(el)setTimeout(function(){el.scrollIntoView();},50);} else {window.scrollTo(0,0);}
+}
+function route(){
+  var h=location.hash.replace('#','');
+  var m=h.match(/^(ch\d\d)(-.+)?$/);
+  if(m&&ORDER.indexOf(m[1])>=0){showChapter(m[1],m[2]?h:null);}
+  else{showChapter(null);}
+  var d=document.querySelector('details.menu');if(d)d.removeAttribute('open');
+}
+window.addEventListener('hashchange',route);
+document.addEventListener('click',function(e){var d=document.querySelector('details.menu');if(d&&d.hasAttribute('open')&&!d.contains(e.target))d.removeAttribute('open');});
+route();
+</script>
+</body></html>
