@@ -1514,7 +1514,17 @@ function showChapter(id,sub){
   setNav(n,i>=0&&i<ORDER.length-1?ORDER[i+1]:null,'下一章 →');
   if(id&&!started[id]&&INITS[id]){started[id]=true;try{INITS[id]();}catch(e){console.error(e);}}
   if(id){var m=document.querySelector('#'+id+' .leaflet-container');}
-  if(sub){var el=document.getElementById(sub);if(el)setTimeout(function(){el.scrollIntoView();},50);} else {window.scrollTo(0,0);}
+  jumpTo(sub);
+}
+try{history.scrollRestoration='manual';}catch(e){}
+var userMoved=false;
+['wheel','touchstart','keydown','mousedown'].forEach(function(ev){window.addEventListener(ev,function(){userMoved=true;},{passive:true});});
+function jumpTo(sub){
+  // 章節切換要「立刻」到定位，不能用 CSS 的平滑捲動（地圖與照片載入造成版面變動時，平滑捲動會停在半路）
+  var de=document.documentElement; de.style.scrollBehavior='auto'; userMoved=false;
+  function go(){ if(userMoved) return; var el=sub?document.getElementById(sub):null; if(el){ el.scrollIntoView(); } else { window.scrollTo(0,0); } }
+  go(); [60,250,700,1500].forEach(function(t){setTimeout(go,t);});
+  setTimeout(function(){de.style.scrollBehavior='';},1600);
 }
 function route(){
   var h=location.hash.replace('#','');
